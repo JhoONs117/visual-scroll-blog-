@@ -2,6 +2,117 @@ window.FOOD_ARTICLES = [
   {
     "schema_version": 2,
     "agent": "food",
+    "slug": "risotto-agli-spinaci-con-crema-di-patate",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Risotto agli spinaci con crema di patate",
+    "link": "https://ricette.giallozafferano.it/Risotto-agli-spinaci-con-crema-di-patate.html",
+    "pubDate": "Mon, 30 Nov 2026 10:59:00 +0100",
+    "content": "Risotto agli spinaci con crema di patate Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X I GRANDI INGREDIENTI Patate insieme con Primi piatti Riso e Cereali Contenuto Sponsorizzato Risotto agli spinaci con crema di patate /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 618,2 Calorie per porzione Energia Kcal 618,2 Carboidrati g 89,3 &nbsp;&nbsp;di cui zuccheri g 2,5 Proteine g 16 Grassi g 21,4 &nbsp;&nbsp;di cui saturi g 8,1 Fibre g 7,4 Colesterolo mg 33 Sodio mg 316,5 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Light Senza glutine Vegetariano Difficoltà: Facile Preparazione: 40 min Cottura: 50 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il risotto agli spinaci con crema di patate è una variante sfiziosa e raffinata del classico risotto agli spinaci , un primo piatto che sorprende per il suo equilibrio di sapori e consistenze. Alla cremosità del risotto si aggiunge una vellutata crema di patate dal gusto delicato, mentre le nocciole tostate e i cubetti di patate dorate regalano una nota croccante e stuzzicante. Il risultato è un risotto dal tocco gourmet , in cui i ngredienti semplici e genuini si incontrano in un'elegante combinazione di sapori. Facile da preparare e goloso, il risotto agli spinaci con crema di patate è perfetto per una cena in famiglia o con gli amici. Una ricetta che dimostra come basti un pizzico di creatività per trasformare un piatto della cucina quotidiana in una pietanza raffinata e invitante. Provate anche queste variante: Risotto spinaci e taleggio Risotto salsiccia e spinaci Risotto con crema di spinaci, asparagi, piselli e alici Risotto alla crema di patate con ragù di seppie Creamy spinach risotto with potato cream INGREDIENTI 618,2 Calorie per porzione Riso Carnaroli 320 g Spinaci 300 g Cipolle 50 g Nocciole intere spellate 40 g Aglio 1 spicchio Vino bianco 50 g Burro 30 g Parmigiano Reggiano DOP 50 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. per la crema di patate Patate 430 g Panna fresca liquida 30 g Aglio 1 spicchio Olio extravergine d'oliva q.b. Acqua 70 g AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare il Risotto agli spinaci con crema di patate Per preparare il risotto agli spinaci con crema di patate, per prima cosa pelate le patate e tagliatele a cubetti di circa 1 cm 1 . In una padella scaldate un giro d’olio 2 , aggiungete uno spicchio d’aglio e lasciate insaporire, quindi unite le patate 3 . Salate 4 e cuocete a fuoco sostenuto per circa 20 minuti, mescolando spesso, fino a quando le patate risulteranno morbide all’interno e ben dorate all’esterno 5 . Eliminate l’aglio, tenete da parte qualche cubetto per la decorazione finale e trasferite le restanti patate nel bicchiere di un mixer, quindi aggiungete circa 70 g di acqua 6 . Unite anche la panna 7 e frullate con un mixer a immersione 8 fino a ottenere una crema liscia e omogenea 9 . Tenete da parte. Passate alla preparazione degli spinaci: in un tegame scaldate un filo d’olio con uno spicchio d’aglio a fuoco basso, lasciate insaporire e aggiungete gli spinaci 10 . Salate e saltateli brevemente, giusto il tempo di farli appassire 11 . Eliminate l’aglio, trasferite gli spinaci nel bicchiere di un mixer e aggiungete poca acqua 12 . Frullate con un mixer a immersione 13 fino a ottenere una crema dalla consistenza omogenea e tenetela da parte 14 . Intanto tostate le nocciole in una padella a fuoco basso per circa 6-7 minuti, o fino a quando saranno dorate 15 . Trasferite le nocciole su un tagliere e tritatele grossolanamente al coltello 16 . Occupatevi ora del risotto: mondate e tritate finemente la cipolla 17 , poi trasferitela in un tegame con un giro d’olio 18 . Aggiungete un pizzico di sale 19 e lasciate stufare a fuoco dolce per circa 5 minuti. Unite il riso 20 e tostatelo a fuoco medio, mescolando spesso per evitare che la cipolla e il riso si brucino. Quando i chicchi saranno ben caldi, sfumate con il vino e lasciate evaporare completamente la parte alcolica, quindi iniziate la cottura aggiungendo un mestolo di acqua calda alla volta 21 . Regolate di sale e, a circa due terzi della cottura, incorporate la crema di spinaci 22 . Mescolate bene e portate a cottura il risotto, aggiungendo altra acqua calda al bisogno 23 . Quando il riso sarà cotto, spegnete il fuoco e unite il burro e il Parmigiano Reggiano grattugiato 24 . Mantecate accuratamente fino a ottenere una consistenza cremosa 25 . Distribuite il risotto nei piatti da portata e guarnite con la crema di patate, formando un cerchio con l’aiuto di un cucchiaio 26 . Completate con i cubetti di patate tenuti da parte, le nocciole tostate e una macinata di pepe nero. Il vostro risotto agli spinaci con crema di patate è pronto per essere servito 27 . Conservazione Si consiglia di consumare subito il risotto agli spinaci con crema di patate. Potete preparare in anticipo le due creme di verdure. Consiglio Se desiderate un gusto più deciso, potete sostituire parte del Parmigiano con del pecorino grattugiato. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Patate Aglio Olio di oliva Burro Cipolla Parmigiano Reggiano Spinaci Scopri tutto sugli ingredienti STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Risotto cremoso con spinaci e patate dorate",
+      "Riso, spinaci, patate, nocciole tostate e Parmigiano",
+      "Frulla spinaci e patate in due creme lisce",
+      "Manteca a fuoco spento con burro e Parmigiano",
+      "Guarnisci con crema di patate e nocciole tostate"
+    ],
+    "instagram_caption": "Un risotto che sa di primavera, ma con quel tocco cremoso che scalda il cuore 🍃\nHo frullato spinaci e patate in due creme lisce e vellutate, poi ho mantecato il riso a fuoco spento con burro e Parmigiano per una consistenza avvolgente.\nIl tocco finale? Crema di patate e nocciole tostate, per quel contrasto croccante che non ti aspetti.\nSemplice, elegante e pronto a conquistare tutti a tavola ✨\nSalva la ricetta e provala questo weekend 🌿",
+    "formats": {
+      "instagram": {
+        "caption": "Un risotto che sa di primavera, ma con quel tocco cremoso che scalda il cuore 🍃\nHo frullato spinaci e patate in due creme lisce e vellutate, poi ho mantecato il riso a fuoco spento con burro e Parmigiano per una consistenza avvolgente.\nIl tocco finale? Crema di patate e nocciole tostate, per quel contrasto croccante che non ti aspetti.\nSemplice, elegante e pronto a conquistare tutti a tavola ✨\nSalva la ricetta e provala questo weekend 🌿"
+      },
+      "tiktok": {
+        "script": [
+          "Riso, spinaci e patate: si parte!",
+          "Frullo spinaci e patate in due creme.",
+          "Risotto cremoso con spinaci e patate dorate.",
+          "Manteco a fuoco spento con burro e Parmigiano.",
+          "Guarnisco con crema di patate e nocciole."
+        ]
+      },
+      "x": {
+        "thread": [
+          "Risotto agli spinaci con crema di patate: cremoso dentro, dorato fuori. Un piatto che sembra complicato ma si fa in 20 minuti. La crema di patate? La svolta che non ti aspetti. 🥔",
+          "Ingredienti: riso carnaroli, spinaci freschi, patate, nocciole tostate e Parmigiano. Niente fronzoli: solo roba buona che fa la differenza. Le patate? Le doriamo prima, così danno croccantezza e dolcezza.",
+          "Il gesto chiave: frulla spinaci e patate separatamente in due creme lisce. Una verde brillante, l'altra vellutata. Poi le unisci al riso a fine cottura: il colore resta vivo e il sapore esplode.",
+          "Manteca a fuoco spento con burro freddo e Parmigiano. Muovi energico, copri e lascia riposare 2 minuti. È qui che il risotto diventa cremoso senza panna. Fidati, non saltare questo passaggio.",
+          "Guarnisci con la crema di patate e nocciole tostate: croccantezza e dolcezza in ogni boccone. Trucco: tosta le nocciole 2 minuti in padella, profumano tutto il piatto. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Riso, spinaci e patate: si parte!",
+      "Frullo spinaci e patate in due creme.",
+      "Risotto cremoso con spinaci e patate dorate.",
+      "Manteco a fuoco spento con burro e Parmigiano.",
+      "Guarnisco con crema di patate e nocciole."
+    ],
+    "thread_text": [
+      "Risotto agli spinaci con crema di patate: cremoso dentro, dorato fuori. Un piatto che sembra complicato ma si fa in 20 minuti. La crema di patate? La svolta che non ti aspetti. 🥔",
+      "Ingredienti: riso carnaroli, spinaci freschi, patate, nocciole tostate e Parmigiano. Niente fronzoli: solo roba buona che fa la differenza. Le patate? Le doriamo prima, così danno croccantezza e dolcezza.",
+      "Il gesto chiave: frulla spinaci e patate separatamente in due creme lisce. Una verde brillante, l'altra vellutata. Poi le unisci al riso a fine cottura: il colore resta vivo e il sapore esplode.",
+      "Manteca a fuoco spento con burro freddo e Parmigiano. Muovi energico, copri e lascia riposare 2 minuti. È qui che il risotto diventa cremoso senza panna. Fidati, non saltare questo passaggio.",
+      "Guarnisci con la crema di patate e nocciole tostate: croccantezza e dolcezza in ogni boccone. Trucco: tosta le nocciole 2 minuti in padella, profumano tutto il piatto. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Risotto agli spinaci con crema di patate",
+        "description": "Un risotto cremoso e avvolgente, con spinaci freschi e patate dorate che conquistano al primo assaggio.",
+        "visual_hint": "risotto verde cremoso",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory spinach risotto"
+      },
+      {
+        "hook": "Ingredienti semplici, risultato speciale",
+        "description": "Riso, spinaci, patate, nocciole tostate e Parmigiano: la combinazione perfetta per un piatto ricco di sapore.",
+        "visual_hint": "ingredienti freschi disposti",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory risotto ingredients",
+        "image": "https://images.pexels.com/photos/34110276/pexels-photo-34110276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Due creme lisce per una spinta di gusto",
+        "description": "Frulla spinaci e patate separatamente fino a ottenere due creme vellutate e versale nel risotto.",
+        "visual_hint": "crema di spinaci frullata",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory spinach puree",
+        "image": "https://images.pexels.com/photos/6659547/pexels-photo-6659547.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Mantecatura perfetta a fuoco spento",
+        "description": "Aggiungi burro e Parmigiano fuori dal fuoco e manteca energicamente per una cremosità irresistibile.",
+        "visual_hint": "mantecatura risotto burro",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory risotto mantecatura",
+        "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Guarnisci e servi con eleganza",
+        "description": "Completa con una cucchiaiata di crema di patate e nocciole tostate per un tocco croccante e scenografico.",
+        "visual_hint": "risotto impiattato guarnizione",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory risotto plating",
+        "image": "https://images.pexels.com/photos/28559486/pexels-photo-28559486.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "generic",
+    "signature_ingredients": [
+      "spinaci",
+      "patate",
+      "Parmigiano"
+    ],
+    "image": "https://www.giallozafferano.it/images/369-36908/Risotto-agli-spinaci-con-crema-di-patate_1200x800_wm.jpg",
+    "savedAt": "2026-11-30T17:59:24.817Z",
+    "sourceId": "2c3ad3661a3a7e87d4685e6e168f8eeb"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
     "slug": "pasta-gorgonzola-funghi-e-cavolo-nero",
     "prompt_version": "1.0.0",
     "status": "published",

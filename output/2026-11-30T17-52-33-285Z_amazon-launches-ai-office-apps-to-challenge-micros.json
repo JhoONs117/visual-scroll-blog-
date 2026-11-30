@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "amazon-launches-ai-office-apps-to-challenge-micros",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+  "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "pubDate": "2026-11-30T13:14:30.000Z",
+  "slides": [
+    "Can Amazon crack the office suite duopoly?",
+    "It just launched AI-powered office apps",
+    "Built on its own AI models, not OpenAI's",
+    "Your team's tools may soon have a third option",
+    "Test one Amazon app against your current stack"
+  ],
+  "thread_text": [
+    "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+    "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+    "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+    "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+    "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+  ],
+  "video_script": [
+    "Amazon just launched AI office apps on its own models.",
+    "That means a real third option for your team's tools.",
+    "Microsoft and Google now face pressure on AI, not just features.",
+    "Test one Amazon app against your current stack.",
+    "Does it actually save time? Try it this week."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+        "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+        "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+        "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+        "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Amazon just launched AI office apps on its own models.",
+        "That means a real third option for your team's tools.",
+        "Microsoft and Google now face pressure on AI, not just features.",
+        "Test one Amazon app against your current stack.",
+        "Does it actually save time? Try it this week."
+      ]
+    },
+    "instagram": {
+      "caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔"
+    }
+  },
+  "instagram_caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Amazon just crashed the office suite party",
+      "description": "Launched AI-powered office apps on its own models, directly challenging Microsoft and Google's decades-long duopoly.",
+      "visual_hint": "Amazon logo next to Microsoft and Google logos",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "Amazon logo building"
+    },
+    {
+      "hook": "Not OpenAI inside — Amazon's own models",
+      "description": "Unlike most AI tools, these apps run on Amazon's in-house AI, a bet on independence over partnership.",
+      "visual_hint": "Server racks with Amazon branding",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "server room racks",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your team's toolkit just got a third option",
+      "description": "After years of a two-horse race, Amazon's suite enters the workplace software market to compete on AI.",
+      "visual_hint": "Three app icons side by side on screen",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "office software icons",
+      "image": "https://images.pexels.com/photos/33632617/pexels-photo-33632617.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Duopoly under pressure: Microsoft and Google respond",
+      "description": "Amazon's entry forces the incumbents to compete on AI capability, not just feature checklists.",
+      "visual_hint": "Two corporate buildings facing a third",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "corporate office buildings",
+      "image": "https://images.pexels.com/photos/33719029/pexels-photo-33719029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test one Amazon app this week",
+      "description": "Run a single Amazon office app against your current stack and see if it saves time or adds friction.",
+      "visual_hint": "Hand comparing two app interfaces",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "person using laptop",
+      "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-11-30T17:53:12.031Z",
+  "sourceId": "11cdf4b9390b2e068318008cae93f41c"
+}

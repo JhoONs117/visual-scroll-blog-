@@ -2,6 +2,422 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "amazon-launches-ai-office-apps-to-challenge-micros",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "pubDate": "2026-11-30T13:14:30.000Z",
+    "slides": [
+      "Can Amazon crack the office suite duopoly?",
+      "It just launched AI-powered office apps",
+      "Built on its own AI models, not OpenAI's",
+      "Your team's tools may soon have a third option",
+      "Test one Amazon app against your current stack"
+    ],
+    "thread_text": [
+      "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+      "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+      "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+      "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+      "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+    ],
+    "video_script": [
+      "Amazon just launched AI office apps on its own models.",
+      "That means a real third option for your team's tools.",
+      "Microsoft and Google now face pressure on AI, not just features.",
+      "Test one Amazon app against your current stack.",
+      "Does it actually save time? Try it this week."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+          "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+          "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+          "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+          "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Amazon just launched AI office apps on its own models.",
+          "That means a real third option for your team's tools.",
+          "Microsoft and Google now face pressure on AI, not just features.",
+          "Test one Amazon app against your current stack.",
+          "Does it actually save time? Try it this week."
+        ]
+      },
+      "instagram": {
+        "caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔"
+      }
+    },
+    "instagram_caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Amazon just crashed the office suite party",
+        "description": "Launched AI-powered office apps on its own models, directly challenging Microsoft and Google's decades-long duopoly.",
+        "visual_hint": "Amazon logo next to Microsoft and Google logos",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "Amazon logo building"
+      },
+      {
+        "hook": "Not OpenAI inside — Amazon's own models",
+        "description": "Unlike most AI tools, these apps run on Amazon's in-house AI, a bet on independence over partnership.",
+        "visual_hint": "Server racks with Amazon branding",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server room racks",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your team's toolkit just got a third option",
+        "description": "After years of a two-horse race, Amazon's suite enters the workplace software market to compete on AI.",
+        "visual_hint": "Three app icons side by side on screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "office software icons",
+        "image": "https://images.pexels.com/photos/33632617/pexels-photo-33632617.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Duopoly under pressure: Microsoft and Google respond",
+        "description": "Amazon's entry forces the incumbents to compete on AI capability, not just feature checklists.",
+        "visual_hint": "Two corporate buildings facing a third",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "corporate office buildings",
+        "image": "https://images.pexels.com/photos/33719029/pexels-photo-33719029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test one Amazon app this week",
+        "description": "Run a single Amazon office app against your current stack and see if it saves time or adds friction.",
+        "visual_hint": "Hand comparing two app interfaces",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "person using laptop",
+        "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-11-30T17:53:12.031Z",
+    "sourceId": "11cdf4b9390b2e068318008cae93f41c"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "pubDate": "2026-11-30T15:03:11.000Z",
+    "slides": [
+      "Is Jensen Huang bluffing on export controls?",
+      "Nvidia just signaled a tougher enforcement stance",
+      "But the rules keep shifting under chip designers",
+      "Companies may face new compliance costs overnight",
+      "Audit your supply chain before rules hit"
+    ],
+    "thread_text": [
+      "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+      "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+      "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+      "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+      "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+    ],
+    "video_script": [
+      "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+      "The company is enforcing compliance harder, before regulators even move.",
+      "But the rules keep shifting under chip designers, making planning nearly impossible.",
+      "New compliance costs can hit overnight, with little warning.",
+      "Audit your supply chain now. Do you know which orders are exposed?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+          "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+          "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+          "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+          "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+          "The company is enforcing compliance harder, before regulators even move.",
+          "But the rules keep shifting under chip designers, making planning nearly impossible.",
+          "New compliance costs can hit overnight, with little warning.",
+          "Audit your supply chain now. Do you know which orders are exposed?"
+        ]
+      },
+      "instagram": {
+        "caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️"
+      }
+    },
+    "instagram_caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️",
+    "carousel_slides": [
+      {
+        "hook": "Is Nvidia's export control stance a bluff?",
+        "description": "Huang doubts rules will stick, yet Nvidia tightened enforcement. That contradiction signals a tougher compliance era ahead.",
+        "visual_hint": "Split screen: confident CEO vs. regulatory documents",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "semiconductor chip"
+      },
+      {
+        "hook": "Nvidia just got serious about enforcement",
+        "description": "Nvidia signaled tougher compliance, no longer waiting for regulators. Chip designers must now anticipate enforcement rather than react.",
+        "visual_hint": "Gavel striking with microchip background",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "gavel court",
+        "image": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Export rules keep shifting under chipmakers",
+        "description": "Rules keep changing while Nvidia hardens its stance, leaving chip designers planning against a moving target with no stable ground.",
+        "visual_hint": "Shifting sand under circuit board",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "moving target",
+        "image": "https://images.pexels.com/photos/5202428/pexels-photo-5202428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Compliance costs can spike overnight",
+        "description": "New burdens appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+        "visual_hint": "Hand holding rising cost graph",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "rising cost graph",
+        "image": "https://images.pexels.com/photos/9822733/pexels-photo-9822733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit your supply chain before rules hit",
+        "description": "Map every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?",
+        "visual_hint": "Supply chain map with highlighted risk points",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "supply chain",
+        "image": "https://images.pexels.com/photos/4483859/pexels-photo-4483859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-11-30T17:53:02.151Z",
+    "sourceId": "585d844d5211d803cbbe8c7e08a1c13d"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "anthropic-s-ceo-is-still-calling-for-someone-to-pu",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "pubDate": "2026-11-30T15:10:04.000Z",
+    "slides": [
+      "Why is Anthropic's CEO pumping the brakes on AI?",
+      "Dario Amodei says safety must precede speed",
+      "Yet his company shipped some of the fastest models",
+      "Builders face a harder choice than marketing suggests",
+      "Ask: whose brakes and progress are you funding?"
+    ],
+    "thread_text": [
+      "1. The AI speed paradox\n\nAnthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves a closer look.",
+      "2. Safety as a selling point\n\nDario Amodei says safety must precede speed, but competitors argue that's just marketing. The real test is what gets shipped.",
+      "3. The builder's dilemma\n\nDevelopers are told to choose between fast and safe, but the top labs do both. The choice is harder than the slogans suggest.",
+      "4. Follow the funding\n\nEvery model you use is backed by someone's priorities. Whose brakes are you paying for when you pick a provider?",
+      "5. Audit your AI stack\n\nList the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?"
+    ],
+    "video_script": [
+      "Anthropic's CEO says slow down on AI.",
+      "But his company ships some of the fastest models.",
+      "Safety first, yet speed wins the market.",
+      "Builders face a choice the marketing hides.",
+      "Whose brakes and progress are you funding?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The AI speed paradox\n\nAnthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves a closer look.",
+          "2. Safety as a selling point\n\nDario Amodei says safety must precede speed, but competitors argue that's just marketing. The real test is what gets shipped.",
+          "3. The builder's dilemma\n\nDevelopers are told to choose between fast and safe, but the top labs do both. The choice is harder than the slogans suggest.",
+          "4. Follow the funding\n\nEvery model you use is backed by someone's priorities. Whose brakes are you paying for when you pick a provider?",
+          "5. Audit your AI stack\n\nList the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Anthropic's CEO says slow down on AI.",
+          "But his company ships some of the fastest models.",
+          "Safety first, yet speed wins the market.",
+          "Builders face a choice the marketing hides.",
+          "Whose brakes and progress are you funding?"
+        ]
+      },
+      "instagram": {
+        "caption": "The CEO warning that AI is moving too fast also shipped some of the quickest models on the market. 🚦\n\nDario Amodei says safety has to come before speed, even as his own company releases fast models and rivals call the safety talk marketing.\n\nThe real test isn't the message, it's what actually gets shipped to users.\n\nIf you build or publish with AI tools, the models you pick carry someone's priorities, speed or caution, and you're the one absorbing the tradeoff. ⚖️\n\nList the models you use daily and ask, for each one: did I choose speed or safety here, and who profits from that choice? 🤔"
+      }
+    },
+    "instagram_caption": "The CEO warning that AI is moving too fast also shipped some of the quickest models on the market. 🚦\n\nDario Amodei says safety has to come before speed, even as his own company releases fast models and rivals call the safety talk marketing.\n\nThe real test isn't the message, it's what actually gets shipped to users.\n\nIf you build or publish with AI tools, the models you pick carry someone's priorities, speed or caution, and you're the one absorbing the tradeoff. ⚖️\n\nList the models you use daily and ask, for each one: did I choose speed or safety here, and who profits from that choice? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "AI safety or just clever marketing?",
+        "description": "Anthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves scrutiny.",
+        "visual_hint": "Contrasting speedometer and warning sign",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "speedometer dashboard"
+      },
+      {
+        "hook": "Safety must come before speed?",
+        "description": "Dario Amodei says safety precedes speed, but competitors call it marketing. The real test is what actually ships.",
+        "visual_hint": "Two paths diverging in a forest",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "fork road forest",
+        "image": "https://images.pexels.com/photos/10124559/pexels-photo-10124559.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "They shipped the fastest models",
+        "description": "Anthropic released some of the quickest models while preaching caution. Builders face a harder choice than slogans suggest.",
+        "visual_hint": "Rocket launching from a laptop",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "rocket launch",
+        "image": "https://images.pexels.com/photos/5420670/pexels-photo-5420670.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Whose brakes are you funding?",
+        "description": "Every model you use is backed by someone's priorities. When you pick a provider, you pay for their tradeoffs.",
+        "visual_hint": "Hand pressing a brake pedal",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "brake pedal car",
+        "image": "https://images.pexels.com/photos/13971747/pexels-photo-13971747.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and audit your AI stack",
+        "description": "List the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?",
+        "visual_hint": "Checklist with AI model names",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "checklist clipboard",
+        "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-11-30T17:52:52.731Z",
+    "sourceId": "a4cd0f2243cd48d7fa2e4fd0e08867cb"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "apple-s-improving-siri-ai-responses-through-licens",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "pubDate": "2026-11-30T15:15:41.000Z",
+    "slides": [
+      "Why did Apple just pay news publishers?",
+      "Siri's AI answers relied on flimsy sources",
+      "Apple is licensing actual journalism to fix it",
+      "Your Siri news summaries may get accurate fast",
+      "Ask Siri a hard question and judge the source"
+    ],
+    "thread_text": [
+      "1. Apple's Quiet Fix\n\nApple just started paying news publishers for Siri's AI answers. The move follows complaints that Siri was inventing summaries from unreliable sources.",
+      "2. Siri's Weak Foundation\n\nSiri's AI answers were built on flimsy sourcing, often pulling from low-quality sites. That meant confident but wrong summaries of breaking news.",
+      "3. Licensing Real Journalism\n\nApple is now cutting deals with actual news outlets to feed Siri verified content. It's a shift from scraping to paying for accuracy.",
+      "4. Faster Accurate Summaries\n\nYour Siri news briefs could get accurate fast, as licensed content replaces algorithmic guesswork. Expect fewer hallucinations and more timely updates.",
+      "5. Test Siri's Sources\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source. If not, you know it's still guessing."
+    ],
+    "video_script": [
+      "Apple is paying news publishers for Siri's answers.",
+      "Siri's AI was relying on flimsy sources before.",
+      "Now Apple licenses real journalism to fix accuracy.",
+      "Your Siri news summaries may get accurate fast.",
+      "Ask Siri a hard question and judge the source."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Apple's Quiet Fix\n\nApple just started paying news publishers for Siri's AI answers. The move follows complaints that Siri was inventing summaries from unreliable sources.",
+          "2. Siri's Weak Foundation\n\nSiri's AI answers were built on flimsy sourcing, often pulling from low-quality sites. That meant confident but wrong summaries of breaking news.",
+          "3. Licensing Real Journalism\n\nApple is now cutting deals with actual news outlets to feed Siri verified content. It's a shift from scraping to paying for accuracy.",
+          "4. Faster Accurate Summaries\n\nYour Siri news briefs could get accurate fast, as licensed content replaces algorithmic guesswork. Expect fewer hallucinations and more timely updates.",
+          "5. Test Siri's Sources\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source. If not, you know it's still guessing."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Apple is paying news publishers for Siri's answers.",
+          "Siri's AI was relying on flimsy sources before.",
+          "Now Apple licenses real journalism to fix accuracy.",
+          "Your Siri news summaries may get accurate fast.",
+          "Ask Siri a hard question and judge the source."
+        ]
+      },
+      "instagram": {
+        "caption": "Siri may soon stop making up news summaries—Apple is paying real news publishers to license their journalism for Siri's AI answers 📰\n\nUntil now Siri pulled from flimsy sources, so its news briefs could sound confident and still be wrong.\n\nLicensed content replaces that guesswork, which means fewer hallucinations and faster, more accurate summaries.\n\nIf you publish or create content, this signals that platforms may start paying for verified material instead of scraping it.\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source 🤔"
+      }
+    },
+    "instagram_caption": "Siri may soon stop making up news summaries—Apple is paying real news publishers to license their journalism for Siri's AI answers 📰\n\nUntil now Siri pulled from flimsy sources, so its news briefs could sound confident and still be wrong.\n\nLicensed content replaces that guesswork, which means fewer hallucinations and faster, more accurate summaries.\n\nIf you publish or create content, this signals that platforms may start paying for verified material instead of scraping it.\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Is Siri finally paying for real news?",
+        "description": "Apple now licenses content from news publishers to fix Siri's AI summaries, moving away from scraping unreliable sources.",
+        "visual_hint": "Apple logo next to newspaper stack",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "Apple logo"
+      },
+      {
+        "hook": "Siri's AI answers were built on sand",
+        "description": "Siri often pulled from low-quality sites, producing confident but wrong summaries of breaking news.",
+        "visual_hint": "Cracked smartphone screen with news icons",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "smartphone screen",
+        "image": "https://images.pexels.com/photos/3850561/pexels-photo-3850561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Apple swaps scraping for paid journalism",
+        "description": "New deals with actual news outlets feed Siri verified content, shifting from algorithmic guessing to licensed accuracy.",
+        "visual_hint": "Handshake over contract and newspaper",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "newspaper contract",
+        "image": "https://images.pexels.com/photos/9841343/pexels-photo-9841343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your Siri news briefs may get accurate fast",
+        "description": "Licensed content replaces guesswork, promising fewer hallucinations and more timely updates in Siri's news summaries.",
+        "visual_hint": "Siri interface on iPhone with checkmark",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "iPhone Siri screen",
+        "image": "https://images.pexels.com/photos/5083215/pexels-photo-5083215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test Siri's sources—save this checklist",
+        "description": "Ask Siri a hard news question today and check if it names a source. If not, it's still guessing.",
+        "visual_hint": "Person asking phone with question mark",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "person using smartphone",
+        "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&amp;strip=all&amp;crop=0.17391304347827%2C0%2C99.652173913043%2C100&amp;w=1200",
+    "savedAt": "2026-11-30T17:52:42.848Z",
+    "sourceId": "ff97323b40653bec7628cb7b0e508152"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "amazon-is-reportedly-in-talks-to-end-muse-ai-shopp",
     "prompt_version": "1.0.0",
     "status": "published",

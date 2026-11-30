@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "pubDate": "2026-11-30T15:03:11.000Z",
+  "slides": [
+    "Is Jensen Huang bluffing on export controls?",
+    "Nvidia just signaled a tougher enforcement stance",
+    "But the rules keep shifting under chip designers",
+    "Companies may face new compliance costs overnight",
+    "Audit your supply chain before rules hit"
+  ],
+  "thread_text": [
+    "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+    "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+    "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+    "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+    "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+  ],
+  "video_script": [
+    "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+    "The company is enforcing compliance harder, before regulators even move.",
+    "But the rules keep shifting under chip designers, making planning nearly impossible.",
+    "New compliance costs can hit overnight, with little warning.",
+    "Audit your supply chain now. Do you know which orders are exposed?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+        "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+        "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+        "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+        "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+        "The company is enforcing compliance harder, before regulators even move.",
+        "But the rules keep shifting under chip designers, making planning nearly impossible.",
+        "New compliance costs can hit overnight, with little warning.",
+        "Audit your supply chain now. Do you know which orders are exposed?"
+      ]
+    },
+    "instagram": {
+      "caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️"
+    }
+  },
+  "instagram_caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️",
+  "carousel_slides": [
+    {
+      "hook": "Is Nvidia's export control stance a bluff?",
+      "description": "Huang doubts rules will stick, yet Nvidia tightened enforcement. That contradiction signals a tougher compliance era ahead.",
+      "visual_hint": "Split screen: confident CEO vs. regulatory documents",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "semiconductor chip"
+    },
+    {
+      "hook": "Nvidia just got serious about enforcement",
+      "description": "Nvidia signaled tougher compliance, no longer waiting for regulators. Chip designers must now anticipate enforcement rather than react.",
+      "visual_hint": "Gavel striking with microchip background",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "gavel court",
+      "image": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Export rules keep shifting under chipmakers",
+      "description": "Rules keep changing while Nvidia hardens its stance, leaving chip designers planning against a moving target with no stable ground.",
+      "visual_hint": "Shifting sand under circuit board",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "moving target",
+      "image": "https://images.pexels.com/photos/5202428/pexels-photo-5202428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Compliance costs can spike overnight",
+      "description": "New burdens appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+      "visual_hint": "Hand holding rising cost graph",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "rising cost graph",
+      "image": "https://images.pexels.com/photos/9822733/pexels-photo-9822733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Audit your supply chain before rules hit",
+      "description": "Map every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?",
+      "visual_hint": "Supply chain map with highlighted risk points",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "supply chain",
+      "image": "https://images.pexels.com/photos/4483859/pexels-photo-4483859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-11-30T17:53:02.151Z",
+  "sourceId": "585d844d5211d803cbbe8c7e08a1c13d"
+}

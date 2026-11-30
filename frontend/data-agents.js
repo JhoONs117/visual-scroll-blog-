@@ -3,6 +3,422 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "amazon-launches-ai-office-apps-to-challenge-micros",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "pubDate": "2026-11-30T13:14:30.000Z",
+      "slides": [
+        "Can Amazon crack the office suite duopoly?",
+        "It just launched AI-powered office apps",
+        "Built on its own AI models, not OpenAI's",
+        "Your team's tools may soon have a third option",
+        "Test one Amazon app against your current stack"
+      ],
+      "thread_text": [
+        "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+        "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+        "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+        "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+        "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+      ],
+      "video_script": [
+        "Amazon just launched AI office apps on its own models.",
+        "That means a real third option for your team's tools.",
+        "Microsoft and Google now face pressure on AI, not just features.",
+        "Test one Amazon app against your current stack.",
+        "Does it actually save time? Try it this week."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Amazon's Office Ambition\n\nAmazon just launched AI-powered office apps built on its own models. That puts it directly against Microsoft and Google.",
+            "2. Not OpenAI Inside\n\nUnlike most AI tools today, these run on Amazon's in-house models. That's a bet on independence, not a partnership.",
+            "3. A Third Option Emerges\n\nYour team's toolkit has been a two-horse race for years. Amazon wants to change that with its own suite.",
+            "4. Duopoly Under Pressure\n\nMicrosoft and Google have owned workplace software for decades. Amazon's entry forces them to compete on AI, not just features.",
+            "5. Test Before You Switch\n\nTake one Amazon app and run it against your current stack this week. Does it save time or just add friction? You'll know in a day."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Amazon just launched AI office apps on its own models.",
+            "That means a real third option for your team's tools.",
+            "Microsoft and Google now face pressure on AI, not just features.",
+            "Test one Amazon app against your current stack.",
+            "Does it actually save time? Try it this week."
+          ]
+        },
+        "instagram": {
+          "caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔"
+        }
+      },
+      "instagram_caption": "Your team's software toolkit has been a two-horse race for years — Amazon just added a third horse. 🐎\n\nIt launched AI-powered office apps built on its own models, not OpenAI's, putting it straight against Microsoft and Google.\n\nThat means the duopoly that's owned workplace software for decades now has to compete on AI, not just features.\n\nFor anyone who writes, plans, or ships content daily, there may soon be a real alternative to the tools you've defaulted to for years. 📝\n\nTake one Amazon app and run it against your current stack this week — does it save time or just add friction? ⏱️\n\nWhat would actually make you switch — price, speed, or something else? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Amazon just crashed the office suite party",
+          "description": "Launched AI-powered office apps on its own models, directly challenging Microsoft and Google's decades-long duopoly.",
+          "visual_hint": "Amazon logo next to Microsoft and Google logos",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "Amazon logo building"
+        },
+        {
+          "hook": "Not OpenAI inside — Amazon's own models",
+          "description": "Unlike most AI tools, these apps run on Amazon's in-house AI, a bet on independence over partnership.",
+          "visual_hint": "Server racks with Amazon branding",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "server room racks",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your team's toolkit just got a third option",
+          "description": "After years of a two-horse race, Amazon's suite enters the workplace software market to compete on AI.",
+          "visual_hint": "Three app icons side by side on screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "office software icons",
+          "image": "https://images.pexels.com/photos/33632617/pexels-photo-33632617.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Duopoly under pressure: Microsoft and Google respond",
+          "description": "Amazon's entry forces the incumbents to compete on AI capability, not just feature checklists.",
+          "visual_hint": "Two corporate buildings facing a third",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "corporate office buildings",
+          "image": "https://images.pexels.com/photos/33719029/pexels-photo-33719029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test one Amazon app this week",
+          "description": "Run a single Amazon office app against your current stack and see if it saves time or adds friction.",
+          "visual_hint": "Hand comparing two app interfaces",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person using laptop",
+          "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-11-30T17:53:12.031Z",
+      "sourceId": "11cdf4b9390b2e068318008cae93f41c"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "pubDate": "2026-11-30T15:03:11.000Z",
+      "slides": [
+        "Is Jensen Huang bluffing on export controls?",
+        "Nvidia just signaled a tougher enforcement stance",
+        "But the rules keep shifting under chip designers",
+        "Companies may face new compliance costs overnight",
+        "Audit your supply chain before rules hit"
+      ],
+      "thread_text": [
+        "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+        "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+        "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+        "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+        "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+      ],
+      "video_script": [
+        "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+        "The company is enforcing compliance harder, before regulators even move.",
+        "But the rules keep shifting under chip designers, making planning nearly impossible.",
+        "New compliance costs can hit overnight, with little warning.",
+        "Audit your supply chain now. Do you know which orders are exposed?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Is Huang bluffing?\n\nNvidia's CEO publicly doubts export controls will stick, but the company just tightened its own enforcement. That contradiction is the story.",
+            "2. Enforcement just got real\n\nNvidia signaled a tougher stance on compliance, meaning the chip designer is no longer waiting for regulators to act first.",
+            "3. Rules keep shifting\n\nWhile Nvidia hardens its position, the underlying export rules continue to change, leaving chip designers planning against a moving target.",
+            "4. Overnight cost spike\n\nNew compliance burdens can appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+            "5. Audit your supply chain\n\nMap every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Jensen Huang says export controls won't work. Nvidia just got stricter anyway.",
+            "The company is enforcing compliance harder, before regulators even move.",
+            "But the rules keep shifting under chip designers, making planning nearly impossible.",
+            "New compliance costs can hit overnight, with little warning.",
+            "Audit your supply chain now. Do you know which orders are exposed?"
+          ]
+        },
+        "instagram": {
+          "caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️"
+        }
+      },
+      "instagram_caption": "Nvidia’s CEO publicly doubts AI export controls will stick, but his own company just tightened enforcement.\n\nThe chip designer is no longer waiting for regulators to move first. Meanwhile, the underlying rules keep shifting under everyone’s feet ⚠️\n\nThat means compliance audits, legal reviews, and supply chain checks can land overnight.\n\nIf a new export rule drops tomorrow, would you know which orders are exposed? 🧐\n\nMap every supplier and distributor touchpoint now — before you have to 🗺️",
+      "carousel_slides": [
+        {
+          "hook": "Is Nvidia's export control stance a bluff?",
+          "description": "Huang doubts rules will stick, yet Nvidia tightened enforcement. That contradiction signals a tougher compliance era ahead.",
+          "visual_hint": "Split screen: confident CEO vs. regulatory documents",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "semiconductor chip"
+        },
+        {
+          "hook": "Nvidia just got serious about enforcement",
+          "description": "Nvidia signaled tougher compliance, no longer waiting for regulators. Chip designers must now anticipate enforcement rather than react.",
+          "visual_hint": "Gavel striking with microchip background",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "gavel court",
+          "image": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Export rules keep shifting under chipmakers",
+          "description": "Rules keep changing while Nvidia hardens its stance, leaving chip designers planning against a moving target with no stable ground.",
+          "visual_hint": "Shifting sand under circuit board",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "moving target",
+          "image": "https://images.pexels.com/photos/5202428/pexels-photo-5202428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Compliance costs can spike overnight",
+          "description": "New burdens appear with little warning, forcing companies to absorb audits, legal reviews, and supply chain checks on short notice.",
+          "visual_hint": "Hand holding rising cost graph",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "rising cost graph",
+          "image": "https://images.pexels.com/photos/9822733/pexels-photo-9822733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Audit your supply chain before rules hit",
+          "description": "Map every supplier and distributor touchpoint now. If a rule drops tomorrow, will you know which orders are exposed?",
+          "visual_hint": "Supply chain map with highlighted risk points",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "supply chain",
+          "image": "https://images.pexels.com/photos/4483859/pexels-photo-4483859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-11-30T17:53:02.151Z",
+      "sourceId": "585d844d5211d803cbbe8c7e08a1c13d"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "anthropic-s-ceo-is-still-calling-for-someone-to-pu",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "pubDate": "2026-11-30T15:10:04.000Z",
+      "slides": [
+        "Why is Anthropic's CEO pumping the brakes on AI?",
+        "Dario Amodei says safety must precede speed",
+        "Yet his company shipped some of the fastest models",
+        "Builders face a harder choice than marketing suggests",
+        "Ask: whose brakes and progress are you funding?"
+      ],
+      "thread_text": [
+        "1. The AI speed paradox\n\nAnthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves a closer look.",
+        "2. Safety as a selling point\n\nDario Amodei says safety must precede speed, but competitors argue that's just marketing. The real test is what gets shipped.",
+        "3. The builder's dilemma\n\nDevelopers are told to choose between fast and safe, but the top labs do both. The choice is harder than the slogans suggest.",
+        "4. Follow the funding\n\nEvery model you use is backed by someone's priorities. Whose brakes are you paying for when you pick a provider?",
+        "5. Audit your AI stack\n\nList the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?"
+      ],
+      "video_script": [
+        "Anthropic's CEO says slow down on AI.",
+        "But his company ships some of the fastest models.",
+        "Safety first, yet speed wins the market.",
+        "Builders face a choice the marketing hides.",
+        "Whose brakes and progress are you funding?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. The AI speed paradox\n\nAnthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves a closer look.",
+            "2. Safety as a selling point\n\nDario Amodei says safety must precede speed, but competitors argue that's just marketing. The real test is what gets shipped.",
+            "3. The builder's dilemma\n\nDevelopers are told to choose between fast and safe, but the top labs do both. The choice is harder than the slogans suggest.",
+            "4. Follow the funding\n\nEvery model you use is backed by someone's priorities. Whose brakes are you paying for when you pick a provider?",
+            "5. Audit your AI stack\n\nList the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Anthropic's CEO says slow down on AI.",
+            "But his company ships some of the fastest models.",
+            "Safety first, yet speed wins the market.",
+            "Builders face a choice the marketing hides.",
+            "Whose brakes and progress are you funding?"
+          ]
+        },
+        "instagram": {
+          "caption": "The CEO warning that AI is moving too fast also shipped some of the quickest models on the market. 🚦\n\nDario Amodei says safety has to come before speed, even as his own company releases fast models and rivals call the safety talk marketing.\n\nThe real test isn't the message, it's what actually gets shipped to users.\n\nIf you build or publish with AI tools, the models you pick carry someone's priorities, speed or caution, and you're the one absorbing the tradeoff. ⚖️\n\nList the models you use daily and ask, for each one: did I choose speed or safety here, and who profits from that choice? 🤔"
+        }
+      },
+      "instagram_caption": "The CEO warning that AI is moving too fast also shipped some of the quickest models on the market. 🚦\n\nDario Amodei says safety has to come before speed, even as his own company releases fast models and rivals call the safety talk marketing.\n\nThe real test isn't the message, it's what actually gets shipped to users.\n\nIf you build or publish with AI tools, the models you pick carry someone's priorities, speed or caution, and you're the one absorbing the tradeoff. ⚖️\n\nList the models you use daily and ask, for each one: did I choose speed or safety here, and who profits from that choice? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "AI safety or just clever marketing?",
+          "description": "Anthropic's CEO warns AI is moving too fast, yet his own company released some of the quickest models. That contradiction deserves scrutiny.",
+          "visual_hint": "Contrasting speedometer and warning sign",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "speedometer dashboard"
+        },
+        {
+          "hook": "Safety must come before speed?",
+          "description": "Dario Amodei says safety precedes speed, but competitors call it marketing. The real test is what actually ships.",
+          "visual_hint": "Two paths diverging in a forest",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "fork road forest",
+          "image": "https://images.pexels.com/photos/10124559/pexels-photo-10124559.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "They shipped the fastest models",
+          "description": "Anthropic released some of the quickest models while preaching caution. Builders face a harder choice than slogans suggest.",
+          "visual_hint": "Rocket launching from a laptop",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "rocket launch",
+          "image": "https://images.pexels.com/photos/5420670/pexels-photo-5420670.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Whose brakes are you funding?",
+          "description": "Every model you use is backed by someone's priorities. When you pick a provider, you pay for their tradeoffs.",
+          "visual_hint": "Hand pressing a brake pedal",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "brake pedal car",
+          "image": "https://images.pexels.com/photos/13971747/pexels-photo-13971747.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and audit your AI stack",
+          "description": "List the models you use daily. For each, ask: did I choose speed or safety, and who profits from that choice?",
+          "visual_hint": "Checklist with AI model names",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "checklist clipboard",
+          "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-11-30T17:52:52.731Z",
+      "sourceId": "a4cd0f2243cd48d7fa2e4fd0e08867cb"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "apple-s-improving-siri-ai-responses-through-licens",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "pubDate": "2026-11-30T15:15:41.000Z",
+      "slides": [
+        "Why did Apple just pay news publishers?",
+        "Siri's AI answers relied on flimsy sources",
+        "Apple is licensing actual journalism to fix it",
+        "Your Siri news summaries may get accurate fast",
+        "Ask Siri a hard question and judge the source"
+      ],
+      "thread_text": [
+        "1. Apple's Quiet Fix\n\nApple just started paying news publishers for Siri's AI answers. The move follows complaints that Siri was inventing summaries from unreliable sources.",
+        "2. Siri's Weak Foundation\n\nSiri's AI answers were built on flimsy sourcing, often pulling from low-quality sites. That meant confident but wrong summaries of breaking news.",
+        "3. Licensing Real Journalism\n\nApple is now cutting deals with actual news outlets to feed Siri verified content. It's a shift from scraping to paying for accuracy.",
+        "4. Faster Accurate Summaries\n\nYour Siri news briefs could get accurate fast, as licensed content replaces algorithmic guesswork. Expect fewer hallucinations and more timely updates.",
+        "5. Test Siri's Sources\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source. If not, you know it's still guessing."
+      ],
+      "video_script": [
+        "Apple is paying news publishers for Siri's answers.",
+        "Siri's AI was relying on flimsy sources before.",
+        "Now Apple licenses real journalism to fix accuracy.",
+        "Your Siri news summaries may get accurate fast.",
+        "Ask Siri a hard question and judge the source."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Apple's Quiet Fix\n\nApple just started paying news publishers for Siri's AI answers. The move follows complaints that Siri was inventing summaries from unreliable sources.",
+            "2. Siri's Weak Foundation\n\nSiri's AI answers were built on flimsy sourcing, often pulling from low-quality sites. That meant confident but wrong summaries of breaking news.",
+            "3. Licensing Real Journalism\n\nApple is now cutting deals with actual news outlets to feed Siri verified content. It's a shift from scraping to paying for accuracy.",
+            "4. Faster Accurate Summaries\n\nYour Siri news briefs could get accurate fast, as licensed content replaces algorithmic guesswork. Expect fewer hallucinations and more timely updates.",
+            "5. Test Siri's Sources\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source. If not, you know it's still guessing."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Apple is paying news publishers for Siri's answers.",
+            "Siri's AI was relying on flimsy sources before.",
+            "Now Apple licenses real journalism to fix accuracy.",
+            "Your Siri news summaries may get accurate fast.",
+            "Ask Siri a hard question and judge the source."
+          ]
+        },
+        "instagram": {
+          "caption": "Siri may soon stop making up news summaries—Apple is paying real news publishers to license their journalism for Siri's AI answers 📰\n\nUntil now Siri pulled from flimsy sources, so its news briefs could sound confident and still be wrong.\n\nLicensed content replaces that guesswork, which means fewer hallucinations and faster, more accurate summaries.\n\nIf you publish or create content, this signals that platforms may start paying for verified material instead of scraping it.\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source 🤔"
+        }
+      },
+      "instagram_caption": "Siri may soon stop making up news summaries—Apple is paying real news publishers to license their journalism for Siri's AI answers 📰\n\nUntil now Siri pulled from flimsy sources, so its news briefs could sound confident and still be wrong.\n\nLicensed content replaces that guesswork, which means fewer hallucinations and faster, more accurate summaries.\n\nIf you publish or create content, this signals that platforms may start paying for verified material instead of scraping it.\n\nAsk Siri a hard news question today—like a recent election result—and check if it names a source 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Is Siri finally paying for real news?",
+          "description": "Apple now licenses content from news publishers to fix Siri's AI summaries, moving away from scraping unreliable sources.",
+          "visual_hint": "Apple logo next to newspaper stack",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "Apple logo"
+        },
+        {
+          "hook": "Siri's AI answers were built on sand",
+          "description": "Siri often pulled from low-quality sites, producing confident but wrong summaries of breaking news.",
+          "visual_hint": "Cracked smartphone screen with news icons",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "smartphone screen",
+          "image": "https://images.pexels.com/photos/3850561/pexels-photo-3850561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Apple swaps scraping for paid journalism",
+          "description": "New deals with actual news outlets feed Siri verified content, shifting from algorithmic guessing to licensed accuracy.",
+          "visual_hint": "Handshake over contract and newspaper",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "newspaper contract",
+          "image": "https://images.pexels.com/photos/9841343/pexels-photo-9841343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your Siri news briefs may get accurate fast",
+          "description": "Licensed content replaces guesswork, promising fewer hallucinations and more timely updates in Siri's news summaries.",
+          "visual_hint": "Siri interface on iPhone with checkmark",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "iPhone Siri screen",
+          "image": "https://images.pexels.com/photos/5083215/pexels-photo-5083215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test Siri's sources—save this checklist",
+          "description": "Ask Siri a hard news question today and check if it names a source. If not, it's still guessing.",
+          "visual_hint": "Person asking phone with question mark",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person using smartphone",
+          "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&amp;strip=all&amp;crop=0.17391304347827%2C0%2C99.652173913043%2C100&amp;w=1200",
+      "savedAt": "2026-11-30T17:52:42.848Z",
+      "sourceId": "ff97323b40653bec7628cb7b0e508152"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "amazon-is-reportedly-in-talks-to-end-muse-ai-shopp",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -221532,6 +221948,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "risotto-agli-spinaci-con-crema-di-patate",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Risotto agli spinaci con crema di patate",
+      "link": "https://ricette.giallozafferano.it/Risotto-agli-spinaci-con-crema-di-patate.html",
+      "pubDate": "Mon, 30 Nov 2026 10:59:00 +0100",
+      "content": "Risotto agli spinaci con crema di patate Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X I GRANDI INGREDIENTI Patate insieme con Primi piatti Riso e Cereali Contenuto Sponsorizzato Risotto agli spinaci con crema di patate /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 618,2 Calorie per porzione Energia Kcal 618,2 Carboidrati g 89,3 &nbsp;&nbsp;di cui zuccheri g 2,5 Proteine g 16 Grassi g 21,4 &nbsp;&nbsp;di cui saturi g 8,1 Fibre g 7,4 Colesterolo mg 33 Sodio mg 316,5 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Light Senza glutine Vegetariano Difficoltà: Facile Preparazione: 40 min Cottura: 50 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il risotto agli spinaci con crema di patate è una variante sfiziosa e raffinata del classico risotto agli spinaci , un primo piatto che sorprende per il suo equilibrio di sapori e consistenze. Alla cremosità del risotto si aggiunge una vellutata crema di patate dal gusto delicato, mentre le nocciole tostate e i cubetti di patate dorate regalano una nota croccante e stuzzicante. Il risultato è un risotto dal tocco gourmet , in cui i ngredienti semplici e genuini si incontrano in un'elegante combinazione di sapori. Facile da preparare e goloso, il risotto agli spinaci con crema di patate è perfetto per una cena in famiglia o con gli amici. Una ricetta che dimostra come basti un pizzico di creatività per trasformare un piatto della cucina quotidiana in una pietanza raffinata e invitante. Provate anche queste variante: Risotto spinaci e taleggio Risotto salsiccia e spinaci Risotto con crema di spinaci, asparagi, piselli e alici Risotto alla crema di patate con ragù di seppie Creamy spinach risotto with potato cream INGREDIENTI 618,2 Calorie per porzione Riso Carnaroli 320 g Spinaci 300 g Cipolle 50 g Nocciole intere spellate 40 g Aglio 1 spicchio Vino bianco 50 g Burro 30 g Parmigiano Reggiano DOP 50 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. per la crema di patate Patate 430 g Panna fresca liquida 30 g Aglio 1 spicchio Olio extravergine d'oliva q.b. Acqua 70 g AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare il Risotto agli spinaci con crema di patate Per preparare il risotto agli spinaci con crema di patate, per prima cosa pelate le patate e tagliatele a cubetti di circa 1 cm 1 . In una padella scaldate un giro d’olio 2 , aggiungete uno spicchio d’aglio e lasciate insaporire, quindi unite le patate 3 . Salate 4 e cuocete a fuoco sostenuto per circa 20 minuti, mescolando spesso, fino a quando le patate risulteranno morbide all’interno e ben dorate all’esterno 5 . Eliminate l’aglio, tenete da parte qualche cubetto per la decorazione finale e trasferite le restanti patate nel bicchiere di un mixer, quindi aggiungete circa 70 g di acqua 6 . Unite anche la panna 7 e frullate con un mixer a immersione 8 fino a ottenere una crema liscia e omogenea 9 . Tenete da parte. Passate alla preparazione degli spinaci: in un tegame scaldate un filo d’olio con uno spicchio d’aglio a fuoco basso, lasciate insaporire e aggiungete gli spinaci 10 . Salate e saltateli brevemente, giusto il tempo di farli appassire 11 . Eliminate l’aglio, trasferite gli spinaci nel bicchiere di un mixer e aggiungete poca acqua 12 . Frullate con un mixer a immersione 13 fino a ottenere una crema dalla consistenza omogenea e tenetela da parte 14 . Intanto tostate le nocciole in una padella a fuoco basso per circa 6-7 minuti, o fino a quando saranno dorate 15 . Trasferite le nocciole su un tagliere e tritatele grossolanamente al coltello 16 . Occupatevi ora del risotto: mondate e tritate finemente la cipolla 17 , poi trasferitela in un tegame con un giro d’olio 18 . Aggiungete un pizzico di sale 19 e lasciate stufare a fuoco dolce per circa 5 minuti. Unite il riso 20 e tostatelo a fuoco medio, mescolando spesso per evitare che la cipolla e il riso si brucino. Quando i chicchi saranno ben caldi, sfumate con il vino e lasciate evaporare completamente la parte alcolica, quindi iniziate la cottura aggiungendo un mestolo di acqua calda alla volta 21 . Regolate di sale e, a circa due terzi della cottura, incorporate la crema di spinaci 22 . Mescolate bene e portate a cottura il risotto, aggiungendo altra acqua calda al bisogno 23 . Quando il riso sarà cotto, spegnete il fuoco e unite il burro e il Parmigiano Reggiano grattugiato 24 . Mantecate accuratamente fino a ottenere una consistenza cremosa 25 . Distribuite il risotto nei piatti da portata e guarnite con la crema di patate, formando un cerchio con l’aiuto di un cucchiaio 26 . Completate con i cubetti di patate tenuti da parte, le nocciole tostate e una macinata di pepe nero. Il vostro risotto agli spinaci con crema di patate è pronto per essere servito 27 . Conservazione Si consiglia di consumare subito il risotto agli spinaci con crema di patate. Potete preparare in anticipo le due creme di verdure. Consiglio Se desiderate un gusto più deciso, potete sostituire parte del Parmigiano con del pecorino grattugiato. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Patate Aglio Olio di oliva Burro Cipolla Parmigiano Reggiano Spinaci Scopri tutto sugli ingredienti STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Risotto cremoso con spinaci e patate dorate",
+        "Riso, spinaci, patate, nocciole tostate e Parmigiano",
+        "Frulla spinaci e patate in due creme lisce",
+        "Manteca a fuoco spento con burro e Parmigiano",
+        "Guarnisci con crema di patate e nocciole tostate"
+      ],
+      "instagram_caption": "Un risotto che sa di primavera, ma con quel tocco cremoso che scalda il cuore 🍃\nHo frullato spinaci e patate in due creme lisce e vellutate, poi ho mantecato il riso a fuoco spento con burro e Parmigiano per una consistenza avvolgente.\nIl tocco finale? Crema di patate e nocciole tostate, per quel contrasto croccante che non ti aspetti.\nSemplice, elegante e pronto a conquistare tutti a tavola ✨\nSalva la ricetta e provala questo weekend 🌿",
+      "formats": {
+        "instagram": {
+          "caption": "Un risotto che sa di primavera, ma con quel tocco cremoso che scalda il cuore 🍃\nHo frullato spinaci e patate in due creme lisce e vellutate, poi ho mantecato il riso a fuoco spento con burro e Parmigiano per una consistenza avvolgente.\nIl tocco finale? Crema di patate e nocciole tostate, per quel contrasto croccante che non ti aspetti.\nSemplice, elegante e pronto a conquistare tutti a tavola ✨\nSalva la ricetta e provala questo weekend 🌿"
+        },
+        "tiktok": {
+          "script": [
+            "Riso, spinaci e patate: si parte!",
+            "Frullo spinaci e patate in due creme.",
+            "Risotto cremoso con spinaci e patate dorate.",
+            "Manteco a fuoco spento con burro e Parmigiano.",
+            "Guarnisco con crema di patate e nocciole."
+          ]
+        },
+        "x": {
+          "thread": [
+            "Risotto agli spinaci con crema di patate: cremoso dentro, dorato fuori. Un piatto che sembra complicato ma si fa in 20 minuti. La crema di patate? La svolta che non ti aspetti. 🥔",
+            "Ingredienti: riso carnaroli, spinaci freschi, patate, nocciole tostate e Parmigiano. Niente fronzoli: solo roba buona che fa la differenza. Le patate? Le doriamo prima, così danno croccantezza e dolcezza.",
+            "Il gesto chiave: frulla spinaci e patate separatamente in due creme lisce. Una verde brillante, l'altra vellutata. Poi le unisci al riso a fine cottura: il colore resta vivo e il sapore esplode.",
+            "Manteca a fuoco spento con burro freddo e Parmigiano. Muovi energico, copri e lascia riposare 2 minuti. È qui che il risotto diventa cremoso senza panna. Fidati, non saltare questo passaggio.",
+            "Guarnisci con la crema di patate e nocciole tostate: croccantezza e dolcezza in ogni boccone. Trucco: tosta le nocciole 2 minuti in padella, profumano tutto il piatto. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Riso, spinaci e patate: si parte!",
+        "Frullo spinaci e patate in due creme.",
+        "Risotto cremoso con spinaci e patate dorate.",
+        "Manteco a fuoco spento con burro e Parmigiano.",
+        "Guarnisco con crema di patate e nocciole."
+      ],
+      "thread_text": [
+        "Risotto agli spinaci con crema di patate: cremoso dentro, dorato fuori. Un piatto che sembra complicato ma si fa in 20 minuti. La crema di patate? La svolta che non ti aspetti. 🥔",
+        "Ingredienti: riso carnaroli, spinaci freschi, patate, nocciole tostate e Parmigiano. Niente fronzoli: solo roba buona che fa la differenza. Le patate? Le doriamo prima, così danno croccantezza e dolcezza.",
+        "Il gesto chiave: frulla spinaci e patate separatamente in due creme lisce. Una verde brillante, l'altra vellutata. Poi le unisci al riso a fine cottura: il colore resta vivo e il sapore esplode.",
+        "Manteca a fuoco spento con burro freddo e Parmigiano. Muovi energico, copri e lascia riposare 2 minuti. È qui che il risotto diventa cremoso senza panna. Fidati, non saltare questo passaggio.",
+        "Guarnisci con la crema di patate e nocciole tostate: croccantezza e dolcezza in ogni boccone. Trucco: tosta le nocciole 2 minuti in padella, profumano tutto il piatto. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Risotto agli spinaci con crema di patate",
+          "description": "Un risotto cremoso e avvolgente, con spinaci freschi e patate dorate che conquistano al primo assaggio.",
+          "visual_hint": "risotto verde cremoso",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory spinach risotto"
+        },
+        {
+          "hook": "Ingredienti semplici, risultato speciale",
+          "description": "Riso, spinaci, patate, nocciole tostate e Parmigiano: la combinazione perfetta per un piatto ricco di sapore.",
+          "visual_hint": "ingredienti freschi disposti",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory risotto ingredients",
+          "image": "https://images.pexels.com/photos/34110276/pexels-photo-34110276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Due creme lisce per una spinta di gusto",
+          "description": "Frulla spinaci e patate separatamente fino a ottenere due creme vellutate e versale nel risotto.",
+          "visual_hint": "crema di spinaci frullata",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory spinach puree",
+          "image": "https://images.pexels.com/photos/6659547/pexels-photo-6659547.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Mantecatura perfetta a fuoco spento",
+          "description": "Aggiungi burro e Parmigiano fuori dal fuoco e manteca energicamente per una cremosità irresistibile.",
+          "visual_hint": "mantecatura risotto burro",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory risotto mantecatura",
+          "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Guarnisci e servi con eleganza",
+          "description": "Completa con una cucchiaiata di crema di patate e nocciole tostate per un tocco croccante e scenografico.",
+          "visual_hint": "risotto impiattato guarnizione",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory risotto plating",
+          "image": "https://images.pexels.com/photos/28559486/pexels-photo-28559486.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "generic",
+      "signature_ingredients": [
+        "spinaci",
+        "patate",
+        "Parmigiano"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36908/Risotto-agli-spinaci-con-crema-di-patate_1200x800_wm.jpg",
+      "savedAt": "2026-11-30T17:59:24.817Z",
+      "sourceId": "2c3ad3661a3a7e87d4685e6e168f8eeb"
+    },
     {
       "schema_version": 2,
       "agent": "food",
