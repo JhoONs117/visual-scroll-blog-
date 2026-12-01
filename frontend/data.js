@@ -2,6 +2,214 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "the-college-board-says-sat-test-taker-data-was-bre",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "pubDate": "2026-11-30T20:32:52.000Z",
+    "slides": [
+      "Who helped hackers breach the College Board?",
+      "SAT test taker data was exposed in a breach",
+      "The attackers used AI to speed up the intrusion",
+      "Check if your SAT data was compromised now",
+      "Assume AI-assisted attacks target you next"
+    ],
+    "thread_text": [
+      "1. Who opened the door?\n\nHackers breached the College Board and SAT test data was exposed. But they didn't work alone.",
+      "2. AI sped up the break-in\n\nAttackers used artificial intelligence to move faster through the system than any human could. The breach wasn't just a leak—it was a race.",
+      "3. Your test scores at risk\n\nMillions of students' personal information may be in the wrong hands. The College Board hasn't said how many.",
+      "4. Check if you were affected\n\nGo to the College Board's official page and look for a breach notice. If you took the SAT, assume your data was in scope.",
+      "5. Will you be next?\n\nAI tools make it easier for attackers to target anyone. Take one step today: freeze your credit. It takes 10 minutes and it's free."
+    ],
+    "video_script": [
+      "Hackers breached the College Board and stole SAT data.",
+      "They used AI to speed up the attack.",
+      "Now millions of students' personal information is exposed.",
+      "Check the College Board site to see if you're affected.",
+      "Freeze your credit today—it's free and takes minutes."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Who opened the door?\n\nHackers breached the College Board and SAT test data was exposed. But they didn't work alone.",
+          "2. AI sped up the break-in\n\nAttackers used artificial intelligence to move faster through the system than any human could. The breach wasn't just a leak—it was a race.",
+          "3. Your test scores at risk\n\nMillions of students' personal information may be in the wrong hands. The College Board hasn't said how many.",
+          "4. Check if you were affected\n\nGo to the College Board's official page and look for a breach notice. If you took the SAT, assume your data was in scope.",
+          "5. Will you be next?\n\nAI tools make it easier for attackers to target anyone. Take one step today: freeze your credit. It takes 10 minutes and it's free."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Hackers breached the College Board and stole SAT data.",
+          "They used AI to speed up the attack.",
+          "Now millions of students' personal information is exposed.",
+          "Check the College Board site to see if you're affected.",
+          "Freeze your credit today—it's free and takes minutes."
+        ]
+      },
+      "instagram": {
+        "caption": "If you took the SAT, your personal data may already be in someone else's hands.\n\nHackers breached the College Board, and test taker information was exposed. The board hasn't said how many students are affected. 🔓\n\nWhat makes this different: the attackers used AI to move through the system faster than any human could.\n\nFor anyone who creates or publishes content, this is the new baseline — AI-assisted intrusions are quicker and harder to catch, and your audience's data is part of the same risk surface. 🛡️\n\nGo to the College Board's official page and look for a breach notice. If you sat the SAT, assume you're in scope. Then freeze your credit — it's free and takes 10 minutes. ⏱️\n\nHave you checked yet? 👀"
+      }
+    },
+    "instagram_caption": "If you took the SAT, your personal data may already be in someone else's hands.\n\nHackers breached the College Board, and test taker information was exposed. The board hasn't said how many students are affected. 🔓\n\nWhat makes this different: the attackers used AI to move through the system faster than any human could.\n\nFor anyone who creates or publishes content, this is the new baseline — AI-assisted intrusions are quicker and harder to catch, and your audience's data is part of the same risk surface. 🛡️\n\nGo to the College Board's official page and look for a breach notice. If you sat the SAT, assume you're in scope. Then freeze your credit — it's free and takes 10 minutes. ⏱️\n\nHave you checked yet? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Did AI help hack your SAT scores?",
+        "description": "College Board says attackers used AI to speed up breach of SAT test taker data. Your scores may be exposed.",
+        "visual_hint": "Hacker silhouettes with glowing AI code",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "hacker computer code"
+      },
+      {
+        "hook": "SAT data breach: who opened the door?",
+        "description": "Hackers breached College Board, exposing SAT test taker data. They didn't work alone—AI assisted.",
+        "visual_hint": "Broken padlock on a test paper",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "broken padlock",
+        "image": "https://images.pexels.com/photos/20510328/pexels-photo-20510328.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "AI turned a breach into a race",
+        "description": "Attackers used AI to move faster through the system. The breach wasn't just a leak—it was a race.",
+        "visual_hint": "Speed lines through circuit board",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "circuit board motion",
+        "image": "https://images.pexels.com/photos/33798614/pexels-photo-33798614.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "How many students were affected?",
+        "description": "Millions of students' personal info may be compromised. College Board hasn't said how many.",
+        "visual_hint": "Student holding phone with alert",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "student phone alert",
+        "image": "https://images.pexels.com/photos/5905501/pexels-photo-5905501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Freeze your credit in 10 minutes",
+        "description": "Check College Board's official page for breach notice. If you took SAT, freeze your credit now.",
+        "visual_hint": "Hand locking credit card",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "credit card lock",
+        "image": "https://images.pexels.com/photos/8937443/pexels-photo-8937443.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+    "savedAt": "2026-12-01T08:11:41.660Z",
+    "sourceId": "0b7d301be1d87fd28df31391872db5d7"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "anthropic-says-its-ai-hasn-t-broken-current-encryp",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "pubDate": "2026-11-30T23:06:28.000Z",
+    "slides": [
+      "Anthropic says its AI can't break encryption — yet. Why test?",
+      "The company ran its model against real cryptographic defenses.",
+      "It failed, but found weaknesses in how systems are implemented.",
+      "Security teams should audit implementation, not just algorithms.",
+      "Test your own systems before someone else does."
+    ],
+    "thread_text": [
+      "1. Anthropic's AI fails at encryption\n\nBut the real story isn't the failure—it's what the test revealed about how systems are built.",
+      "2. Real-world crypto test\n\nAnthropic pitted its model against actual cryptographic defenses. Not simulations—real implementations.",
+      "3. Implementation cracks\n\nThe AI couldn't break the math, but it found weaknesses in how systems were put together.",
+      "4. Audit the implementation\n\nSecurity teams should focus on implementation flaws, not just algorithms. That's where attacks succeed.",
+      "5. Test your own systems\n\nRun a simulation with your own defenses. If you haven't, start there—before someone else does."
+    ],
+    "video_script": [
+      "Anthropic tested its AI against real encryption and it failed.",
+      "But the failure exposed weaknesses in how systems are implemented.",
+      "The model couldn't break the math, but found cracks in the setup.",
+      "Security teams should audit implementation, not just algorithms.",
+      "Test your own systems before someone else does."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Anthropic's AI fails at encryption\n\nBut the real story isn't the failure—it's what the test revealed about how systems are built.",
+          "2. Real-world crypto test\n\nAnthropic pitted its model against actual cryptographic defenses. Not simulations—real implementations.",
+          "3. Implementation cracks\n\nThe AI couldn't break the math, but it found weaknesses in how systems were put together.",
+          "4. Audit the implementation\n\nSecurity teams should focus on implementation flaws, not just algorithms. That's where attacks succeed.",
+          "5. Test your own systems\n\nRun a simulation with your own defenses. If you haven't, start there—before someone else does."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Anthropic tested its AI against real encryption and it failed.",
+          "But the failure exposed weaknesses in how systems are implemented.",
+          "The model couldn't break the math, but found cracks in the setup.",
+          "Security teams should audit implementation, not just algorithms.",
+          "Test your own systems before someone else does."
+        ]
+      },
+      "instagram": {
+        "caption": "The model couldn't crack the math, but it exposed weaknesses in how systems are actually built. 🔍\n\nAnthropic tested its AI against real cryptographic defenses, not simulations.\n\nIt failed to break encryption, but found flaws in implementation.\n\nThat's where real attacks succeed, not in the algorithms themselves. ⚠️\n\nIf you build or publish anything that relies on security, the weak point is probably how it's assembled, not the math underneath. 🛠️\n\nHave you ever audited your own implementation, or are you assuming the algorithm alone keeps you safe? 🤔"
+      }
+    },
+    "instagram_caption": "The model couldn't crack the math, but it exposed weaknesses in how systems are actually built. 🔍\n\nAnthropic tested its AI against real cryptographic defenses, not simulations.\n\nIt failed to break encryption, but found flaws in implementation.\n\nThat's where real attacks succeed, not in the algorithms themselves. ⚠️\n\nIf you build or publish anything that relies on security, the weak point is probably how it's assembled, not the math underneath. 🛠️\n\nHave you ever audited your own implementation, or are you assuming the algorithm alone keeps you safe? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "AI fails to break encryption. Why test?",
+        "description": "Anthropic's AI couldn't crack cryptographic defenses, but the test revealed weaknesses in how systems are built.",
+        "visual_hint": "AI model scanning encrypted data",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "encrypted data"
+      },
+      {
+        "hook": "Real crypto defenses, not simulations",
+        "description": "Anthropic pitted its model against actual cryptographic implementations—real defenses, not theoretical ones.",
+        "visual_hint": "Server rack with cryptographic locks",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server rack",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Math holds, but implementation cracks",
+        "description": "The AI couldn't break the math but found weaknesses in how systems were put together—implementation flaws are the real risk.",
+        "visual_hint": "Cracked code on digital screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "cracked code",
+        "image": "https://images.pexels.com/photos/31343288/pexels-photo-31343288.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit implementation, not just algorithms",
+        "description": "Security teams should focus on implementation flaws, not just algorithms—that's where attacks succeed.",
+        "visual_hint": "Security team reviewing system audit",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "audit checklist",
+        "image": "https://images.pexels.com/photos/8962472/pexels-photo-8962472.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test your systems before someone else does",
+        "description": "Run a simulation with your own defenses. If you haven't, start there—before someone else does.",
+        "visual_hint": "Person testing cybersecurity defenses",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "cybersecurity test",
+        "image": "https://images.pexels.com/photos/5475809/pexels-photo-5475809.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+    "savedAt": "2026-12-01T08:11:32.350Z",
+    "sourceId": "b4efd43d1264070b2daab6418fa5449b"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "amazon-launches-ai-office-apps-to-challenge-micros",
     "prompt_version": "1.0.0",
     "status": "published",
