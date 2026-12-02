@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-reportedly-plans-to-fundamentally-shift-sea",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "pubDate": "2026-12-01T20:45:10.000Z",
+  "slides": [
+    "Is Google Search about to stop being Google?",
+    "Its AI Mode now handles complex multi-step queries",
+    "But the shift may cost publishers their traffic entirely",
+    "Sites relying on search clicks must find new channels",
+    "Check your organic traffic sources this week"
+  ],
+  "thread_text": [
+    "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+    "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+    "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+    "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+    "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+  ],
+  "video_script": [
+    "Google Search just changed how it answers questions.",
+    "AI Mode gives full answers, not links to sites.",
+    "Publishers lose traffic when users never click through.",
+    "If search is your main channel, you need alternatives.",
+    "Check your top traffic sources this week."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+        "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+        "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+        "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+        "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google Search just changed how it answers questions.",
+        "AI Mode gives full answers, not links to sites.",
+        "Publishers lose traffic when users never click through.",
+        "If search is your main channel, you need alternatives.",
+        "Check your top traffic sources this week."
+      ]
+    },
+    "instagram": {
+      "caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖"
+    }
+  },
+  "instagram_caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖",
+  "carousel_slides": [
+    {
+      "hook": "Is Google Search killing itself?",
+      "description": "Google's AI Mode now answers complex queries directly, giving one answer instead of ten links. Publishers lose clicks and ad revenue.",
+      "visual_hint": "A search bar morphing into a single answer bubble",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "search engine"
+    },
+    {
+      "hook": "AI Mode handles multi-step queries",
+      "description": "Google's AI Mode processes complex multi-step queries, delivering one answer instead of ten links. That means fewer clicks for ranked sites.",
+      "visual_hint": "A flowchart collapsing into a single node",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "flowchart",
+      "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your traffic could vanish overnight",
+      "description": "When AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue.",
+      "visual_hint": "A website analytics graph dropping sharply",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "analytics chart",
+      "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Sites must find new channels now",
+      "description": "Sites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook is dying.",
+      "visual_hint": "A person using multiple devices to connect",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "person using laptop",
+      "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check your top traffic sources today",
+      "description": "Open your analytics now and list your top three traffic sources. If search is one, identify your backup channel this week.",
+      "visual_hint": "A hand pointing at a traffic source list",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "analytics dashboard",
+      "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-02T07:24:39.974Z",
+  "sourceId": "7c1ba4c115c883e15b6f09a42b1f6799"
+}

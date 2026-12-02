@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-will-allow-you-to-opt-out-of-ai-training-wi",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google will allow you to opt out of AI training without losing your search history",
+  "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "pubDate": "2026-12-01T22:15:33.000Z",
+  "slides": [
+    "Can you escape Google's AI without vanishing from search?",
+    "Google now offers a new opt-out toggle for AI training",
+    "But opting out may quietly degrade your search results",
+    "You must choose between privacy and search quality now",
+    "Check your settings today: decide what Google learns from you"
+  ],
+  "thread_text": [
+    "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+    "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+    "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+    "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+    "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+  ],
+  "video_script": [
+    "Google just added a new opt-out toggle for AI training.",
+    "But flipping it might quietly make your search results worse.",
+    "The same data powers personalization and ranking signals.",
+    "You now have to choose between privacy and search quality.",
+    "Check your Google settings today and decide what it learns."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+        "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+        "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+        "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+        "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google just added a new opt-out toggle for AI training.",
+        "But flipping it might quietly make your search results worse.",
+        "The same data powers personalization and ranking signals.",
+        "You now have to choose between privacy and search quality.",
+        "Check your Google settings today and decide what it learns."
+      ]
+    },
+    "instagram": {
+      "caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍"
+    }
+  },
+  "instagram_caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍",
+  "carousel_slides": [
+    {
+      "hook": "Is your search history training Google's AI?",
+      "description": "Google now lets you opt out of AI training, but doing so may quietly degrade your search results and personalization.",
+      "visual_hint": "Split screen: search bar vs AI brain",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "search engine"
+    },
+    {
+      "hook": "New toggle stops AI training, but what else?",
+      "description": "The opt-out blocks your data from feeding AI models, yet the same data powers ranking and personalization signals.",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "visual_hint": "Toggle switch with data flow arrows",
+      "image_query": "toggle switch",
+      "image": "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Opting out may quietly degrade your search results",
+      "description": "Google hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning.",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "visual_hint": "Graph showing relevance decline without label",
+      "image_query": "declining graph",
+      "image": "https://images.pexels.com/photos/8369831/pexels-photo-8369831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "You must choose: privacy or search quality",
+      "description": "Google frames it as a simple setting, but you're forced to pick between protecting your data and keeping the search experience.",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "visual_hint": "Person holding two glowing options",
+      "image_query": "person holding phone",
+      "image": "https://images.pexels.com/photos/11989314/pexels-photo-11989314.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check your Google settings before it decides for you",
+      "description": "Open your Google account privacy page and find the AI training toggle. Decide what Google learns from you today.",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "visual_hint": "Privacy settings page with toggle highlighted",
+      "image_query": "privacy settings",
+      "image": "https://images.pexels.com/photos/37592338/pexels-photo-37592338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-02T07:24:28.904Z",
+  "sourceId": "d938a956305919b26ff80904fb17b0d1"
+}

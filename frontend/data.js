@@ -2,6 +2,422 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "valve-cancels-indie-game-showcase-amid-a-deluge-of",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "pubDate": "2026-12-01T11:48:41.000Z",
+    "slides": [
+      "Why did Valve just cancel its own indie showcase?",
+      "The showcase was meant to spotlight small developers",
+      "But AI-generated games flooded submissions beyond control",
+      "Indie devs face harder discovery unless they prove human craft",
+      "Check Steam's next showcase for what survives the filter"
+    ],
+    "thread_text": [
+      "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+      "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+      "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+      "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+      "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+    ],
+    "video_script": [
+      "Valve canceled its indie showcase.",
+      "It was meant to spotlight small developers.",
+      "AI-generated games flooded submissions beyond control.",
+      "Indie devs now face harder discovery.",
+      "Check Steam's next showcase for what survives."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+          "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+          "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+          "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+          "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Valve canceled its indie showcase.",
+          "It was meant to spotlight small developers.",
+          "AI-generated games flooded submissions beyond control.",
+          "Indie devs now face harder discovery.",
+          "Check Steam's next showcase for what survives."
+        ]
+      },
+      "instagram": {
+        "caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍"
+      }
+    },
+    "instagram_caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍",
+    "carousel_slides": [
+      {
+        "hook": "AI slop killed Valve's indie showcase?",
+        "description": "Valve canceled its indie showcase after AI-generated submissions overwhelmed curation, robbing small devs of a key spotlight.",
+        "visual_hint": "Canceled event sign with red cross",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "canceled event sign"
+      },
+      {
+        "hook": "A showcase meant for human craft",
+        "description": "The event aimed to highlight small teams with original games, but synthetic entries flooded in faster than anyone could vet.",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "visual_hint": "Indie game developers at work",
+        "image_query": "game developers office",
+        "image": "https://images.pexels.com/photos/4792733/pexels-photo-4792733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Submissions exploded beyond control",
+        "description": "AI tools let anyone generate dozens of pitches overnight, making it impossible to separate real indie work from noise.",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "visual_hint": "Flood of digital documents on screen",
+        "image_query": "computer screen code",
+        "image": "https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Indie devs must prove human authorship",
+        "description": "Without trusted showcases, developers now face portfolio checks and behind-the-scenes proof to stand out.",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "visual_hint": "Hand holding game controller",
+        "image_query": "hand holding controller",
+        "image": "https://images.pexels.com/photos/6958472/pexels-photo-6958472.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this: watch Steam's next filter",
+        "description": "Check how Steam's next showcase filters AI submissions and test your store page against new human-craft criteria.",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "visual_hint": "Steam logo on computer screen",
+        "image_query": "steam logo screen",
+        "image": "https://images.pexels.com/photos/28842072/pexels-photo-28842072.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-02T07:25:02.452Z",
+    "sourceId": "7966d9e2b8e1abb0adbdf549cf2f65dc"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "nvidia-reveals-ai-servers-designed-for-spacex-sate",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "pubDate": "2026-12-01T14:55:32.000Z",
+    "slides": [
+      "Nvidia just put AI servers in orbit — why now?",
+      "SpaceX satellites will carry them starting next year",
+      "They process data in space, bypassing ground stations",
+      "Faster disaster alerts and defense responses become feasible",
+      "Ask: who controls AI above your country's airspace?"
+    ],
+    "thread_text": [
+      "1. AI Just Left Earth\n\nNvidia has put AI servers in orbit, and SpaceX satellites will carry them starting next year. That means data processing happens above us, not in ground stations.",
+      "2. No Ground Stations Needed\n\nBy processing data in space, these servers bypass terrestrial stations entirely. This cuts latency and extends reach to remote or disaster-hit areas where ground infrastructure fails.",
+      "3. Faster Alerts, Faster Defense\n\nDisaster alerts and defense responses become feasible in seconds instead of minutes. The same orbit that connects also watches — and decides.",
+      "4. Who Owns the Orbit?\n\nA private company now controls AI infrastructure above your country's airspace. There is no international treaty specifically governing AI servers in orbit.",
+      "5. Ask Your Government\n\nAsk your representative: who authorizes AI processing above our territory? If you don't know the answer, that's the problem."
+    ],
+    "video_script": [
+      "Nvidia just put AI servers in orbit.",
+      "SpaceX satellites will carry them next year.",
+      "They process data in space, skipping ground stations.",
+      "Faster disaster alerts and defense responses become possible.",
+      "But who controls AI above your country?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. AI Just Left Earth\n\nNvidia has put AI servers in orbit, and SpaceX satellites will carry them starting next year. That means data processing happens above us, not in ground stations.",
+          "2. No Ground Stations Needed\n\nBy processing data in space, these servers bypass terrestrial stations entirely. This cuts latency and extends reach to remote or disaster-hit areas where ground infrastructure fails.",
+          "3. Faster Alerts, Faster Defense\n\nDisaster alerts and defense responses become feasible in seconds instead of minutes. The same orbit that connects also watches — and decides.",
+          "4. Who Owns the Orbit?\n\nA private company now controls AI infrastructure above your country's airspace. There is no international treaty specifically governing AI servers in orbit.",
+          "5. Ask Your Government\n\nAsk your representative: who authorizes AI processing above our territory? If you don't know the answer, that's the problem."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Nvidia just put AI servers in orbit.",
+          "SpaceX satellites will carry them next year.",
+          "They process data in space, skipping ground stations.",
+          "Faster disaster alerts and defense responses become possible.",
+          "But who controls AI above your country?"
+        ]
+      },
+      "instagram": {
+        "caption": "Starting next year, satellites above your head will run AI servers — Nvidia built them, SpaceX will launch them.\n\nThese servers process data in orbit, skipping ground stations entirely. That means disaster alerts in seconds instead of minutes, reaching places where infrastructure is already down.\n\n🔧 For anyone filming or publishing from the field: your upload could route through space rather than a tower — faster, but through hardware you don't own.\n\nThere's no international treaty specifically covering AI servers in orbit. 🛰️ A private company controls infrastructure above your country's airspace.\n\nIf your government can't say who authorizes AI processing over your territory, that silence is the answer. 🌍"
+      }
+    },
+    "instagram_caption": "Starting next year, satellites above your head will run AI servers — Nvidia built them, SpaceX will launch them.\n\nThese servers process data in orbit, skipping ground stations entirely. That means disaster alerts in seconds instead of minutes, reaching places where infrastructure is already down.\n\n🔧 For anyone filming or publishing from the field: your upload could route through space rather than a tower — faster, but through hardware you don't own.\n\nThere's no international treaty specifically covering AI servers in orbit. 🛰️ A private company controls infrastructure above your country's airspace.\n\nIf your government can't say who authorizes AI processing over your territory, that silence is the answer. 🌍",
+    "carousel_slides": [
+      {
+        "hook": "Who controls AI above your airspace?",
+        "description": "Nvidia's orbital AI servers process data in space, bypassing ground stations and raising unanswered questions about sovereignty and control.",
+        "visual_hint": "Satellite orbiting Earth with glowing server racks",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "satellite earth orbit"
+      },
+      {
+        "hook": "SpaceX satellites to carry AI servers next year",
+        "description": "Starting next year, SpaceX satellites will host Nvidia AI servers, shifting data processing from Earth to orbit.",
+        "visual_hint": "Rocket launching with satellite payload",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "rocket launch satellite",
+        "image": "https://images.pexels.com/photos/41164063/pexels-photo-41164063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Data processed in space, no ground stations",
+        "description": "By bypassing terrestrial stations, these servers cut latency and extend reach to remote or disaster-hit areas.",
+        "visual_hint": "Satellite beaming data to remote area",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "satellite dish remote",
+        "image": "https://images.pexels.com/photos/18901338/pexels-photo-18901338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Faster disaster alerts and defense responses",
+        "description": "Processing in orbit enables seconds-fast alerts and defense actions, but the same orbit that connects also watches and decides.",
+        "visual_hint": "Control room with global map and alerts",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "control room monitors",
+        "image": "https://images.pexels.com/photos/39579122/pexels-photo-39579122.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and ask who authorizes orbital AI",
+        "description": "There's no international treaty governing AI servers in orbit. Ask your representative: who authorizes AI processing above our territory?",
+        "visual_hint": "Person holding phone with satellite app",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "person using smartphone",
+        "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-02T07:24:50.151Z",
+    "sourceId": "a40ba999d68f3803ee368925e84a021a"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "google-reportedly-plans-to-fundamentally-shift-sea",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "pubDate": "2026-12-01T20:45:10.000Z",
+    "slides": [
+      "Is Google Search about to stop being Google?",
+      "Its AI Mode now handles complex multi-step queries",
+      "But the shift may cost publishers their traffic entirely",
+      "Sites relying on search clicks must find new channels",
+      "Check your organic traffic sources this week"
+    ],
+    "thread_text": [
+      "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+      "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+      "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+      "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+      "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+    ],
+    "video_script": [
+      "Google Search just changed how it answers questions.",
+      "AI Mode gives full answers, not links to sites.",
+      "Publishers lose traffic when users never click through.",
+      "If search is your main channel, you need alternatives.",
+      "Check your top traffic sources this week."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+          "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+          "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+          "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+          "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Google Search just changed how it answers questions.",
+          "AI Mode gives full answers, not links to sites.",
+          "Publishers lose traffic when users never click through.",
+          "If search is your main channel, you need alternatives.",
+          "Check your top traffic sources this week."
+        ]
+      },
+      "instagram": {
+        "caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖"
+      }
+    },
+    "instagram_caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖",
+    "carousel_slides": [
+      {
+        "hook": "Is Google Search killing itself?",
+        "description": "Google's AI Mode now answers complex queries directly, giving one answer instead of ten links. Publishers lose clicks and ad revenue.",
+        "visual_hint": "A search bar morphing into a single answer bubble",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "search engine"
+      },
+      {
+        "hook": "AI Mode handles multi-step queries",
+        "description": "Google's AI Mode processes complex multi-step queries, delivering one answer instead of ten links. That means fewer clicks for ranked sites.",
+        "visual_hint": "A flowchart collapsing into a single node",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "flowchart",
+        "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your traffic could vanish overnight",
+        "description": "When AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue.",
+        "visual_hint": "A website analytics graph dropping sharply",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "analytics chart",
+        "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Sites must find new channels now",
+        "description": "Sites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook is dying.",
+        "visual_hint": "A person using multiple devices to connect",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "person using laptop",
+        "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check your top traffic sources today",
+        "description": "Open your analytics now and list your top three traffic sources. If search is one, identify your backup channel this week.",
+        "visual_hint": "A hand pointing at a traffic source list",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "analytics dashboard",
+        "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-02T07:24:39.974Z",
+    "sourceId": "7c1ba4c115c883e15b6f09a42b1f6799"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "google-will-allow-you-to-opt-out-of-ai-training-wi",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "pubDate": "2026-12-01T22:15:33.000Z",
+    "slides": [
+      "Can you escape Google's AI without vanishing from search?",
+      "Google now offers a new opt-out toggle for AI training",
+      "But opting out may quietly degrade your search results",
+      "You must choose between privacy and search quality now",
+      "Check your settings today: decide what Google learns from you"
+    ],
+    "thread_text": [
+      "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+      "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+      "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+      "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+      "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+    ],
+    "video_script": [
+      "Google just added a new opt-out toggle for AI training.",
+      "But flipping it might quietly make your search results worse.",
+      "The same data powers personalization and ranking signals.",
+      "You now have to choose between privacy and search quality.",
+      "Check your Google settings today and decide what it learns."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+          "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+          "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+          "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+          "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Google just added a new opt-out toggle for AI training.",
+          "But flipping it might quietly make your search results worse.",
+          "The same data powers personalization and ranking signals.",
+          "You now have to choose between privacy and search quality.",
+          "Check your Google settings today and decide what it learns."
+        ]
+      },
+      "instagram": {
+        "caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍"
+      }
+    },
+    "instagram_caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍",
+    "carousel_slides": [
+      {
+        "hook": "Is your search history training Google's AI?",
+        "description": "Google now lets you opt out of AI training, but doing so may quietly degrade your search results and personalization.",
+        "visual_hint": "Split screen: search bar vs AI brain",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "search engine"
+      },
+      {
+        "hook": "New toggle stops AI training, but what else?",
+        "description": "The opt-out blocks your data from feeding AI models, yet the same data powers ranking and personalization signals.",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "visual_hint": "Toggle switch with data flow arrows",
+        "image_query": "toggle switch",
+        "image": "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Opting out may quietly degrade your search results",
+        "description": "Google hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning.",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "visual_hint": "Graph showing relevance decline without label",
+        "image_query": "declining graph",
+        "image": "https://images.pexels.com/photos/8369831/pexels-photo-8369831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "You must choose: privacy or search quality",
+        "description": "Google frames it as a simple setting, but you're forced to pick between protecting your data and keeping the search experience.",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "visual_hint": "Person holding two glowing options",
+        "image_query": "person holding phone",
+        "image": "https://images.pexels.com/photos/11989314/pexels-photo-11989314.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check your Google settings before it decides for you",
+        "description": "Open your Google account privacy page and find the AI training toggle. Decide what Google learns from you today.",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "visual_hint": "Privacy settings page with toggle highlighted",
+        "image_query": "privacy settings",
+        "image": "https://images.pexels.com/photos/37592338/pexels-photo-37592338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-02T07:24:28.904Z",
+    "sourceId": "d938a956305919b26ff80904fb17b0d1"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "the-college-board-says-sat-test-taker-data-was-bre",
     "prompt_version": "1.0.0",
     "status": "published",

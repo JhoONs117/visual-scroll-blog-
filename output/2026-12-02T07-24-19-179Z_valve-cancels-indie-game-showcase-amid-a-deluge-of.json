@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "valve-cancels-indie-game-showcase-amid-a-deluge-of",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+  "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+  "pubDate": "2026-12-01T11:48:41.000Z",
+  "slides": [
+    "Why did Valve just cancel its own indie showcase?",
+    "The showcase was meant to spotlight small developers",
+    "But AI-generated games flooded submissions beyond control",
+    "Indie devs face harder discovery unless they prove human craft",
+    "Check Steam's next showcase for what survives the filter"
+  ],
+  "thread_text": [
+    "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+    "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+    "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+    "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+    "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+  ],
+  "video_script": [
+    "Valve canceled its indie showcase.",
+    "It was meant to spotlight small developers.",
+    "AI-generated games flooded submissions beyond control.",
+    "Indie devs now face harder discovery.",
+    "Check Steam's next showcase for what survives."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+        "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+        "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+        "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+        "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Valve canceled its indie showcase.",
+        "It was meant to spotlight small developers.",
+        "AI-generated games flooded submissions beyond control.",
+        "Indie devs now face harder discovery.",
+        "Check Steam's next showcase for what survives."
+      ]
+    },
+    "instagram": {
+      "caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍"
+    }
+  },
+  "instagram_caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍",
+  "carousel_slides": [
+    {
+      "hook": "AI slop killed Valve's indie showcase?",
+      "description": "Valve canceled its indie showcase after AI-generated submissions overwhelmed curation, robbing small devs of a key spotlight.",
+      "visual_hint": "Canceled event sign with red cross",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "canceled event sign"
+    },
+    {
+      "hook": "A showcase meant for human craft",
+      "description": "The event aimed to highlight small teams with original games, but synthetic entries flooded in faster than anyone could vet.",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "visual_hint": "Indie game developers at work",
+      "image_query": "game developers office",
+      "image": "https://images.pexels.com/photos/4792733/pexels-photo-4792733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Submissions exploded beyond control",
+      "description": "AI tools let anyone generate dozens of pitches overnight, making it impossible to separate real indie work from noise.",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "visual_hint": "Flood of digital documents on screen",
+      "image_query": "computer screen code",
+      "image": "https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Indie devs must prove human authorship",
+      "description": "Without trusted showcases, developers now face portfolio checks and behind-the-scenes proof to stand out.",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "visual_hint": "Hand holding game controller",
+      "image_query": "hand holding controller",
+      "image": "https://images.pexels.com/photos/6958472/pexels-photo-6958472.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this: watch Steam's next filter",
+      "description": "Check how Steam's next showcase filters AI submissions and test your store page against new human-craft criteria.",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "visual_hint": "Steam logo on computer screen",
+      "image_query": "steam logo screen",
+      "image": "https://images.pexels.com/photos/28842072/pexels-photo-28842072.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-02T07:25:02.452Z",
+  "sourceId": "7966d9e2b8e1abb0adbdf549cf2f65dc"
+}

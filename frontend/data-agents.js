@@ -3,6 +3,422 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "valve-cancels-indie-game-showcase-amid-a-deluge-of",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "pubDate": "2026-12-01T11:48:41.000Z",
+      "slides": [
+        "Why did Valve just cancel its own indie showcase?",
+        "The showcase was meant to spotlight small developers",
+        "But AI-generated games flooded submissions beyond control",
+        "Indie devs face harder discovery unless they prove human craft",
+        "Check Steam's next showcase for what survives the filter"
+      ],
+      "thread_text": [
+        "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+        "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+        "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+        "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+        "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+      ],
+      "video_script": [
+        "Valve canceled its indie showcase.",
+        "It was meant to spotlight small developers.",
+        "AI-generated games flooded submissions beyond control.",
+        "Indie devs now face harder discovery.",
+        "Check Steam's next showcase for what survives."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Valve just pulled the plug\n\nIts indie showcase was canceled after AI-generated submissions overwhelmed the curation team. Small devs lost their best spotlight.",
+            "2. A showcase built for humans\n\nThe event was designed to highlight small teams with original craft. Instead, it became a flood of synthetic entries no one could vet in time.",
+            "3. The submission flood\n\nAI tools let anyone generate dozens of game pitches overnight. Curators couldn't separate real indie work from automated noise, so they shut it down.",
+            "4. Discovery gets harder\n\nWithout trusted showcases, indie devs must now prove human authorship upfront. Expect more portfolio checks and behind-the-scenes proof.",
+            "5. Check Steam's next move\n\nWatch how the next Steam showcase filters submissions. If you're a dev, test your store page against their new human-craft criteria this week."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Valve canceled its indie showcase.",
+            "It was meant to spotlight small developers.",
+            "AI-generated games flooded submissions beyond control.",
+            "Indie devs now face harder discovery.",
+            "Check Steam's next showcase for what survives."
+          ]
+        },
+        "instagram": {
+          "caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍"
+        }
+      },
+      "instagram_caption": "Valve cancelled its indie showcase outright after AI-generated submissions swamped the curation team.\n\nThe event existed to spotlight small studios with original craft.\n\nInstead it got flooded with synthetic pitches no one could vet in time.\n\nCurators couldn't tell real indie work from automated noise, so they pulled the plug. 🎮\n\nWithout trusted showcases, indie devs now need to prove human authorship upfront — portfolio checks, behind-the-scenes proof, more friction before anyone even sees the game. 🧩\n\nIf you're a dev, your store page may soon be judged on human-craft criteria. Have you got proof of your process ready? 🔍",
+      "carousel_slides": [
+        {
+          "hook": "AI slop killed Valve's indie showcase?",
+          "description": "Valve canceled its indie showcase after AI-generated submissions overwhelmed curation, robbing small devs of a key spotlight.",
+          "visual_hint": "Canceled event sign with red cross",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "canceled event sign"
+        },
+        {
+          "hook": "A showcase meant for human craft",
+          "description": "The event aimed to highlight small teams with original games, but synthetic entries flooded in faster than anyone could vet.",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "visual_hint": "Indie game developers at work",
+          "image_query": "game developers office",
+          "image": "https://images.pexels.com/photos/4792733/pexels-photo-4792733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Submissions exploded beyond control",
+          "description": "AI tools let anyone generate dozens of pitches overnight, making it impossible to separate real indie work from noise.",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "visual_hint": "Flood of digital documents on screen",
+          "image_query": "computer screen code",
+          "image": "https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Indie devs must prove human authorship",
+          "description": "Without trusted showcases, developers now face portfolio checks and behind-the-scenes proof to stand out.",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "visual_hint": "Hand holding game controller",
+          "image_query": "hand holding controller",
+          "image": "https://images.pexels.com/photos/6958472/pexels-photo-6958472.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this: watch Steam's next filter",
+          "description": "Check how Steam's next showcase filters AI submissions and test your store page against new human-craft criteria.",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "visual_hint": "Steam logo on computer screen",
+          "image_query": "steam logo screen",
+          "image": "https://images.pexels.com/photos/28842072/pexels-photo-28842072.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-02T07:25:02.452Z",
+      "sourceId": "7966d9e2b8e1abb0adbdf549cf2f65dc"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "nvidia-reveals-ai-servers-designed-for-spacex-sate",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "pubDate": "2026-12-01T14:55:32.000Z",
+      "slides": [
+        "Nvidia just put AI servers in orbit — why now?",
+        "SpaceX satellites will carry them starting next year",
+        "They process data in space, bypassing ground stations",
+        "Faster disaster alerts and defense responses become feasible",
+        "Ask: who controls AI above your country's airspace?"
+      ],
+      "thread_text": [
+        "1. AI Just Left Earth\n\nNvidia has put AI servers in orbit, and SpaceX satellites will carry them starting next year. That means data processing happens above us, not in ground stations.",
+        "2. No Ground Stations Needed\n\nBy processing data in space, these servers bypass terrestrial stations entirely. This cuts latency and extends reach to remote or disaster-hit areas where ground infrastructure fails.",
+        "3. Faster Alerts, Faster Defense\n\nDisaster alerts and defense responses become feasible in seconds instead of minutes. The same orbit that connects also watches — and decides.",
+        "4. Who Owns the Orbit?\n\nA private company now controls AI infrastructure above your country's airspace. There is no international treaty specifically governing AI servers in orbit.",
+        "5. Ask Your Government\n\nAsk your representative: who authorizes AI processing above our territory? If you don't know the answer, that's the problem."
+      ],
+      "video_script": [
+        "Nvidia just put AI servers in orbit.",
+        "SpaceX satellites will carry them next year.",
+        "They process data in space, skipping ground stations.",
+        "Faster disaster alerts and defense responses become possible.",
+        "But who controls AI above your country?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. AI Just Left Earth\n\nNvidia has put AI servers in orbit, and SpaceX satellites will carry them starting next year. That means data processing happens above us, not in ground stations.",
+            "2. No Ground Stations Needed\n\nBy processing data in space, these servers bypass terrestrial stations entirely. This cuts latency and extends reach to remote or disaster-hit areas where ground infrastructure fails.",
+            "3. Faster Alerts, Faster Defense\n\nDisaster alerts and defense responses become feasible in seconds instead of minutes. The same orbit that connects also watches — and decides.",
+            "4. Who Owns the Orbit?\n\nA private company now controls AI infrastructure above your country's airspace. There is no international treaty specifically governing AI servers in orbit.",
+            "5. Ask Your Government\n\nAsk your representative: who authorizes AI processing above our territory? If you don't know the answer, that's the problem."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Nvidia just put AI servers in orbit.",
+            "SpaceX satellites will carry them next year.",
+            "They process data in space, skipping ground stations.",
+            "Faster disaster alerts and defense responses become possible.",
+            "But who controls AI above your country?"
+          ]
+        },
+        "instagram": {
+          "caption": "Starting next year, satellites above your head will run AI servers — Nvidia built them, SpaceX will launch them.\n\nThese servers process data in orbit, skipping ground stations entirely. That means disaster alerts in seconds instead of minutes, reaching places where infrastructure is already down.\n\n🔧 For anyone filming or publishing from the field: your upload could route through space rather than a tower — faster, but through hardware you don't own.\n\nThere's no international treaty specifically covering AI servers in orbit. 🛰️ A private company controls infrastructure above your country's airspace.\n\nIf your government can't say who authorizes AI processing over your territory, that silence is the answer. 🌍"
+        }
+      },
+      "instagram_caption": "Starting next year, satellites above your head will run AI servers — Nvidia built them, SpaceX will launch them.\n\nThese servers process data in orbit, skipping ground stations entirely. That means disaster alerts in seconds instead of minutes, reaching places where infrastructure is already down.\n\n🔧 For anyone filming or publishing from the field: your upload could route through space rather than a tower — faster, but through hardware you don't own.\n\nThere's no international treaty specifically covering AI servers in orbit. 🛰️ A private company controls infrastructure above your country's airspace.\n\nIf your government can't say who authorizes AI processing over your territory, that silence is the answer. 🌍",
+      "carousel_slides": [
+        {
+          "hook": "Who controls AI above your airspace?",
+          "description": "Nvidia's orbital AI servers process data in space, bypassing ground stations and raising unanswered questions about sovereignty and control.",
+          "visual_hint": "Satellite orbiting Earth with glowing server racks",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "satellite earth orbit"
+        },
+        {
+          "hook": "SpaceX satellites to carry AI servers next year",
+          "description": "Starting next year, SpaceX satellites will host Nvidia AI servers, shifting data processing from Earth to orbit.",
+          "visual_hint": "Rocket launching with satellite payload",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "rocket launch satellite",
+          "image": "https://images.pexels.com/photos/41164063/pexels-photo-41164063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Data processed in space, no ground stations",
+          "description": "By bypassing terrestrial stations, these servers cut latency and extend reach to remote or disaster-hit areas.",
+          "visual_hint": "Satellite beaming data to remote area",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "satellite dish remote",
+          "image": "https://images.pexels.com/photos/18901338/pexels-photo-18901338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Faster disaster alerts and defense responses",
+          "description": "Processing in orbit enables seconds-fast alerts and defense actions, but the same orbit that connects also watches and decides.",
+          "visual_hint": "Control room with global map and alerts",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "control room monitors",
+          "image": "https://images.pexels.com/photos/39579122/pexels-photo-39579122.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and ask who authorizes orbital AI",
+          "description": "There's no international treaty governing AI servers in orbit. Ask your representative: who authorizes AI processing above our territory?",
+          "visual_hint": "Person holding phone with satellite app",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person using smartphone",
+          "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-02T07:24:50.151Z",
+      "sourceId": "a40ba999d68f3803ee368925e84a021a"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "google-reportedly-plans-to-fundamentally-shift-sea",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "pubDate": "2026-12-01T20:45:10.000Z",
+      "slides": [
+        "Is Google Search about to stop being Google?",
+        "Its AI Mode now handles complex multi-step queries",
+        "But the shift may cost publishers their traffic entirely",
+        "Sites relying on search clicks must find new channels",
+        "Check your organic traffic sources this week"
+      ],
+      "thread_text": [
+        "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+        "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+        "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+        "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+        "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+      ],
+      "video_script": [
+        "Google Search just changed how it answers questions.",
+        "AI Mode gives full answers, not links to sites.",
+        "Publishers lose traffic when users never click through.",
+        "If search is your main channel, you need alternatives.",
+        "Check your top traffic sources this week."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google Search Is Changing\n\nGoogle's AI Mode now handles complex multi-step queries directly, giving you one answer instead of ten links. That means fewer clicks for the sites that used to rank.",
+            "2. The Click Disappears\n\nWhen AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue — and the content still gets used.",
+            "3. Publishers Face a Squeeze\n\nSites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook of ranking and waiting is dying.",
+            "4. Your Traffic Mix Matters\n\nIf most of your visitors arrive from search, this shift hits your bottom line directly. Diversifying isn't optional anymore — it's survival.",
+            "5. Check Your Sources Now\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, ask: what's your backup channel if those clicks shrink? Start there this week."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google Search just changed how it answers questions.",
+            "AI Mode gives full answers, not links to sites.",
+            "Publishers lose traffic when users never click through.",
+            "If search is your main channel, you need alternatives.",
+            "Check your top traffic sources this week."
+          ]
+        },
+        "instagram": {
+          "caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖"
+        }
+      },
+      "instagram_caption": "Writers who spent a decade ranking now get one paragraph and zero clicks.\n\nGoogle reportedly plans to \"fundamentally shift\" Search with an AI Mode that handles complex multi-step queries and answers directly instead of listing links. 📉\n\nFewer clicks means fewer visits, and for publishers that's less ad revenue on content that still gets used to build the answer.\n\nIf most of your visitors come from search, this hits your bottom line first — newsletters, communities and direct channels stop being optional. 🧩\n\nOpen your analytics today and list your top three traffic sources. If search is one of them, what's your backup channel if those clicks shrink? 👇\n\nGive this a save before you check. 🔖",
+      "carousel_slides": [
+        {
+          "hook": "Is Google Search killing itself?",
+          "description": "Google's AI Mode now answers complex queries directly, giving one answer instead of ten links. Publishers lose clicks and ad revenue.",
+          "visual_hint": "A search bar morphing into a single answer bubble",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "search engine"
+        },
+        {
+          "hook": "AI Mode handles multi-step queries",
+          "description": "Google's AI Mode processes complex multi-step queries, delivering one answer instead of ten links. That means fewer clicks for ranked sites.",
+          "visual_hint": "A flowchart collapsing into a single node",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "flowchart",
+          "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your traffic could vanish overnight",
+          "description": "When AI answers without sending users to sources, publishers lose the traffic they've relied on for years. No visit means no ad revenue.",
+          "visual_hint": "A website analytics graph dropping sharply",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "analytics chart",
+          "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Sites must find new channels now",
+          "description": "Sites built on search clicks must find new channels fast — newsletters, communities, direct relationships. The old playbook is dying.",
+          "visual_hint": "A person using multiple devices to connect",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "person using laptop",
+          "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Check your top traffic sources today",
+          "description": "Open your analytics now and list your top three traffic sources. If search is one, identify your backup channel this week.",
+          "visual_hint": "A hand pointing at a traffic source list",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "analytics dashboard",
+          "image": "https://images.pexels.com/photos/7948070/pexels-photo-7948070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-02T07:24:39.974Z",
+      "sourceId": "7c1ba4c115c883e15b6f09a42b1f6799"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "google-will-allow-you-to-opt-out-of-ai-training-wi",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "pubDate": "2026-12-01T22:15:33.000Z",
+      "slides": [
+        "Can you escape Google's AI without vanishing from search?",
+        "Google now offers a new opt-out toggle for AI training",
+        "But opting out may quietly degrade your search results",
+        "You must choose between privacy and search quality now",
+        "Check your settings today: decide what Google learns from you"
+      ],
+      "thread_text": [
+        "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+        "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+        "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+        "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+        "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+      ],
+      "video_script": [
+        "Google just added a new opt-out toggle for AI training.",
+        "But flipping it might quietly make your search results worse.",
+        "The same data powers personalization and ranking signals.",
+        "You now have to choose between privacy and search quality.",
+        "Check your Google settings today and decide what it learns."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google's new opt-out toggle\n\nGoogle now offers a way to exclude your data from AI training. But the trade-off isn't obvious—opting out may quietly degrade your search results.",
+            "2. What the toggle really does\n\nIt stops your interactions from feeding Google's AI models. That sounds clean, but the same data also powers personalization and ranking signals.",
+            "3. The hidden cost of opting out\n\nGoogle hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning, no label.",
+            "4. Privacy vs. quality, no middle ground\n\nYou're forced to pick a side: protect your data or keep the search experience you're used to. Google frames it as a simple setting, not a trade-off.",
+            "5. Check your settings now\n\nOpen your Google account privacy page and find the AI training toggle. Decide what Google learns from you—before it decides for you."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google just added a new opt-out toggle for AI training.",
+            "But flipping it might quietly make your search results worse.",
+            "The same data powers personalization and ranking signals.",
+            "You now have to choose between privacy and search quality.",
+            "Check your Google settings today and decide what it learns."
+          ]
+        },
+        "instagram": {
+          "caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍"
+        }
+      },
+      "instagram_caption": "There's now a switch in your Google account that keeps your data out of AI training. 🎛️\n\nIt stops your searches and interactions from feeding the models. But the same data also powers your personalization and ranking.\n\nOpt out and Google admits results may get less relevant — no warning, no label. ⚠️\n\nIf you publish or run a site, your visibility in search could shift as fewer people feed the system.\n\nSo: privacy or the search you're used to. Google calls it a setting, not a trade-off.\n\nGo to your Google privacy page, find the AI training toggle, and decide what it learns from you. 🔍",
+      "carousel_slides": [
+        {
+          "hook": "Is your search history training Google's AI?",
+          "description": "Google now lets you opt out of AI training, but doing so may quietly degrade your search results and personalization.",
+          "visual_hint": "Split screen: search bar vs AI brain",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "search engine"
+        },
+        {
+          "hook": "New toggle stops AI training, but what else?",
+          "description": "The opt-out blocks your data from feeding AI models, yet the same data powers ranking and personalization signals.",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "visual_hint": "Toggle switch with data flow arrows",
+          "image_query": "toggle switch",
+          "image": "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Opting out may quietly degrade your search results",
+          "description": "Google hasn't detailed how much search quality drops. Early signals suggest less relevant results and weaker recommendations—no warning.",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "visual_hint": "Graph showing relevance decline without label",
+          "image_query": "declining graph",
+          "image": "https://images.pexels.com/photos/8369831/pexels-photo-8369831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "You must choose: privacy or search quality",
+          "description": "Google frames it as a simple setting, but you're forced to pick between protecting your data and keeping the search experience.",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "visual_hint": "Person holding two glowing options",
+          "image_query": "person holding phone",
+          "image": "https://images.pexels.com/photos/11989314/pexels-photo-11989314.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Check your Google settings before it decides for you",
+          "description": "Open your Google account privacy page and find the AI training toggle. Decide what Google learns from you today.",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "visual_hint": "Privacy settings page with toggle highlighted",
+          "image_query": "privacy settings",
+          "image": "https://images.pexels.com/photos/37592338/pexels-photo-37592338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-02T07:24:28.904Z",
+      "sourceId": "d938a956305919b26ff80904fb17b0d1"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "the-college-board-says-sat-test-taker-data-was-bre",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -222156,6 +222572,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "dolce-di-natale-in-15-minuti",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Dolce di Natale in 15 minuti",
+      "link": "https://ricette.giallozafferano.it/Dolce-di-Natale-in-15-minuti.html",
+      "pubDate": "Tue, 01 Dec 2026 12:08:00 +0100",
+      "content": "Dolce di Natale in 15 minuti Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Dolci Torte Dolce di Natale in 15 minuti /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 332,9 Calorie per porzione Energia Kcal 332,9 Carboidrati g 36,7 &nbsp;&nbsp;di cui zuccheri g 20,4 Proteine g 7,8 Grassi g 17,8 &nbsp;&nbsp;di cui saturi g 9,6 Fibre g 2,5 Colesterolo mg 32,1 Sodio mg 230,6 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Vegetariano Difficoltà: Facile Preparazione: 15 min Cottura: 5 min Dosi per: 8 persone Costo: Basso Nota + il tempo di raffreddamento in frigo (almeno 3-4 h) Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il dolce di Natale in 15 minuti è la ricetta perfetta per portare in tavola un dessert delle feste goloso e scenografico senza trascorrere troppo tempo in cucina. Un dolce senza forno che ricorda nella forma una charlotte , con un guscio di savoiardi inzuppati nel latte che racchiude una morbida crema dalla consistenza simile a quella di un budino al cioccolato . A renderlo ancora più bello è la decorazione con ciuffetti di panna montata, ribes rosso e aghi di rosmarino, che richiamano i colori natalizi. Questo dessert natalizio si prepara in soli 15 minuti con pochi semplici passaggi: il tempo di rassodamento in frigorifero farà il resto del lavoro e per questo è ideale da realizzare in anticipo, avendo cura di decorarlo poco prima di servirlo per un risultato ottimale. Se cercate un’alternativa originale per concludere in dolcezza il cenone della Vigilia o il pranzo del 25 , il dolce di Natale in 15 minuti è la ricetta che fa per voi! Scoprite altri dolci di Natale facili e senza cottura : Mattonella di Natale Torta di panettone Naked cake con panettone Zuccotto di pandoro 15-minute Christmas dessert Scopri anche Mattonella di Natale Naked cake di Natale Ciambella di Natale con Nutella® Sfoglia tutte INGREDIENTI 332,9 Calorie per porzione Per uno stampo da 22 cm Savoiardi 15 Latte intero 100 g Per la crema Latte intero 600 g Cioccolato fondente 100 g Formaggio fresco spalmabile 100 g Zucchero 80 g Amido di mais (maizena) 50 g Cacao amaro in polvere 15 g per decorare Panna fresca liquida 100 g Zucchero a velo 10 g Ribes q.b. Rosmarino q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare il Dolce di Natale in 15 minuti Per preparare il dolce di Natale in 15 minuti, per prima cosa foderate con pellicola l’interno di uno stampo del diametro di 22 cm 1 . Tagliate i savoiardi a metà 2 e bagnateli velocemente nel latte 3 . Posizionate i savoiardi lungo il bordo dello stampo con la parte tagliata rivolta verso l’alto 4 e tenete da parte. In un pentolino versate il latte, lo zucchero 5 e l’amido di mais 6 . Aggiungete anche il cacao amaro 7 e portate a bollore, mescolando bene per evitare grumi 8 . Quando il composto inizierà ad addensarsi, spegnete il fuoco e unite il cioccolato fondente tritato 9 . Incorporate anche il formaggio spalmabile 10 e amalgamate il tutto 11 fino ad ottenere una crema liscia e omogenea. Versate la crema ottenuta all’interno dello stampo 12 . Ricoprite la superficie con i savoiardi rimanenti, tagliati a metà e bagnati nel latte 13 14 . Coprite con pellicola e lasciate rassodare in frigorifero per almeno 3-4 ore 15 . Trascorso il tempo di rassodamento, versate in una ciotola la panna 16 e lo zucchero a velo 17 . Montate con le fruste elettriche 18 , poi trasferite la panna montata in un sac-à-poche con bocchetta a stella da 12 mm. Ora riprendete lo stampo dal frigorifero e capovolgetelo su un piatto 19 , poi eliminate la pellicola 20 . Decorate la parte centrale con dei ciuffetti di panna 21 . In ultimo, guarnite con ribes 22 e aghetti di rosmarino 23 . Il vostro dolce di Natale in 15 minuti è pronto per essere servito 24 ! Conservazione Il dolce di Natale in 15 minuti si può conservare in frigorifero per 2-3 giorni. E' preferibile decorarlo al momento di servirlo. Consiglio Il formaggio spalmabile si può sostituire con la stessa dose di mascarpone. Al posto dei ribes, potete utilizzare lamponi, chicchi di melagrana, scaglie di cioccolato o granella di pistacchi. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Zucchero Cioccolato Latte Rosmarino Ribes Savoiardi Amido di mais Scopri tutto sugli ingredienti Presente in: Dolci al cioccolato , Dolci freddi , Ricette sfiziose , Piatti freddi , Torte fredde STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Mattonella di Natale 1 4.8 Naked cake di Natale 6 5.0 Ciambella di Natale con Nutella® 1 3.8 Pandoro farcito 85 4.4 Alberelli di pandoro con crema pasticcera e ribes 61 4.0 Tortini di Natale dolci con Pavesini 3.1 Zuppa inglese di colomba 4.6 Corona di pandoro 37 4.4 ULTIME RICETTE Cappon magro 5.0 Ghirlanda di bigné al caffè 5.0 Dolce di Natale in 15 minuti 5.0 SCOPRI Stella di natale dolce Dolci semplici e veloci Dolci veloci Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Dolci Mattonella di Natale 1 4.8 La mattonella di Natale è un dolce a strati senza cottura molto facile e veloce da preparare, perfetto per concludere il cenone della Vigilia! Vai alla ricetta Dolci Naked cake di Natale 6 5.0 La naked cake di Natale è una scenografica torta multistrato per le feste con pan di spagna alla cannella e crema alla vaniglia. Scopri la ricetta! Vai alla ricetta Dolci Ciambella di Natale con Nutella® 1 3.8 La ciambella di Natale con Nutella® è un dolce morbido e goloso perfetto per le feste natalizie. Scopri dosi e procedimento per preparare la ricetta! Vai alla ricetta Dolci Pandoro farcito 85 4.4 Il pandoro farcito è arricchito con crema diplomatica, mirtilli e ribes, un modo semplice e goloso per servire il dolce di Natale! Scopri la ricetta. Vai alla ricetta Dolci Alberelli di pandoro con crema pasticcera e ribes 61 4.0 Gli alberelli di pandoro crema pasticcera e ribes, sono degli golosi e allegri pandorini farciti, ideali da servire come dessert delle feste. Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Dolce di Natale scenografico senza forno, in 15 minuti",
+        "Savoiardi, latte, cioccolato fondente, formaggio spalmabile",
+        "Fodera lo stampo e crea il guscio di savoiardi",
+        "Versa la crema tiepida e chiudi con savoiardi",
+        "Decora con panna, ribes e rosmarino: colori natalizi"
+      ],
+      "instagram_caption": "Il tuo Natale salva-serata esiste, e si prepara in 15 minuti senza forno 🎄\nSavoiardi che avvolgono una crema vellutata al cioccolato fondente e formaggio spalmabile, un guscio goloso da aprire a cucchiaiate.\nBasta fodera lo stampo, versa la crema tiepida, chiudi e lascia che la magia faccia il resto.\nPanna montata, ribes e un rametto di rosmarino per un tocco scenografico dai colori natalizi 🍓\nSalva il post e provala questo weekend ✨",
+      "formats": {
+        "instagram": {
+          "caption": "Il tuo Natale salva-serata esiste, e si prepara in 15 minuti senza forno 🎄\nSavoiardi che avvolgono una crema vellutata al cioccolato fondente e formaggio spalmabile, un guscio goloso da aprire a cucchiaiate.\nBasta fodera lo stampo, versa la crema tiepida, chiudi e lascia che la magia faccia il resto.\nPanna montata, ribes e un rametto di rosmarino per un tocco scenografico dai colori natalizi 🍓\nSalva il post e provala questo weekend ✨"
+        },
+        "tiktok": {
+          "script": [
+            "Dolce di Natale senza forno, pronto in 15 minuti!",
+            "Mi servono savoiardi, latte, cioccolato fondente e formaggio spalmabile.",
+            "Fodero lo stampo e creo il guscio con i savoiardi.",
+            "Verso la crema tiepida e chiudo con altri savoiardi.",
+            "Decoro con panna, ribes e rosmarino: che colori natalizi!"
+          ]
+        },
+        "x": {
+          "thread": [
+            "Un dolce di Natale scenografico, senza forno, in 15 minuti. Sì, hai letto bene. E no, non è una promessa da social: è la ricetta che ti salva il pranzo della vigilia. 🎄",
+            "Ti servono solo 4 cose: savoiardi, latte, cioccolato fondente e formaggio spalmabile. Niente uova, niente fruste elettriche, niente panico dell'ultimo minuto.",
+            "Fodera lo stampo con pellicola e crea il guscio di savoiardi. Il gesto chiave? Inzuppali nel latte per un secondo, non di più: devono restare integri, non diventare poltiglia.",
+            "Sciogli il cioccolato con il formaggio spalmabile e versa la crema tiepida (non calda, o scioglie tutto). Chiudi con un altro strato di savoiardi e lascia riposare 10 minuti.",
+            "Capovolgi, decora con panna, ribes e rosmarino: rosso, bianco e verde in un colpo d'occhio natalizio. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Dolce di Natale senza forno, pronto in 15 minuti!",
+        "Mi servono savoiardi, latte, cioccolato fondente e formaggio spalmabile.",
+        "Fodero lo stampo e creo il guscio con i savoiardi.",
+        "Verso la crema tiepida e chiudo con altri savoiardi.",
+        "Decoro con panna, ribes e rosmarino: che colori natalizi!"
+      ],
+      "thread_text": [
+        "Un dolce di Natale scenografico, senza forno, in 15 minuti. Sì, hai letto bene. E no, non è una promessa da social: è la ricetta che ti salva il pranzo della vigilia. 🎄",
+        "Ti servono solo 4 cose: savoiardi, latte, cioccolato fondente e formaggio spalmabile. Niente uova, niente fruste elettriche, niente panico dell'ultimo minuto.",
+        "Fodera lo stampo con pellicola e crea il guscio di savoiardi. Il gesto chiave? Inzuppali nel latte per un secondo, non di più: devono restare integri, non diventare poltiglia.",
+        "Sciogli il cioccolato con il formaggio spalmabile e versa la crema tiepida (non calda, o scioglie tutto). Chiudi con un altro strato di savoiardi e lascia riposare 10 minuti.",
+        "Capovolgi, decora con panna, ribes e rosmarino: rosso, bianco e verde in un colpo d'occhio natalizio. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Dolce di Natale in 15 minuti",
+          "description": "Un dessert scenografico senza forno, pronto in un lampo: perfetto per le feste.",
+          "visual_hint": "dolce natalizio scenografico",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "christmas dessert"
+        },
+        {
+          "hook": "Pochi ingredienti, magia natalizia",
+          "description": "Savoiardi, cioccolato fondente e formaggio spalmabile: la base cremosa e golosa.",
+          "visual_hint": "ingredienti dolce natalizio",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "chocolate cream ingredients",
+          "image": "https://images.pexels.com/photos/4791267/pexels-photo-4791267.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Crea il guscio di savoiardi",
+          "description": "Fodera lo stampo con i savoiardi per un guscio croccante che avvolge la crema.",
+          "visual_hint": "savoiardi nello stampo",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "ladyfingers mold",
+          "image": "https://images.pexels.com/photos/29721423/pexels-photo-29721423.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Versa la crema tiepida",
+          "description": "Chiudi con altri savoiardi e lascia riposare: il dolce prende forma senza forno.",
+          "visual_hint": "crema tiepida su savoiardi",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "pouring cream dessert",
+          "image": "https://images.pexels.com/photos/8753561/pexels-photo-8753561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Decora con colori natalizi",
+          "description": "Panna, ribes e rosmarino per un tocco finale scenografico e festoso.",
+          "visual_hint": "decorazione natalizia dolce",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "christmas dessert decoration",
+          "image": "https://images.pexels.com/photos/35227483/pexels-photo-35227483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "dessert",
+      "signature_ingredients": [
+        "savoiardi",
+        "cioccolato fondente",
+        "formaggio spalmabile"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36917/Dolce-di-Natale-in-15-minuti_1200x800_wm.jpg",
+      "savedAt": "2026-12-02T07:31:11.496Z",
+      "sourceId": "fa77232e9fd8eb87db5a25bd19b7da07"
+    },
     {
       "schema_version": 2,
       "agent": "food",
