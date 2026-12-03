@@ -3,6 +3,214 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "instagram-bans-unlabeled-realistic-ai-content-from",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "pubDate": "2026-12-02T16:00:00.000Z",
+      "slides": [
+        "Can Instagram still tell what's real anymore?",
+        "It now demotes unlabeled realistic AI content",
+        "Including photorealistic images and video, not text",
+        "Creators who label AI keep recommendation reach",
+        "Check your own feeds: how much is AI?"
+      ],
+      "thread_text": [
+        "1. Instagram plays detective\n\nIt now demotes unlabeled realistic AI content, including photorealistic images and video. Text is not affected. Creators who label AI keep their recommendation reach.",
+        "2. Label or lose reach\n\nInstagram is punishing unlabeled AI content by reducing its spread. Labeled AI content still gets recommended. The platform is forcing creators to be transparent.",
+        "3. Photos and videos only\n\nText posts are exempt from this AI labeling rule. Instagram focuses on visual realism. This means fake news in text form still slips through.",
+        "4. Your feed, your test\n\nScroll your feed and spot AI images. Are they labeled? If not, they might be demoted. Check how much AI you see daily.",
+        "5. Audit your feed now\n\nOpen Instagram and count how many posts look AI-generated. Are they labeled? If not, ask why."
+      ],
+      "video_script": [
+        "Instagram now demotes unlabeled realistic AI content.",
+        "That means photorealistic images and video, not text.",
+        "Creators who label AI keep their recommendation reach.",
+        "So labeling is now a strategy, not just honesty.",
+        "Check your feed: how much AI is unlabeled?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Instagram plays detective\n\nIt now demotes unlabeled realistic AI content, including photorealistic images and video. Text is not affected. Creators who label AI keep their recommendation reach.",
+            "2. Label or lose reach\n\nInstagram is punishing unlabeled AI content by reducing its spread. Labeled AI content still gets recommended. The platform is forcing creators to be transparent.",
+            "3. Photos and videos only\n\nText posts are exempt from this AI labeling rule. Instagram focuses on visual realism. This means fake news in text form still slips through.",
+            "4. Your feed, your test\n\nScroll your feed and spot AI images. Are they labeled? If not, they might be demoted. Check how much AI you see daily.",
+            "5. Audit your feed now\n\nOpen Instagram and count how many posts look AI-generated. Are they labeled? If not, ask why."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Instagram now demotes unlabeled realistic AI content.",
+            "That means photorealistic images and video, not text.",
+            "Creators who label AI keep their recommendation reach.",
+            "So labeling is now a strategy, not just honesty.",
+            "Check your feed: how much AI is unlabeled?"
+          ]
+        },
+        "instagram": {
+          "caption": "If your post looks AI-generated but isn't labeled, Instagram now shows it to fewer people.\n\nThe platform demotes unlabeled realistic AI content from recommendations — photorealistic images and video only. 📸 Text posts are exempt, so fake news in written form still slips through.\n\nLabel your AI content and your recommendation reach stays intact. Skip the label and you lose distribution.\n\nScroll your feed now: how many images look AI-made, and how many actually carry a label? 👀"
+        }
+      },
+      "instagram_caption": "If your post looks AI-generated but isn't labeled, Instagram now shows it to fewer people.\n\nThe platform demotes unlabeled realistic AI content from recommendations — photorealistic images and video only. 📸 Text posts are exempt, so fake news in written form still slips through.\n\nLabel your AI content and your recommendation reach stays intact. Skip the label and you lose distribution.\n\nScroll your feed now: how many images look AI-made, and how many actually carry a label? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Can Instagram still tell what's real?",
+          "description": "It now demotes unlabeled realistic AI content, including photorealistic images and video. Text is unaffected. Creators who label AI keep reach.",
+          "visual_hint": "Split screen: real photo vs AI photo",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "photo camera"
+        },
+        {
+          "hook": "Label or lose your recommendation reach",
+          "description": "Unlabeled AI content gets reduced spread. Labeled AI content still gets recommended. The platform forces transparency on creators.",
+          "visual_hint": "AI label tag on a post",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "social media icons",
+          "image": "https://images.pexels.com/photos/11681097/pexels-photo-11681097.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Photos and videos only, text exempt",
+          "description": "Text posts are exempt from this AI labeling rule. Instagram focuses on visual realism. Fake news in text form still slips through.",
+          "visual_hint": "Text post with no label",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "text message screen",
+          "image": "https://images.pexels.com/photos/9898392/pexels-photo-9898392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your feed is the real test",
+          "description": "Scroll your feed and spot AI images. Are they labeled? If not, they might be demoted. Check how much AI you see daily.",
+          "visual_hint": "Hand scrolling phone feed",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone scrolling",
+          "image": "https://images.pexels.com/photos/17789086/pexels-photo-17789086.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Audit your feed now: count AI posts",
+          "description": "Open Instagram and count posts that look AI-generated. Are they labeled? If not, ask why. Save this and check your feed.",
+          "visual_hint": "Phone screen with AI posts",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "instagram app screen",
+          "image": "https://images.pexels.com/photos/3850266/pexels-photo-3850266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-03T09:38:28.473Z",
+      "sourceId": "db682fa5a93b33bc07b36c671189b484"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "google-says-its-new-gemini-4-voice-model-is-faster",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "pubDate": "2026-12-02T19:01:43.000Z",
+      "slides": [
+        "Why is Google racing to make AI speak first?",
+        "Gemini 4 is a voice model built for speed",
+        "It can start responding before you finish talking",
+        "That means interactions feel less like waiting for a machine",
+        "Ask yourself: do you want AI that anticipates you?"
+      ],
+      "thread_text": [
+        "1. Google's split-second bet\n\nGemini 4 is a voice model engineered to reply before you stop speaking. Google is betting that latency, not intelligence, decides the next AI winner.",
+        "2. Speed as a strategy\n\nGoogle is racing to make AI speak first because whoever answers fastest owns the conversation. The model's architecture is optimized for reaction time over deep reasoning.",
+        "3. The interruption economy\n\nStarting a response mid-sentence means the AI can cut you off politely and finish your thought. That turns every pause into a data point about what you'll say next.",
+        "4. Waiting feels broken\n\nOnce you experience an AI that jumps in before you're done, every other chatbot feels like dial-up. The bar for 'natural' just moved from accurate to instant.",
+        "5. Do you want to be anticipated?\n\nTry a voice assistant today and notice how long you wait after speaking. If the pause annoys you, you already know why Google is sprinting."
+      ],
+      "video_script": [
+        "Google is racing to make AI speak before you finish.",
+        "Gemini 4 starts responding mid-sentence, cutting the wait.",
+        "That speed makes conversations feel less like talking to a machine.",
+        "But an AI that anticipates you can also interrupt you.",
+        "Ask yourself: do you want a voice assistant that jumps in?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google's split-second bet\n\nGemini 4 is a voice model engineered to reply before you stop speaking. Google is betting that latency, not intelligence, decides the next AI winner.",
+            "2. Speed as a strategy\n\nGoogle is racing to make AI speak first because whoever answers fastest owns the conversation. The model's architecture is optimized for reaction time over deep reasoning.",
+            "3. The interruption economy\n\nStarting a response mid-sentence means the AI can cut you off politely and finish your thought. That turns every pause into a data point about what you'll say next.",
+            "4. Waiting feels broken\n\nOnce you experience an AI that jumps in before you're done, every other chatbot feels like dial-up. The bar for 'natural' just moved from accurate to instant.",
+            "5. Do you want to be anticipated?\n\nTry a voice assistant today and notice how long you wait after speaking. If the pause annoys you, you already know why Google is sprinting."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google is racing to make AI speak before you finish.",
+            "Gemini 4 starts responding mid-sentence, cutting the wait.",
+            "That speed makes conversations feel less like talking to a machine.",
+            "But an AI that anticipates you can also interrupt you.",
+            "Ask yourself: do you want a voice assistant that jumps in?"
+          ]
+        },
+        "instagram": {
+          "caption": "Your next voice assistant might answer before you finish asking. Google says Gemini 4 is built for speed, and it can start talking mid-sentence instead of waiting for you to stop. 🎙️ That means fewer awkward pauses and interactions that feel less like waiting for a machine.\n\nThe trade-off is real: the model is optimized for reaction time over deep reasoning.\n\nFor anyone who writes, records, or publishes content, this raises the bar. 🚀 A tool that jumps in changes how you script, edit, and even think about pacing.\n\nWould you actually want an AI that anticipates what you're about to say? 👀"
+        }
+      },
+      "instagram_caption": "Your next voice assistant might answer before you finish asking. Google says Gemini 4 is built for speed, and it can start talking mid-sentence instead of waiting for you to stop. 🎙️ That means fewer awkward pauses and interactions that feel less like waiting for a machine.\n\nThe trade-off is real: the model is optimized for reaction time over deep reasoning.\n\nFor anyone who writes, records, or publishes content, this raises the bar. 🚀 A tool that jumps in changes how you script, edit, and even think about pacing.\n\nWould you actually want an AI that anticipates what you're about to say? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Why is Google racing to make AI speak first?",
+          "description": "Google is optimizing Gemini 4 for reaction time, betting that speed, not intelligence, will decide the next AI winner.",
+          "visual_hint": "Abstract speed lines and a glowing AI chip",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "computer chip"
+        },
+        {
+          "hook": "Gemini 4 is built for speed",
+          "description": "The voice model is engineered to prioritize quick responses, potentially sacrificing deep reasoning for faster interactions.",
+          "visual_hint": "Hand holding a smartphone with voice wave",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "smartphone voice",
+          "image": "https://images.pexels.com/photos/5083215/pexels-photo-5083215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "It can respond before you finish talking",
+          "description": "Gemini 4 starts replying mid-sentence, turning every pause into a data point about what you'll say next.",
+          "visual_hint": "Mouth speaking with sound waves and data points",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "sound waves",
+          "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "AI that anticipates you feels less like waiting",
+          "description": "Once you experience an AI that jumps in before you're done, every other chatbot feels like dial-up.",
+          "visual_hint": "Person looking surprised at a voice assistant",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "person using voice assistant",
+          "image": "https://images.pexels.com/photos/7188823/pexels-photo-7188823.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and test your voice assistant",
+          "description": "Try a voice assistant today and notice the pause after you speak. If it annoys you, you know why Google is sprinting.",
+          "visual_hint": "Finger tapping a smart speaker",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "smart speaker",
+          "image": "https://images.pexels.com/photos/1279107/pexels-photo-1279107.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+      "savedAt": "2026-12-03T09:38:20.785Z",
+      "sourceId": "3ef4e0d80cd94df6c4ee8390c7866ee9"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "valve-cancels-indie-game-showcase-amid-a-deluge-of",
       "prompt_version": "1.0.0",
       "status": "published",

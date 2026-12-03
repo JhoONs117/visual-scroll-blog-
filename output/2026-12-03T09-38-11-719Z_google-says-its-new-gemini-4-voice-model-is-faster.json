@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-says-its-new-gemini-4-voice-model-is-faster",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "pubDate": "2026-12-02T19:01:43.000Z",
+  "slides": [
+    "Why is Google racing to make AI speak first?",
+    "Gemini 4 is a voice model built for speed",
+    "It can start responding before you finish talking",
+    "That means interactions feel less like waiting for a machine",
+    "Ask yourself: do you want AI that anticipates you?"
+  ],
+  "thread_text": [
+    "1. Google's split-second bet\n\nGemini 4 is a voice model engineered to reply before you stop speaking. Google is betting that latency, not intelligence, decides the next AI winner.",
+    "2. Speed as a strategy\n\nGoogle is racing to make AI speak first because whoever answers fastest owns the conversation. The model's architecture is optimized for reaction time over deep reasoning.",
+    "3. The interruption economy\n\nStarting a response mid-sentence means the AI can cut you off politely and finish your thought. That turns every pause into a data point about what you'll say next.",
+    "4. Waiting feels broken\n\nOnce you experience an AI that jumps in before you're done, every other chatbot feels like dial-up. The bar for 'natural' just moved from accurate to instant.",
+    "5. Do you want to be anticipated?\n\nTry a voice assistant today and notice how long you wait after speaking. If the pause annoys you, you already know why Google is sprinting."
+  ],
+  "video_script": [
+    "Google is racing to make AI speak before you finish.",
+    "Gemini 4 starts responding mid-sentence, cutting the wait.",
+    "That speed makes conversations feel less like talking to a machine.",
+    "But an AI that anticipates you can also interrupt you.",
+    "Ask yourself: do you want a voice assistant that jumps in?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google's split-second bet\n\nGemini 4 is a voice model engineered to reply before you stop speaking. Google is betting that latency, not intelligence, decides the next AI winner.",
+        "2. Speed as a strategy\n\nGoogle is racing to make AI speak first because whoever answers fastest owns the conversation. The model's architecture is optimized for reaction time over deep reasoning.",
+        "3. The interruption economy\n\nStarting a response mid-sentence means the AI can cut you off politely and finish your thought. That turns every pause into a data point about what you'll say next.",
+        "4. Waiting feels broken\n\nOnce you experience an AI that jumps in before you're done, every other chatbot feels like dial-up. The bar for 'natural' just moved from accurate to instant.",
+        "5. Do you want to be anticipated?\n\nTry a voice assistant today and notice how long you wait after speaking. If the pause annoys you, you already know why Google is sprinting."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google is racing to make AI speak before you finish.",
+        "Gemini 4 starts responding mid-sentence, cutting the wait.",
+        "That speed makes conversations feel less like talking to a machine.",
+        "But an AI that anticipates you can also interrupt you.",
+        "Ask yourself: do you want a voice assistant that jumps in?"
+      ]
+    },
+    "instagram": {
+      "caption": "Your next voice assistant might answer before you finish asking. Google says Gemini 4 is built for speed, and it can start talking mid-sentence instead of waiting for you to stop. 🎙️ That means fewer awkward pauses and interactions that feel less like waiting for a machine.\n\nThe trade-off is real: the model is optimized for reaction time over deep reasoning.\n\nFor anyone who writes, records, or publishes content, this raises the bar. 🚀 A tool that jumps in changes how you script, edit, and even think about pacing.\n\nWould you actually want an AI that anticipates what you're about to say? 👀"
+    }
+  },
+  "instagram_caption": "Your next voice assistant might answer before you finish asking. Google says Gemini 4 is built for speed, and it can start talking mid-sentence instead of waiting for you to stop. 🎙️ That means fewer awkward pauses and interactions that feel less like waiting for a machine.\n\nThe trade-off is real: the model is optimized for reaction time over deep reasoning.\n\nFor anyone who writes, records, or publishes content, this raises the bar. 🚀 A tool that jumps in changes how you script, edit, and even think about pacing.\n\nWould you actually want an AI that anticipates what you're about to say? 👀",
+  "carousel_slides": [
+    {
+      "hook": "Why is Google racing to make AI speak first?",
+      "description": "Google is optimizing Gemini 4 for reaction time, betting that speed, not intelligence, will decide the next AI winner.",
+      "visual_hint": "Abstract speed lines and a glowing AI chip",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "computer chip"
+    },
+    {
+      "hook": "Gemini 4 is built for speed",
+      "description": "The voice model is engineered to prioritize quick responses, potentially sacrificing deep reasoning for faster interactions.",
+      "visual_hint": "Hand holding a smartphone with voice wave",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "smartphone voice",
+      "image": "https://images.pexels.com/photos/5083215/pexels-photo-5083215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It can respond before you finish talking",
+      "description": "Gemini 4 starts replying mid-sentence, turning every pause into a data point about what you'll say next.",
+      "visual_hint": "Mouth speaking with sound waves and data points",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "sound waves",
+      "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "AI that anticipates you feels less like waiting",
+      "description": "Once you experience an AI that jumps in before you're done, every other chatbot feels like dial-up.",
+      "visual_hint": "Person looking surprised at a voice assistant",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "person using voice assistant",
+      "image": "https://images.pexels.com/photos/7188823/pexels-photo-7188823.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this and test your voice assistant",
+      "description": "Try a voice assistant today and notice the pause after you speak. If it annoys you, you know why Google is sprinting.",
+      "visual_hint": "Finger tapping a smart speaker",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "smart speaker",
+      "image": "https://images.pexels.com/photos/1279107/pexels-photo-1279107.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+  "savedAt": "2026-12-03T09:38:20.785Z",
+  "sourceId": "3ef4e0d80cd94df6c4ee8390c7866ee9"
+}
