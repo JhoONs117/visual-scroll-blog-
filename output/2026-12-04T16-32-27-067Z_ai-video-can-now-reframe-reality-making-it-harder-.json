@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "ai-video-can-now-reframe-reality-making-it-harder-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "pubDate": "2026-12-04T12:00:00.000Z",
+  "slides": [
+    "What if video evidence can no longer be trusted?",
+    "Sora generates scenes indistinguishable from real footage",
+    "But viewers still spot flaws in motion physics",
+    "Verify footage sources before sharing anything viral",
+    "Assume every clip is synthetic until proven real"
+  ],
+  "thread_text": [
+    "1. When Seeing Isn't Believing\n\nOpenAI's Sora creates scenes that look exactly like real footage — and most viewers can't tell the difference. That changes what 'seeing is believing' actually means.",
+    "2. Motion Physics Still Betrays\n\nFor now, viewers can still catch small errors in how objects move. But those flaws are shrinking with every model update, not growing.",
+    "3. Source Check Before Sharing\n\nBefore you forward a viral clip, trace where it came from. If you can't find the original source, you can't verify the footage.",
+    "4. Default to Synthetic\n\nAssume every new clip is AI-generated until proven real. The burden of proof has flipped — authenticity is no longer the default.",
+    "5. What Would Convince You?\n\nNext time a shocking video lands in your feed, ask: what evidence would actually prove this is real? If you can't name it, don't share it."
+  ],
+  "video_script": [
+    "What if you can't trust video evidence anymore?",
+    "Sora makes scenes that look exactly like real footage.",
+    "For now, viewers still catch flaws in motion physics.",
+    "Always verify the source before sharing anything viral.",
+    "Assume every clip is AI until proven real."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. When Seeing Isn't Believing\n\nOpenAI's Sora creates scenes that look exactly like real footage — and most viewers can't tell the difference. That changes what 'seeing is believing' actually means.",
+        "2. Motion Physics Still Betrays\n\nFor now, viewers can still catch small errors in how objects move. But those flaws are shrinking with every model update, not growing.",
+        "3. Source Check Before Sharing\n\nBefore you forward a viral clip, trace where it came from. If you can't find the original source, you can't verify the footage.",
+        "4. Default to Synthetic\n\nAssume every new clip is AI-generated until proven real. The burden of proof has flipped — authenticity is no longer the default.",
+        "5. What Would Convince You?\n\nNext time a shocking video lands in your feed, ask: what evidence would actually prove this is real? If you can't name it, don't share it."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "What if you can't trust video evidence anymore?",
+        "Sora makes scenes that look exactly like real footage.",
+        "For now, viewers still catch flaws in motion physics.",
+        "Always verify the source before sharing anything viral.",
+        "Assume every clip is AI until proven real."
+      ]
+    },
+    "instagram": {
+      "caption": "A video you swear is real can now be generated from a single text prompt.\n\nOpenAI's Sora produces footage indistinguishable from real scenes for most viewers.\n\nThe only tell left is small errors in motion physics — and those shrink with every update.\n\nBefore you forward a viral clip, trace its original source. If you can't find it, you can't verify it. 🔍\n\nCreators now carry the burden of proof: authenticity is no longer the default. 🎥\n\nNext time a shocking video hits your feed, ask what evidence would actually prove it's real. If you can't name it, don't share it. 🤔"
+    }
+  },
+  "instagram_caption": "A video you swear is real can now be generated from a single text prompt.\n\nOpenAI's Sora produces footage indistinguishable from real scenes for most viewers.\n\nThe only tell left is small errors in motion physics — and those shrink with every update.\n\nBefore you forward a viral clip, trace its original source. If you can't find it, you can't verify it. 🔍\n\nCreators now carry the burden of proof: authenticity is no longer the default. 🎥\n\nNext time a shocking video hits your feed, ask what evidence would actually prove it's real. If you can't name it, don't share it. 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Can you still trust video evidence?",
+      "description": "OpenAI's Sora creates scenes indistinguishable from real footage, so 'seeing is believing' no longer holds.",
+      "visual_hint": "Split screen real vs AI video",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "video camera"
+    },
+    {
+      "hook": "AI video now fools most viewers",
+      "description": "Sora generates scenes that look exactly like real footage, making authenticity impossible to judge by eye alone.",
+      "visual_hint": "AI-generated cityscape with subtle glitch",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "futuristic city",
+      "image": "https://images.pexels.com/photos/20438293/pexels-photo-20438293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Motion physics still betrays AI clips",
+      "description": "Viewers can still catch small errors in how objects move, but those flaws shrink with every model update.",
+      "visual_hint": "Floating object with motion trails",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "motion blur",
+      "image": "https://images.pexels.com/photos/15666437/pexels-photo-15666437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Trace the source before you share",
+      "description": "If you can't find the original source of a viral clip, you can't verify the footage—so don't forward it.",
+      "visual_hint": "Hand holding phone with viral video",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "smartphone share",
+      "image": "https://images.pexels.com/photos/12886959/pexels-photo-12886959.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Assume every clip is synthetic",
+      "description": "Before sharing, ask what evidence would prove this is real. If you can't name it, don't share it.",
+      "visual_hint": "Question mark over video player",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "question mark",
+      "image": "https://images.pexels.com/photos/5428826/pexels-photo-5428826.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C79.327304458195&amp;w=1200",
+  "savedAt": "2026-12-04T16:32:42.093Z",
+  "sourceId": "4015bd1db3bfbeae1acf2fb8d28c8233"
+}

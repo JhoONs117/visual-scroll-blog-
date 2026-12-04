@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "openai-slapped-with-a-human-rights-complaint-over-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "pubDate": "2026-12-03T20:22:46.000Z",
+  "slides": [
+    "Why is OpenAI facing a human rights complaint?",
+    "The accusation centers on its climate pollution footprint",
+    "One complaint is enough to trigger a formal review",
+    "AI firms may soon face mandatory emissions disclosure",
+    "Ask your AI vendor for its emissions data today"
+  ],
+  "thread_text": [
+    "1. The complaint that matters\n\nOpenAI faces a human rights complaint over its climate pollution footprint. One filing could trigger a formal review of its environmental impact.",
+    "2. The accusation: emissions\n\nThe complaint centers on the company's energy use and carbon output from training and running large AI models. Critics say the scale is hidden from public view.",
+    "3. One complaint, formal review\n\nA single human rights complaint is enough to force a formal review. That means regulators may soon examine AI firms' environmental disclosures.",
+    "4. Mandatory disclosure ahead\n\nAI companies may soon have to report emissions data. Voluntary reporting could become a legal requirement, changing how firms operate.",
+    "5. Ask your vendor today\n\nAsk your AI vendor for its emissions data. If they can't provide it, ask why — and consider what that means for your own climate goals."
+  ],
+  "video_script": [
+    "OpenAI is facing a human rights complaint over its climate pollution.",
+    "The accusation focuses on the energy and emissions from AI models.",
+    "One complaint is enough to trigger a formal review.",
+    "AI firms may soon face mandatory emissions disclosure.",
+    "Ask your AI vendor for its emissions data today."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. The complaint that matters\n\nOpenAI faces a human rights complaint over its climate pollution footprint. One filing could trigger a formal review of its environmental impact.",
+        "2. The accusation: emissions\n\nThe complaint centers on the company's energy use and carbon output from training and running large AI models. Critics say the scale is hidden from public view.",
+        "3. One complaint, formal review\n\nA single human rights complaint is enough to force a formal review. That means regulators may soon examine AI firms' environmental disclosures.",
+        "4. Mandatory disclosure ahead\n\nAI companies may soon have to report emissions data. Voluntary reporting could become a legal requirement, changing how firms operate.",
+        "5. Ask your vendor today\n\nAsk your AI vendor for its emissions data. If they can't provide it, ask why — and consider what that means for your own climate goals."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "OpenAI is facing a human rights complaint over its climate pollution.",
+        "The accusation focuses on the energy and emissions from AI models.",
+        "One complaint is enough to trigger a formal review.",
+        "AI firms may soon face mandatory emissions disclosure.",
+        "Ask your AI vendor for its emissions data today."
+      ]
+    },
+    "instagram": {
+      "caption": "A single human rights complaint can now force a formal review of OpenAI's environmental impact. 📋\n\nThe accusation focuses on the energy use and carbon emissions from training and running large AI models — critics say the true scale stays hidden from public view.\n\nOne filing is enough to trigger regulators to examine AI firms' environmental disclosures. 😳\n\nVoluntary emissions reporting could soon become a legal requirement.\n\nIf you use AI tools at work, ask your vendor for their emissions data — and if they can't provide it, ask why. 🌍\n\nWhat would you do if your AI provider couldn't tell you its carbon footprint? 🤔"
+    }
+  },
+  "instagram_caption": "A single human rights complaint can now force a formal review of OpenAI's environmental impact. 📋\n\nThe accusation focuses on the energy use and carbon emissions from training and running large AI models — critics say the true scale stays hidden from public view.\n\nOne filing is enough to trigger regulators to examine AI firms' environmental disclosures. 😳\n\nVoluntary emissions reporting could soon become a legal requirement.\n\nIf you use AI tools at work, ask your vendor for their emissions data — and if they can't provide it, ask why. 🌍\n\nWhat would you do if your AI provider couldn't tell you its carbon footprint? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "One complaint triggers formal human rights review",
+      "description": "A single human rights complaint over OpenAI's climate pollution can force regulators to formally examine its environmental impact.",
+      "visual_hint": "Gavel and official document on desk",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "gavel document"
+    },
+    {
+      "hook": "AI's hidden carbon footprint under scrutiny",
+      "description": "The complaint targets energy use and carbon emissions from training large AI models, which critics say remain hidden from public view.",
+      "visual_hint": "Server room with glowing racks",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "server room",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Formal review could lead to regulation",
+      "description": "A formal review may soon examine AI firms' environmental disclosures, potentially leading to new regulations.",
+      "visual_hint": "Magnifying glass over financial chart",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "magnifying glass chart",
+      "image": "https://images.pexels.com/photos/7947661/pexels-photo-7947661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Mandatory emissions reporting may be coming",
+      "description": "AI companies could soon be required to report emissions data, turning voluntary disclosures into legal obligations.",
+      "visual_hint": "Hand holding pen over report",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "hand pen report",
+      "image": "https://images.pexels.com/photos/7681094/pexels-photo-7681094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Ask your AI vendor for emissions data",
+      "description": "Request your AI vendor's emissions data today. If they can't provide it, ask why and reassess your climate goals.",
+      "visual_hint": "Person holding smartphone with data",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "smartphone data",
+      "image": "https://images.pexels.com/photos/7948065/pexels-photo-7948065.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-04T16:32:49.434Z",
+  "sourceId": "3e3b545a4ab69db60fb373c0d78672bf"
+}

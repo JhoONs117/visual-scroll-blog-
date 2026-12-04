@@ -2,6 +2,318 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "openai-slapped-with-a-human-rights-complaint-over-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "pubDate": "2026-12-03T20:22:46.000Z",
+    "slides": [
+      "Why is OpenAI facing a human rights complaint?",
+      "The accusation centers on its climate pollution footprint",
+      "One complaint is enough to trigger a formal review",
+      "AI firms may soon face mandatory emissions disclosure",
+      "Ask your AI vendor for its emissions data today"
+    ],
+    "thread_text": [
+      "1. The complaint that matters\n\nOpenAI faces a human rights complaint over its climate pollution footprint. One filing could trigger a formal review of its environmental impact.",
+      "2. The accusation: emissions\n\nThe complaint centers on the company's energy use and carbon output from training and running large AI models. Critics say the scale is hidden from public view.",
+      "3. One complaint, formal review\n\nA single human rights complaint is enough to force a formal review. That means regulators may soon examine AI firms' environmental disclosures.",
+      "4. Mandatory disclosure ahead\n\nAI companies may soon have to report emissions data. Voluntary reporting could become a legal requirement, changing how firms operate.",
+      "5. Ask your vendor today\n\nAsk your AI vendor for its emissions data. If they can't provide it, ask why — and consider what that means for your own climate goals."
+    ],
+    "video_script": [
+      "OpenAI is facing a human rights complaint over its climate pollution.",
+      "The accusation focuses on the energy and emissions from AI models.",
+      "One complaint is enough to trigger a formal review.",
+      "AI firms may soon face mandatory emissions disclosure.",
+      "Ask your AI vendor for its emissions data today."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The complaint that matters\n\nOpenAI faces a human rights complaint over its climate pollution footprint. One filing could trigger a formal review of its environmental impact.",
+          "2. The accusation: emissions\n\nThe complaint centers on the company's energy use and carbon output from training and running large AI models. Critics say the scale is hidden from public view.",
+          "3. One complaint, formal review\n\nA single human rights complaint is enough to force a formal review. That means regulators may soon examine AI firms' environmental disclosures.",
+          "4. Mandatory disclosure ahead\n\nAI companies may soon have to report emissions data. Voluntary reporting could become a legal requirement, changing how firms operate.",
+          "5. Ask your vendor today\n\nAsk your AI vendor for its emissions data. If they can't provide it, ask why — and consider what that means for your own climate goals."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "OpenAI is facing a human rights complaint over its climate pollution.",
+          "The accusation focuses on the energy and emissions from AI models.",
+          "One complaint is enough to trigger a formal review.",
+          "AI firms may soon face mandatory emissions disclosure.",
+          "Ask your AI vendor for its emissions data today."
+        ]
+      },
+      "instagram": {
+        "caption": "A single human rights complaint can now force a formal review of OpenAI's environmental impact. 📋\n\nThe accusation focuses on the energy use and carbon emissions from training and running large AI models — critics say the true scale stays hidden from public view.\n\nOne filing is enough to trigger regulators to examine AI firms' environmental disclosures. 😳\n\nVoluntary emissions reporting could soon become a legal requirement.\n\nIf you use AI tools at work, ask your vendor for their emissions data — and if they can't provide it, ask why. 🌍\n\nWhat would you do if your AI provider couldn't tell you its carbon footprint? 🤔"
+      }
+    },
+    "instagram_caption": "A single human rights complaint can now force a formal review of OpenAI's environmental impact. 📋\n\nThe accusation focuses on the energy use and carbon emissions from training and running large AI models — critics say the true scale stays hidden from public view.\n\nOne filing is enough to trigger regulators to examine AI firms' environmental disclosures. 😳\n\nVoluntary emissions reporting could soon become a legal requirement.\n\nIf you use AI tools at work, ask your vendor for their emissions data — and if they can't provide it, ask why. 🌍\n\nWhat would you do if your AI provider couldn't tell you its carbon footprint? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "One complaint triggers formal human rights review",
+        "description": "A single human rights complaint over OpenAI's climate pollution can force regulators to formally examine its environmental impact.",
+        "visual_hint": "Gavel and official document on desk",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "gavel document"
+      },
+      {
+        "hook": "AI's hidden carbon footprint under scrutiny",
+        "description": "The complaint targets energy use and carbon emissions from training large AI models, which critics say remain hidden from public view.",
+        "visual_hint": "Server room with glowing racks",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server room",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Formal review could lead to regulation",
+        "description": "A formal review may soon examine AI firms' environmental disclosures, potentially leading to new regulations.",
+        "visual_hint": "Magnifying glass over financial chart",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "magnifying glass chart",
+        "image": "https://images.pexels.com/photos/7947661/pexels-photo-7947661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Mandatory emissions reporting may be coming",
+        "description": "AI companies could soon be required to report emissions data, turning voluntary disclosures into legal obligations.",
+        "visual_hint": "Hand holding pen over report",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "hand pen report",
+        "image": "https://images.pexels.com/photos/7681094/pexels-photo-7681094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Ask your AI vendor for emissions data",
+        "description": "Request your AI vendor's emissions data today. If they can't provide it, ask why and reassess your climate goals.",
+        "visual_hint": "Person holding smartphone with data",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "smartphone data",
+        "image": "https://images.pexels.com/photos/7948065/pexels-photo-7948065.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-04T16:32:49.434Z",
+    "sourceId": "3e3b545a4ab69db60fb373c0d78672bf"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "ai-video-can-now-reframe-reality-making-it-harder-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "pubDate": "2026-12-04T12:00:00.000Z",
+    "slides": [
+      "What if video evidence can no longer be trusted?",
+      "Sora generates scenes indistinguishable from real footage",
+      "But viewers still spot flaws in motion physics",
+      "Verify footage sources before sharing anything viral",
+      "Assume every clip is synthetic until proven real"
+    ],
+    "thread_text": [
+      "1. When Seeing Isn't Believing\n\nOpenAI's Sora creates scenes that look exactly like real footage — and most viewers can't tell the difference. That changes what 'seeing is believing' actually means.",
+      "2. Motion Physics Still Betrays\n\nFor now, viewers can still catch small errors in how objects move. But those flaws are shrinking with every model update, not growing.",
+      "3. Source Check Before Sharing\n\nBefore you forward a viral clip, trace where it came from. If you can't find the original source, you can't verify the footage.",
+      "4. Default to Synthetic\n\nAssume every new clip is AI-generated until proven real. The burden of proof has flipped — authenticity is no longer the default.",
+      "5. What Would Convince You?\n\nNext time a shocking video lands in your feed, ask: what evidence would actually prove this is real? If you can't name it, don't share it."
+    ],
+    "video_script": [
+      "What if you can't trust video evidence anymore?",
+      "Sora makes scenes that look exactly like real footage.",
+      "For now, viewers still catch flaws in motion physics.",
+      "Always verify the source before sharing anything viral.",
+      "Assume every clip is AI until proven real."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. When Seeing Isn't Believing\n\nOpenAI's Sora creates scenes that look exactly like real footage — and most viewers can't tell the difference. That changes what 'seeing is believing' actually means.",
+          "2. Motion Physics Still Betrays\n\nFor now, viewers can still catch small errors in how objects move. But those flaws are shrinking with every model update, not growing.",
+          "3. Source Check Before Sharing\n\nBefore you forward a viral clip, trace where it came from. If you can't find the original source, you can't verify the footage.",
+          "4. Default to Synthetic\n\nAssume every new clip is AI-generated until proven real. The burden of proof has flipped — authenticity is no longer the default.",
+          "5. What Would Convince You?\n\nNext time a shocking video lands in your feed, ask: what evidence would actually prove this is real? If you can't name it, don't share it."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "What if you can't trust video evidence anymore?",
+          "Sora makes scenes that look exactly like real footage.",
+          "For now, viewers still catch flaws in motion physics.",
+          "Always verify the source before sharing anything viral.",
+          "Assume every clip is AI until proven real."
+        ]
+      },
+      "instagram": {
+        "caption": "A video you swear is real can now be generated from a single text prompt.\n\nOpenAI's Sora produces footage indistinguishable from real scenes for most viewers.\n\nThe only tell left is small errors in motion physics — and those shrink with every update.\n\nBefore you forward a viral clip, trace its original source. If you can't find it, you can't verify it. 🔍\n\nCreators now carry the burden of proof: authenticity is no longer the default. 🎥\n\nNext time a shocking video hits your feed, ask what evidence would actually prove it's real. If you can't name it, don't share it. 🤔"
+      }
+    },
+    "instagram_caption": "A video you swear is real can now be generated from a single text prompt.\n\nOpenAI's Sora produces footage indistinguishable from real scenes for most viewers.\n\nThe only tell left is small errors in motion physics — and those shrink with every update.\n\nBefore you forward a viral clip, trace its original source. If you can't find it, you can't verify it. 🔍\n\nCreators now carry the burden of proof: authenticity is no longer the default. 🎥\n\nNext time a shocking video hits your feed, ask what evidence would actually prove it's real. If you can't name it, don't share it. 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Can you still trust video evidence?",
+        "description": "OpenAI's Sora creates scenes indistinguishable from real footage, so 'seeing is believing' no longer holds.",
+        "visual_hint": "Split screen real vs AI video",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "video camera"
+      },
+      {
+        "hook": "AI video now fools most viewers",
+        "description": "Sora generates scenes that look exactly like real footage, making authenticity impossible to judge by eye alone.",
+        "visual_hint": "AI-generated cityscape with subtle glitch",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "futuristic city",
+        "image": "https://images.pexels.com/photos/20438293/pexels-photo-20438293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Motion physics still betrays AI clips",
+        "description": "Viewers can still catch small errors in how objects move, but those flaws shrink with every model update.",
+        "visual_hint": "Floating object with motion trails",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "motion blur",
+        "image": "https://images.pexels.com/photos/15666437/pexels-photo-15666437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Trace the source before you share",
+        "description": "If you can't find the original source of a viral clip, you can't verify the footage—so don't forward it.",
+        "visual_hint": "Hand holding phone with viral video",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone share",
+        "image": "https://images.pexels.com/photos/12886959/pexels-photo-12886959.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Assume every clip is synthetic",
+        "description": "Before sharing, ask what evidence would prove this is real. If you can't name it, don't share it.",
+        "visual_hint": "Question mark over video player",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "question mark",
+        "image": "https://images.pexels.com/photos/5428826/pexels-photo-5428826.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C79.327304458195&amp;w=1200",
+    "savedAt": "2026-12-04T16:32:42.093Z",
+    "sourceId": "4015bd1db3bfbeae1acf2fb8d28c8233"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "doordash-systems-were-hacked-using-automated-ai-to",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "pubDate": "2026-12-04T13:57:34.000Z",
+    "slides": [
+      "DoorDash hacked: was AI the real weapon?",
+      "Attackers used automated tools to breach systems",
+      "The weak point wasn't code, it was people",
+      "Check your own login defenses before it's too late",
+      "Ask: could automation crack your account today?"
+    ],
+    "thread_text": [
+      "1. The Real Weapon Wasn't Code\n\nDoorDash got breached, and the attackers didn't need zero-days. They used automated tools to hammer login systems until something gave.",
+      "2. Machines Don't Get Tired\n\nAutomation doesn't guess like a human; it runs thousands of attempts per minute. The attack surface shifts from software flaws to weak credentials.",
+      "3. People Are the Weakest Link\n\nThe breach didn't start with a coding error—it started with credentials that were too easy to crack. Automated tools exploit human habits, not just bugs.",
+      "4. Your Login Is a Target\n\nIf your password is short or reused, a script can crack it before your coffee cools. Attackers are scanning for weak human behavior, not just open ports.",
+      "5. Test Your Defenses Today\n\nTake one of your own login pages and see if a basic script could guess your password. If you haven't tried it, do it now before someone else does."
+    ],
+    "video_script": [
+      "DoorDash got hacked, but code wasn't the weak point.",
+      "Attackers used automated tools to try thousands of logins per minute.",
+      "The real vulnerability was human habits, not software bugs.",
+      "Check if your password could be cracked by a simple script.",
+      "Ask yourself: could automation crack your account today?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The Real Weapon Wasn't Code\n\nDoorDash got breached, and the attackers didn't need zero-days. They used automated tools to hammer login systems until something gave.",
+          "2. Machines Don't Get Tired\n\nAutomation doesn't guess like a human; it runs thousands of attempts per minute. The attack surface shifts from software flaws to weak credentials.",
+          "3. People Are the Weakest Link\n\nThe breach didn't start with a coding error—it started with credentials that were too easy to crack. Automated tools exploit human habits, not just bugs.",
+          "4. Your Login Is a Target\n\nIf your password is short or reused, a script can crack it before your coffee cools. Attackers are scanning for weak human behavior, not just open ports.",
+          "5. Test Your Defenses Today\n\nTake one of your own login pages and see if a basic script could guess your password. If you haven't tried it, do it now before someone else does."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "DoorDash got hacked, but code wasn't the weak point.",
+          "Attackers used automated tools to try thousands of logins per minute.",
+          "The real vulnerability was human habits, not software bugs.",
+          "Check if your password could be cracked by a simple script.",
+          "Ask yourself: could automation crack your account today?"
+        ]
+      },
+      "instagram": {
+        "caption": "Someone hammered DoorDash's login systems with automated tools until credentials gave way. 🤖 No clever hack, no zero-day — just machines trying thousands of passwords a minute.\n\nThe weak point wasn't the code. It was people picking short, reused passwords. 🔑\n\nIf your login is that predictable, a script cracks it before your coffee cools. ☕\n\nSo test it: run a basic guessing script against one of your own accounts and see if it holds.\n\nCould automation crack your account right now?"
+      }
+    },
+    "instagram_caption": "Someone hammered DoorDash's login systems with automated tools until credentials gave way. 🤖 No clever hack, no zero-day — just machines trying thousands of passwords a minute.\n\nThe weak point wasn't the code. It was people picking short, reused passwords. 🔑\n\nIf your login is that predictable, a script cracks it before your coffee cools. ☕\n\nSo test it: run a basic guessing script against one of your own accounts and see if it holds.\n\nCould automation crack your account right now?",
+    "carousel_slides": [
+      {
+        "hook": "Was AI the real weapon?",
+        "description": "DoorDash breach used automated tools, not zero-days, to hammer login systems until they broke.",
+        "visual_hint": "Glowing server rack with warning lights",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "server room"
+      },
+      {
+        "hook": "Machines don't get tired",
+        "description": "Automation runs thousands of login attempts per minute, shifting the attack surface to weak credentials.",
+        "visual_hint": "Robot arm typing on keyboard",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "factory robot",
+        "image": "https://images.pexels.com/photos/36522030/pexels-photo-36522030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "People are the weakest link",
+        "description": "The breach started with easy-to-crack credentials, exploiting human habits rather than software bugs.",
+        "visual_hint": "Hand hovering over login screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "office workers",
+        "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your login is a target",
+        "description": "Short or reused passwords can be cracked by a script before your coffee cools.",
+        "visual_hint": "Password field with cursor blinking",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "computer keyboard",
+        "image": "https://images.pexels.com/photos/13200202/pexels-photo-13200202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test your defenses today",
+        "description": "Try a basic script on your own login page to see if your password holds up.",
+        "visual_hint": "Person testing login on laptop",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop screen",
+        "image": "https://images.pexels.com/photos/17115912/pexels-photo-17115912.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-04T16:32:34.487Z",
+    "sourceId": "277f68ff6d6fc13d696497664e8e2302"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "bitcoin-prices-plunge-after-warnings-of-ai-cryptog",
     "prompt_version": "1.0.0",
     "status": "published",
