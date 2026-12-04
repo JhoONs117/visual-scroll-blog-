@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "pubDate": "2026-12-03T22:59:14.000Z",
+  "slides": [
+    "Why do encryption apocalypse rumors keep returning?",
+    "AI can already crack some weak historical ciphers faster",
+    "But it still fails against modern AES and lattice schemes",
+    "Your threat model matters more than algorithm hype",
+    "Audit your crypto stack before believing the panic"
+  ],
+  "thread_text": [
+    "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+    "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+    "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+    "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+    "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+  ],
+  "video_script": [
+    "Rumors say AI broke encryption. Not quite.",
+    "AI cracks old ciphers, not modern AES.",
+    "Your threat model matters more than algorithm hype.",
+    "Check where AES-256 actually runs in your stack.",
+    "Audit your crypto before believing any panic."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+        "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+        "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+        "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+        "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Rumors say AI broke encryption. Not quite.",
+        "AI cracks old ciphers, not modern AES.",
+        "Your threat model matters more than algorithm hype.",
+        "Check where AES-256 actually runs in your stack.",
+        "Audit your crypto before believing any panic."
+      ]
+    },
+    "instagram": {
+      "caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔"
+    }
+  },
+  "instagram_caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "AI didn't break encryption. Again.",
+      "description": "Headlines claim AI cracked crypto, but lab results target weak historical ciphers, not AES on your phone.",
+      "visual_hint": "Split screen: old cipher vs modern lock",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "encryption padlock server"
+    },
+    {
+      "hook": "Old ciphers fall. Your bank doesn't.",
+      "description": "AI speeds up attacks on substitution and transposition ciphers, but that's a lab puzzle, not a live threat.",
+      "visual_hint": "Fading parchment with pattern vs digital vault",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "ancient manuscript cipher",
+      "image": "https://images.pexels.com/photos/29342501/pexels-photo-29342501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Modern AES still stands unbroken.",
+      "description": "AES and lattice-based schemes remain unbroken by current AI. The gap between puzzle and real crypto is enormous.",
+      "visual_hint": "Steel padlock with digital code overlay",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "steel padlock chain",
+      "image": "https://images.pexels.com/photos/10832992/pexels-photo-10832992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Who is actually after your data?",
+      "description": "Your threat model—nation-state, script kiddie, or leaked backup—determines whether AI ciphers even matter to you.",
+      "visual_hint": "Person reviewing risk matrix on screen",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "risk assessment office",
+      "image": "https://images.pexels.com/photos/7013901/pexels-photo-7013901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Audit your crypto stack before panicking.",
+      "description": "Open your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first.",
+      "visual_hint": "Hands typing on laptop with checklist",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "crypto audit laptop",
+      "image": "https://images.pexels.com/photos/8919572/pexels-photo-8919572.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+  "savedAt": "2026-12-04T07:01:33.550Z",
+  "sourceId": "93f9531a42214eb46cd35b4ea7dae11a"
+}

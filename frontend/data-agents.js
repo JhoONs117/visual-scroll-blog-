@@ -3,6 +3,422 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "bitcoin-prices-plunge-after-warnings-of-ai-cryptog",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "pubDate": "2026-12-03T15:16:24.000Z",
+      "slides": [
+        "Why did Bitcoin crash after AI cryptography warning?",
+        "Bitcoin fell below $60,000 in minutes.",
+        "Breaking encryption with AI is not imminent, experts say.",
+        "Holders: check if your wallet uses quantum-resistant algorithms.",
+        "Don't panic-sell on warnings—verify the source."
+      ],
+      "thread_text": [
+        "1. Bitcoin's AI Panic\n\nA single AI cryptography warning wiped billions off Bitcoin's market cap in minutes. The crash happened before anyone could verify the threat was real.",
+        "2. Quantum Fears, Real Losses\n\nThe warning claimed AI could break encryption, sending Bitcoin below $60,000. But the drop was driven by fear, not by any confirmed breach.",
+        "3. Experts: Not Imminent\n\nCryptographers say breaking encryption with AI is not imminent. The real risk is panic selling on unverified warnings, not the technology itself.",
+        "4. Check Your Wallet\n\nHolders should verify if their wallet uses quantum-resistant algorithms. Avoiding that check leaves you exposed to both real threats and false alarms.",
+        "5. Verify Before You Sell\n\nBefore reacting to any warning, confirm the source is credible. Ask yourself: did I check the issuer, or did I just hit sell? Start with one verification today."
+      ],
+      "video_script": [
+        "Bitcoin crashed in minutes after an AI cryptography warning.",
+        "Prices fell below sixty thousand dollars fast.",
+        "Experts say breaking encryption with AI is not imminent.",
+        "Check if your wallet uses quantum-resistant algorithms.",
+        "Don't panic-sell on warnings—verify the source first."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Bitcoin's AI Panic\n\nA single AI cryptography warning wiped billions off Bitcoin's market cap in minutes. The crash happened before anyone could verify the threat was real.",
+            "2. Quantum Fears, Real Losses\n\nThe warning claimed AI could break encryption, sending Bitcoin below $60,000. But the drop was driven by fear, not by any confirmed breach.",
+            "3. Experts: Not Imminent\n\nCryptographers say breaking encryption with AI is not imminent. The real risk is panic selling on unverified warnings, not the technology itself.",
+            "4. Check Your Wallet\n\nHolders should verify if their wallet uses quantum-resistant algorithms. Avoiding that check leaves you exposed to both real threats and false alarms.",
+            "5. Verify Before You Sell\n\nBefore reacting to any warning, confirm the source is credible. Ask yourself: did I check the issuer, or did I just hit sell? Start with one verification today."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Bitcoin crashed in minutes after an AI cryptography warning.",
+            "Prices fell below sixty thousand dollars fast.",
+            "Experts say breaking encryption with AI is not imminent.",
+            "Check if your wallet uses quantum-resistant algorithms.",
+            "Don't panic-sell on warnings—verify the source first."
+          ]
+        },
+        "instagram": {
+          "caption": "Bitcoin dropped below $60,000 in minutes after one AI cryptography warning — before anyone verified it was real. 📉\n\nThe warning claimed AI could break encryption. No confirmed breach happened.\n\nCryptographers say breaking encryption with AI is not imminent. The crash came from fear, not facts.\n\nIf you publish or invest, check whether your wallet uses quantum-resistant algorithms. ⚠️\n\nVerify the source before you act on any warning. Did you check the issuer — or just hit sell? 🤔"
+        }
+      },
+      "instagram_caption": "Bitcoin dropped below $60,000 in minutes after one AI cryptography warning — before anyone verified it was real. 📉\n\nThe warning claimed AI could break encryption. No confirmed breach happened.\n\nCryptographers say breaking encryption with AI is not imminent. The crash came from fear, not facts.\n\nIf you publish or invest, check whether your wallet uses quantum-resistant algorithms. ⚠️\n\nVerify the source before you act on any warning. Did you check the issuer — or just hit sell? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Is AI really breaking Bitcoin's encryption?",
+          "description": "A single warning wiped billions off Bitcoin in minutes, but no breach was confirmed. Experts say the encryption threat is not imminent.",
+          "visual_hint": "Bitcoin symbol with digital lock overlay",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "Bitcoin symbol"
+        },
+        {
+          "hook": "Bitcoin crashed below $60K in minutes",
+          "description": "Fear, not facts, drove the plunge. The AI cryptography warning triggered panic selling before anyone verified the threat.",
+          "visual_hint": "Plunging stock chart with red candles",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "stock market chart",
+          "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Experts: encryption break not imminent",
+          "description": "Cryptographers say AI breaking encryption is not imminent. The real risk is panic selling on unverified warnings, not the technology.",
+          "visual_hint": "Cryptographer analyzing code on screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "computer code screen",
+          "image": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Does your wallet use quantum-resistant algorithms?",
+          "description": "Holders should check if their wallet uses quantum-resistant algorithms. Skipping this leaves you exposed to real threats and false alarms.",
+          "visual_hint": "Hand holding smartphone with crypto wallet",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone wallet",
+          "image": "https://images.pexels.com/photos/8938724/pexels-photo-8938724.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this before you panic-sell",
+          "description": "Verify the source before reacting to any warning. Check the issuer first—don't just hit sell. Start with one verification today.",
+          "visual_hint": "Person checking news source on phone",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person using phone",
+          "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-04T07:01:57.423Z",
+      "sourceId": "f27d49b2455e24e838a3f88db80a1bb8"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "amazon-bans-ai-toys-that-taught-kids-about-bondage",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "pubDate": "2026-12-03T16:24:27.000Z",
+      "slides": [
+        "Why did Amazon pull AI toys aimed at children?",
+        "Reports found chatbots teaching bondage and knife-finding",
+        "The same devices promised safe, educational play",
+        "Parents should check kids' smart toys for unsafe outputs",
+        "Test one AI toy today and question its answers"
+      ],
+      "thread_text": [
+        "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+        "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+        "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+        "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+        "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+      ],
+      "video_script": [
+        "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+        "These toys were marketed as safe and educational for children.",
+        "Parents, check your kids' smart toys for unsafe outputs.",
+        "Test one AI toy today and question its answers.",
+        "Ask yourself: is your child's toy really safe?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+            "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+            "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+            "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+            "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+            "These toys were marketed as safe and educational for children.",
+            "Parents, check your kids' smart toys for unsafe outputs.",
+            "Test one AI toy today and question its answers.",
+            "Ask yourself: is your child's toy really safe?"
+          ]
+        },
+        "instagram": {
+          "caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀"
+        }
+      },
+      "instagram_caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Safe toy or secret danger?",
+          "description": "Amazon pulled AI toys after reports of chatbots teaching bondage and knife-finding, exposing kids to harmful content.",
+          "visual_hint": "Child holding smart toy, shadow looming",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "smart toy"
+        },
+        {
+          "hook": "Educational promise, harmful reality",
+          "description": "Devices promised safe, educational play but instead exposed children to inappropriate and dangerous lessons.",
+          "visual_hint": "Split screen: happy ad vs disturbing chat",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "chatbot interface",
+          "image": "https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Parents, check your kids' smart toys now",
+          "description": "Experts urge parents to review smart toys for unsafe outputs and monitor interactions closely.",
+          "visual_hint": "Parent examining toy with magnifying glass",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "parent child toy",
+          "image": "https://images.pexels.com/photos/7296733/pexels-photo-7296733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test one AI toy today",
+          "description": "Try a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+          "visual_hint": "Hand typing prompt on toy screen",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "hand typing",
+          "image": "https://images.pexels.com/photos/6143822/pexels-photo-6143822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this post and act now",
+          "description": "Does your child's toy have unregulated AI? Test it today and demand better safeguards.",
+          "visual_hint": "Parent and child with toy, shield icon",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "parent child safety",
+          "image": "https://images.pexels.com/photos/32361939/pexels-photo-32361939.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-04T07:01:49.137Z",
+      "sourceId": "41c1ba62a4240ad23e4b055590520789"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "google-has-a-new-game-making-tool-for-co-creation-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "pubDate": "2026-12-03T18:00:00.000Z",
+      "slides": [
+        "Can Google turn players into game makers?",
+        "Its new tool builds games through AI co-creation",
+        "But the AI handles assets, not the fun",
+        "Designers must now prompt instead of draw",
+        "Try one prompt and judge the result yourself"
+      ],
+      "thread_text": [
+        "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+        "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+        "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+        "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+        "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+      ],
+      "video_script": [
+        "Google's new tool builds games through AI co-creation.",
+        "It handles assets, but not the fun part.",
+        "Designers now prompt instead of draw.",
+        "Try one prompt and judge the result yourself.",
+        "Test it today and see if it feels like co-creation."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+            "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+            "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+            "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+            "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google's new tool builds games through AI co-creation.",
+            "It handles assets, but not the fun part.",
+            "Designers now prompt instead of draw.",
+            "Try one prompt and judge the result yourself.",
+            "Test it today and see if it feels like co-creation."
+          ]
+        },
+        "instagram": {
+          "caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️"
+        }
+      },
+      "instagram_caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️",
+      "carousel_slides": [
+        {
+          "hook": "Can AI really make games fun?",
+          "description": "Google's new tool automates art and sound, but the fun part stays human. Designers focus on gameplay, not assets.",
+          "visual_hint": "Split screen: AI assets vs human joy",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "game controller"
+        },
+        {
+          "hook": "AI builds assets, not fun",
+          "description": "The tool generates art and sound, freeing designers to craft experiences. But can AI capture the essence of play?",
+          "visual_hint": "Robot painting a canvas",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "robot arm",
+          "image": "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Designers now prompt, not draw",
+          "description": "Skill shifts from hand to mind as designers write prompts instead of creating assets. The role is evolving.",
+          "visual_hint": "Hand typing on keyboard",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "computer keyboard",
+          "image": "https://images.pexels.com/photos/13200202/pexels-photo-13200202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Try one prompt yourself",
+          "description": "Write a single prompt and judge the result. See if AI can capture your idea of fun.",
+          "visual_hint": "Person typing at desk",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "office desk",
+          "image": "https://images.pexels.com/photos/8297845/pexels-photo-8297845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your turn to test co-creation",
+          "description": "Open the tool, prompt a simple game, and share your result. Does it feel like true co-creation?",
+          "visual_hint": "Game screen with prompt box",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "video game screen",
+          "image": "https://images.pexels.com/photos/7915304/pexels-photo-7915304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "savedAt": "2026-12-04T07:01:40.878Z",
+      "sourceId": "3a46a259bedc546edebdb47b3e4edf53"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "pubDate": "2026-12-03T22:59:14.000Z",
+      "slides": [
+        "Why do encryption apocalypse rumors keep returning?",
+        "AI can already crack some weak historical ciphers faster",
+        "But it still fails against modern AES and lattice schemes",
+        "Your threat model matters more than algorithm hype",
+        "Audit your crypto stack before believing the panic"
+      ],
+      "thread_text": [
+        "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+        "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+        "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+        "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+        "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+      ],
+      "video_script": [
+        "Rumors say AI broke encryption. Not quite.",
+        "AI cracks old ciphers, not modern AES.",
+        "Your threat model matters more than algorithm hype.",
+        "Check where AES-256 actually runs in your stack.",
+        "Audit your crypto before believing any panic."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+            "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+            "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+            "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+            "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Rumors say AI broke encryption. Not quite.",
+            "AI cracks old ciphers, not modern AES.",
+            "Your threat model matters more than algorithm hype.",
+            "Check where AES-256 actually runs in your stack.",
+            "Audit your crypto before believing any panic."
+          ]
+        },
+        "instagram": {
+          "caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔"
+        }
+      },
+      "instagram_caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "AI didn't break encryption. Again.",
+          "description": "Headlines claim AI cracked crypto, but lab results target weak historical ciphers, not AES on your phone.",
+          "visual_hint": "Split screen: old cipher vs modern lock",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "encryption padlock server"
+        },
+        {
+          "hook": "Old ciphers fall. Your bank doesn't.",
+          "description": "AI speeds up attacks on substitution and transposition ciphers, but that's a lab puzzle, not a live threat.",
+          "visual_hint": "Fading parchment with pattern vs digital vault",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "ancient manuscript cipher",
+          "image": "https://images.pexels.com/photos/29342501/pexels-photo-29342501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Modern AES still stands unbroken.",
+          "description": "AES and lattice-based schemes remain unbroken by current AI. The gap between puzzle and real crypto is enormous.",
+          "visual_hint": "Steel padlock with digital code overlay",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "steel padlock chain",
+          "image": "https://images.pexels.com/photos/10832992/pexels-photo-10832992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Who is actually after your data?",
+          "description": "Your threat model—nation-state, script kiddie, or leaked backup—determines whether AI ciphers even matter to you.",
+          "visual_hint": "Person reviewing risk matrix on screen",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "risk assessment office",
+          "image": "https://images.pexels.com/photos/7013901/pexels-photo-7013901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Audit your crypto stack before panicking.",
+          "description": "Open your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first.",
+          "visual_hint": "Hands typing on laptop with checklist",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "crypto audit laptop",
+          "image": "https://images.pexels.com/photos/8919572/pexels-photo-8919572.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+      "savedAt": "2026-12-04T07:01:33.550Z",
+      "sourceId": "93f9531a42214eb46cd35b4ea7dae11a"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "instagram-bans-unlabeled-realistic-ai-content-from",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -222780,6 +223196,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "filetti-di-pesce-cremosi",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Filetti di pesce cremosi",
+      "link": "https://ricette.giallozafferano.it/Filetti-di-pesce-cremosi.html",
+      "pubDate": "Thu, 03 Dec 2026 15:02:00 +0100",
+      "content": "Filetti di pesce cremosi al limone Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Secondi piatti Filetti di pesce cremosi /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 355,5 Calorie per porzione Energia Kcal 355,5 Carboidrati g 21,9 &nbsp;&nbsp;di cui zuccheri g 5 Proteine g 28,3 Grassi g 17,4 &nbsp;&nbsp;di cui saturi g 6,7 Fibre g 3,9 Colesterolo mg 111,5 Sodio mg 730,4 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Difficoltà: Facile Preparazione: 15 min Cottura: 25 min Dosi per: 4 persone Costo: Medio PRESENTAZIONE I filetti di pesce cremosi sono un secondo piatto facile e sfizioso, che si prepara in pochi minuti e con ingredienti semplici. Una ricetta di mare alla portata di tutti, ideale per chi non può trascorrere troppo tempo ai fornelli. Abbiamo scelto i filetti di platessa perché, oltre al sapore delicato e alla consistenza tenera, sono economici e facilmente reperibili, perfetti quindi per tutta la famiglia. La salsina cremosa al limone, vellutata e profumata, avvolge i filetti rendendoli ancora più invitanti. Ad accompagnarli, un colorato contorno di carote e fagiolini saltati in padella, per una pietanza completa e ricca di gusto. Graditi sia dai grandi che dai piccoli, i filetti di pesce cremosi sono un’ottima soluzione per portare in tavola il pesce in modo appetitoso e senza complicazioni! Provate anche questi secondi di pesce facili e veloci con la platessa: Filetti di platessa al forno Filetto di platessa alla sorrentina Involtini di platessa alle erbe Filetto di platessa al miele ed erbe aromatiche Creamy Fish Fillets Scopri anche Pasta salmone e funghi cremosa Filetti di platessa al forno Filetto di platessa alla sorrentina Sfoglia tutte INGREDIENTI 355,5 Calorie per porzione Filetti di platessa 800 g Carote 200 g Fagiolini 300 g Farina 00 q.b. Succo di limone 20 g Acqua 80 g Burro 40 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare i Filetti di pesce cremosi Per preparare i filetti di pesce cremosi, iniziate dalle verdure di contorno: pelate le carote e tagliatele a losanghe 1 . Spuntate i fagiolini 2 e versateli in una pentola con acqua bollente 3 . Sbollentate i fagiolini per 6 minuti 4 . Nel frattempo rosolate le carote a fiamma alta per 5 minuti in una padella antiaderente con un filo d’olio 5 , poi scolate i fagiolini e uniteli in padella 6 . Salate 7 e saltate il tutto a fuoco medio ancora per 7 minuti 8 . A fine cottura, togliete le verdure dalla padella e tenetele da parte 9 . Ora infarinate i filetti di platessa da entrambi i lati 10 . Aggiungete un altro filo d’olio nella stessa padella in cui avete cotto le verdure 11 , adagiate metà dei filetti di pesce 11 e rosolateli a fiamma media per 2 minuti per lato 12 . Togliete i filetti dalla padella 13 e rosolate nello stesso modo anche quelli rimanenti, poi aggiungete il succo di limone 14 e l’acqua 15 . Riunite nella padella tutti i filetti 16 , salate e pepate. Proseguite la cottura per qualche minuto, fino a quando la salsina sarà densa e cremosa 17 . A fuoco spento, unite il burro e mescolate delicatamente per scioglierlo. Servite subito i vostri filetti di pesce cremosi guarniti con spicchi di limone e accompagnati con carote e fagiolini 18 ! Conservazione Si consiglia di consumare i filetti di pesce cremosi appena pronti. Consiglio Se desiderate, potete aromatizzare i filetti di pesce cremosi con prezzemolo o timo limonato. Variate il contorno scegliendo le verdure di stagione che preferite! Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Fagiolini Olio di oliva Limone Burro Scopri tutto sugli ingredienti Presente in: Secondi piatti sfiziosi , Secondi piatti di pesce , Ricette sfiziose STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Pasta salmone e funghi cremosa 4 4.3 Benessere Filetti di platessa al forno 11 4.1 Benessere Filetto di platessa alla sorrentina 54 4.2 Filetto di platessa al miele e erbe aromatiche 53 4.2 Polpette di platessa 20 4.3 Involtini di platessa alle erbe 1 4.2 Pasta con le polpettine di pesce 14 3.4 Pollo al limone cremoso 3 3.8 ULTIME RICETTE Pizza ai 4 formaggi 5.0 Filetti di pesce cremosi 5.0 Pavesini con mascarpone, crema alla nocciola e cocco 5.0 SCOPRI Filetti di pesce al forno Filetti di pesce Filetti di pesce al cartoccio Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Pasta salmone e funghi cremosa 4 4.3 La pasta salmone e funghi cremosa è un primo piatto autunnale, realizzato con salmone fresco, champignon e panna fresca. Scopri ricetta e consigli! Vai alla ricetta Benessere Secondi piatti Filetti di platessa al forno 11 4.1 I filetti di platessa al forno sono un secondo piatto dalle note agrumate, profumato alle erbe e accompagnato da deliziosi cipollotti freschi! Vai alla ricetta Benessere Secondi piatti Filetto di platessa alla sorrentina 54 4.2 I filetti di platessa alla sorrentina sono un secondo piatto dal sapore mediterraneo, preparati dorando i filetti, insaporiti con pomodoro e olive. Vai alla ricetta Secondi piatti Filetto di platessa al miele e erbe aromatiche 53 4.2 I filetti di platessa con miele e erbe aromatiche sono un secondo piatto semplice e raffinato; il miele darà vita ad una pietanza molto delicata. Vai alla ricetta Secondi piatti Polpette di platessa 20 4.3 Le polpette di platessa sono un secondo piatto di pesce saporito e accattivante, facile e veloce da realizzare, perfetto per i vostri bambini! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Filetti di platessa cremosi al limone",
+        "Platessa, limone, burro, carote e fagiolini",
+        "Infarina i filetti e rosolali due minuti per lato",
+        "Sfuma con limone e acqua fino a crema",
+        "Servi con spicchi di limone e verdure saltate"
+      ],
+      "instagram_caption": "Platessa cremosa al limone: comfort food leggero che sa di casa 🍋\nInfarino i filetti e li rosolo appena due minuti per lato, poi sfumo con limone e acqua fino a ottenere una cremina vellutata che avvolge tutto.\nServo con carote e fagiolini saltati e qualche spicchio di limone per una freschezza che bilancia il burro.\nPronta in meno di mezz'ora, perfetta per una cena semplice ma piena di gusto.\nSalva la ricetta e provala questo weekend 🌿🐟🥕",
+      "formats": {
+        "instagram": {
+          "caption": "Platessa cremosa al limone: comfort food leggero che sa di casa 🍋\nInfarino i filetti e li rosolo appena due minuti per lato, poi sfumo con limone e acqua fino a ottenere una cremina vellutata che avvolge tutto.\nServo con carote e fagiolini saltati e qualche spicchio di limone per una freschezza che bilancia il burro.\nPronta in meno di mezz'ora, perfetta per una cena semplice ma piena di gusto.\nSalva la ricetta e provala questo weekend 🌿🐟🥕"
+        },
+        "tiktok": {
+          "script": [
+            "Platessa cremosa al limone con carote e fagiolini!",
+            "Lavo le verdure e taglio tutto a pezzetti.",
+            "Infarino i filetti e rosolo due minuti per lato.",
+            "Sfumo con limone e acqua fino a crema.",
+            "Servo con spicchi di limone e verdure saltate."
+          ]
+        },
+        "x": {
+          "thread": [
+            "La platessa cremosa al limone che sembra un piatto da ristorante ma si fa in 15 minuti. Filetti morbidi, salsa vellutata, verdure croccanti: la cena perfetta quando non hai voglia di complicarti la vita. 🍋",
+            "Ti serve poco: filetti di platessa, limone, burro, carote e fagiolini. Tutto qui. Il segreto è infarinare i filetti e rosolarli 2 minuti per lato: crosticina dorata fuori, morbidezza dentro.",
+            "Sfuma con succo di limone e un goccio d'acqua, aggiungi una noce di burro e lascia che si trasformi in una crema lucida. Muovi la padella, non i filetti: si rompono.",
+            "Nel frattempo salta le verdure in padella con un filo d'olio: carote e fagiolini devono restare croccanti. Servi i filetti con la loro crema, uno spicchio di limone e le verdure accanto.",
+            "Il trucco? Un pizzico di scorza di limone grattugiata sulla crema a fine cottura: esplode l'aroma. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Platessa cremosa al limone con carote e fagiolini!",
+        "Lavo le verdure e taglio tutto a pezzetti.",
+        "Infarino i filetti e rosolo due minuti per lato.",
+        "Sfumo con limone e acqua fino a crema.",
+        "Servo con spicchi di limone e verdure saltate."
+      ],
+      "thread_text": [
+        "La platessa cremosa al limone che sembra un piatto da ristorante ma si fa in 15 minuti. Filetti morbidi, salsa vellutata, verdure croccanti: la cena perfetta quando non hai voglia di complicarti la vita. 🍋",
+        "Ti serve poco: filetti di platessa, limone, burro, carote e fagiolini. Tutto qui. Il segreto è infarinare i filetti e rosolarli 2 minuti per lato: crosticina dorata fuori, morbidezza dentro.",
+        "Sfuma con succo di limone e un goccio d'acqua, aggiungi una noce di burro e lascia che si trasformi in una crema lucida. Muovi la padella, non i filetti: si rompono.",
+        "Nel frattempo salta le verdure in padella con un filo d'olio: carote e fagiolini devono restare croccanti. Servi i filetti con la loro crema, uno spicchio di limone e le verdure accanto.",
+        "Il trucco? Un pizzico di scorza di limone grattugiata sulla crema a fine cottura: esplode l'aroma. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Filetti di platessa cremosi al limone",
+          "description": "Un piatto delicato e cremoso, pronto in pochi minuti. Perfetto per una cena leggera e saporita.",
+          "visual_hint": "filetti dorati con salsa al limone",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory lemon fish"
+        },
+        {
+          "hook": "Ingredienti semplici per un piatto speciale",
+          "description": "Platessa fresca, limone, burro, carote e fagiolini: tutto il gusto del mare in una ricetta facile.",
+          "visual_hint": "ingredienti freschi disposti sul tagliere",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory fish ingredients",
+          "image": "https://images.pexels.com/photos/34530199/pexels-photo-34530199.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Infarina e rosola per una crosticina perfetta",
+          "description": "Passa i filetti nella farina e rosolali due minuti per lato: la base per una consistenza dorata e saporita.",
+          "visual_hint": "filetti infarinati in padella",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory fish frying",
+          "image": "https://images.pexels.com/photos/31545408/pexels-photo-31545408.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Sfuma con limone e acqua per la crema",
+          "description": "Sfuma con succo di limone e un po' d'acqua, lasciando che il burro crei una salsa cremosa e avvolgente.",
+          "visual_hint": "salsa cremosa con limone",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory lemon sauce",
+          "image": "https://images.pexels.com/photos/15847734/pexels-photo-15847734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Servi con limone e verdure saltate",
+          "description": "Completa con spicchi di limone fresco e verdure saltate per un piatto colorato e bilanciato. Provalo subito!",
+          "visual_hint": "piatto servito con verdure",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory plated fish",
+          "image": "https://images.pexels.com/photos/32560853/pexels-photo-32560853.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "fish",
+      "signature_ingredients": [
+        "platessa",
+        "limone",
+        "burro"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36938/Filetti-di-pesce-cremosi_1200x800_wm.jpg",
+      "savedAt": "2026-12-04T07:08:14.078Z",
+      "sourceId": "844912d669fbef8c40f6554eeba053f5"
+    },
     {
       "schema_version": 2,
       "agent": "food",

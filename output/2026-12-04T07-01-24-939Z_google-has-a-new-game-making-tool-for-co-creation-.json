@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-has-a-new-game-making-tool-for-co-creation-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "pubDate": "2026-12-03T18:00:00.000Z",
+  "slides": [
+    "Can Google turn players into game makers?",
+    "Its new tool builds games through AI co-creation",
+    "But the AI handles assets, not the fun",
+    "Designers must now prompt instead of draw",
+    "Try one prompt and judge the result yourself"
+  ],
+  "thread_text": [
+    "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+    "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+    "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+    "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+    "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+  ],
+  "video_script": [
+    "Google's new tool builds games through AI co-creation.",
+    "It handles assets, but not the fun part.",
+    "Designers now prompt instead of draw.",
+    "Try one prompt and judge the result yourself.",
+    "Test it today and see if it feels like co-creation."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+        "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+        "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+        "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+        "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google's new tool builds games through AI co-creation.",
+        "It handles assets, but not the fun part.",
+        "Designers now prompt instead of draw.",
+        "Try one prompt and judge the result yourself.",
+        "Test it today and see if it feels like co-creation."
+      ]
+    },
+    "instagram": {
+      "caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️"
+    }
+  },
+  "instagram_caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️",
+  "carousel_slides": [
+    {
+      "hook": "Can AI really make games fun?",
+      "description": "Google's new tool automates art and sound, but the fun part stays human. Designers focus on gameplay, not assets.",
+      "visual_hint": "Split screen: AI assets vs human joy",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "game controller"
+    },
+    {
+      "hook": "AI builds assets, not fun",
+      "description": "The tool generates art and sound, freeing designers to craft experiences. But can AI capture the essence of play?",
+      "visual_hint": "Robot painting a canvas",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "robot arm",
+      "image": "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Designers now prompt, not draw",
+      "description": "Skill shifts from hand to mind as designers write prompts instead of creating assets. The role is evolving.",
+      "visual_hint": "Hand typing on keyboard",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "computer keyboard",
+      "image": "https://images.pexels.com/photos/13200202/pexels-photo-13200202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Try one prompt yourself",
+      "description": "Write a single prompt and judge the result. See if AI can capture your idea of fun.",
+      "visual_hint": "Person typing at desk",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "office desk",
+      "image": "https://images.pexels.com/photos/8297845/pexels-photo-8297845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your turn to test co-creation",
+      "description": "Open the tool, prompt a simple game, and share your result. Does it feel like true co-creation?",
+      "visual_hint": "Game screen with prompt box",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "video game screen",
+      "image": "https://images.pexels.com/photos/7915304/pexels-photo-7915304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+  "savedAt": "2026-12-04T07:01:40.878Z",
+  "sourceId": "3a46a259bedc546edebdb47b3e4edf53"
+}

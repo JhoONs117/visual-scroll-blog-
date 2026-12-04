@@ -2,6 +2,117 @@ window.FOOD_ARTICLES = [
   {
     "schema_version": 2,
     "agent": "food",
+    "slug": "filetti-di-pesce-cremosi",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Filetti di pesce cremosi",
+    "link": "https://ricette.giallozafferano.it/Filetti-di-pesce-cremosi.html",
+    "pubDate": "Thu, 03 Dec 2026 15:02:00 +0100",
+    "content": "Filetti di pesce cremosi al limone Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Secondi piatti Filetti di pesce cremosi /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 355,5 Calorie per porzione Energia Kcal 355,5 Carboidrati g 21,9 &nbsp;&nbsp;di cui zuccheri g 5 Proteine g 28,3 Grassi g 17,4 &nbsp;&nbsp;di cui saturi g 6,7 Fibre g 3,9 Colesterolo mg 111,5 Sodio mg 730,4 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Difficoltà: Facile Preparazione: 15 min Cottura: 25 min Dosi per: 4 persone Costo: Medio PRESENTAZIONE I filetti di pesce cremosi sono un secondo piatto facile e sfizioso, che si prepara in pochi minuti e con ingredienti semplici. Una ricetta di mare alla portata di tutti, ideale per chi non può trascorrere troppo tempo ai fornelli. Abbiamo scelto i filetti di platessa perché, oltre al sapore delicato e alla consistenza tenera, sono economici e facilmente reperibili, perfetti quindi per tutta la famiglia. La salsina cremosa al limone, vellutata e profumata, avvolge i filetti rendendoli ancora più invitanti. Ad accompagnarli, un colorato contorno di carote e fagiolini saltati in padella, per una pietanza completa e ricca di gusto. Graditi sia dai grandi che dai piccoli, i filetti di pesce cremosi sono un’ottima soluzione per portare in tavola il pesce in modo appetitoso e senza complicazioni! Provate anche questi secondi di pesce facili e veloci con la platessa: Filetti di platessa al forno Filetto di platessa alla sorrentina Involtini di platessa alle erbe Filetto di platessa al miele ed erbe aromatiche Creamy Fish Fillets Scopri anche Pasta salmone e funghi cremosa Filetti di platessa al forno Filetto di platessa alla sorrentina Sfoglia tutte INGREDIENTI 355,5 Calorie per porzione Filetti di platessa 800 g Carote 200 g Fagiolini 300 g Farina 00 q.b. Succo di limone 20 g Acqua 80 g Burro 40 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare i Filetti di pesce cremosi Per preparare i filetti di pesce cremosi, iniziate dalle verdure di contorno: pelate le carote e tagliatele a losanghe 1 . Spuntate i fagiolini 2 e versateli in una pentola con acqua bollente 3 . Sbollentate i fagiolini per 6 minuti 4 . Nel frattempo rosolate le carote a fiamma alta per 5 minuti in una padella antiaderente con un filo d’olio 5 , poi scolate i fagiolini e uniteli in padella 6 . Salate 7 e saltate il tutto a fuoco medio ancora per 7 minuti 8 . A fine cottura, togliete le verdure dalla padella e tenetele da parte 9 . Ora infarinate i filetti di platessa da entrambi i lati 10 . Aggiungete un altro filo d’olio nella stessa padella in cui avete cotto le verdure 11 , adagiate metà dei filetti di pesce 11 e rosolateli a fiamma media per 2 minuti per lato 12 . Togliete i filetti dalla padella 13 e rosolate nello stesso modo anche quelli rimanenti, poi aggiungete il succo di limone 14 e l’acqua 15 . Riunite nella padella tutti i filetti 16 , salate e pepate. Proseguite la cottura per qualche minuto, fino a quando la salsina sarà densa e cremosa 17 . A fuoco spento, unite il burro e mescolate delicatamente per scioglierlo. Servite subito i vostri filetti di pesce cremosi guarniti con spicchi di limone e accompagnati con carote e fagiolini 18 ! Conservazione Si consiglia di consumare i filetti di pesce cremosi appena pronti. Consiglio Se desiderate, potete aromatizzare i filetti di pesce cremosi con prezzemolo o timo limonato. Variate il contorno scegliendo le verdure di stagione che preferite! Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Fagiolini Olio di oliva Limone Burro Scopri tutto sugli ingredienti Presente in: Secondi piatti sfiziosi , Secondi piatti di pesce , Ricette sfiziose STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Pasta salmone e funghi cremosa 4 4.3 Benessere Filetti di platessa al forno 11 4.1 Benessere Filetto di platessa alla sorrentina 54 4.2 Filetto di platessa al miele e erbe aromatiche 53 4.2 Polpette di platessa 20 4.3 Involtini di platessa alle erbe 1 4.2 Pasta con le polpettine di pesce 14 3.4 Pollo al limone cremoso 3 3.8 ULTIME RICETTE Pizza ai 4 formaggi 5.0 Filetti di pesce cremosi 5.0 Pavesini con mascarpone, crema alla nocciola e cocco 5.0 SCOPRI Filetti di pesce al forno Filetti di pesce Filetti di pesce al cartoccio Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Pasta salmone e funghi cremosa 4 4.3 La pasta salmone e funghi cremosa è un primo piatto autunnale, realizzato con salmone fresco, champignon e panna fresca. Scopri ricetta e consigli! Vai alla ricetta Benessere Secondi piatti Filetti di platessa al forno 11 4.1 I filetti di platessa al forno sono un secondo piatto dalle note agrumate, profumato alle erbe e accompagnato da deliziosi cipollotti freschi! Vai alla ricetta Benessere Secondi piatti Filetto di platessa alla sorrentina 54 4.2 I filetti di platessa alla sorrentina sono un secondo piatto dal sapore mediterraneo, preparati dorando i filetti, insaporiti con pomodoro e olive. Vai alla ricetta Secondi piatti Filetto di platessa al miele e erbe aromatiche 53 4.2 I filetti di platessa con miele e erbe aromatiche sono un secondo piatto semplice e raffinato; il miele darà vita ad una pietanza molto delicata. Vai alla ricetta Secondi piatti Polpette di platessa 20 4.3 Le polpette di platessa sono un secondo piatto di pesce saporito e accattivante, facile e veloce da realizzare, perfetto per i vostri bambini! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Filetti di platessa cremosi al limone",
+      "Platessa, limone, burro, carote e fagiolini",
+      "Infarina i filetti e rosolali due minuti per lato",
+      "Sfuma con limone e acqua fino a crema",
+      "Servi con spicchi di limone e verdure saltate"
+    ],
+    "instagram_caption": "Platessa cremosa al limone: comfort food leggero che sa di casa 🍋\nInfarino i filetti e li rosolo appena due minuti per lato, poi sfumo con limone e acqua fino a ottenere una cremina vellutata che avvolge tutto.\nServo con carote e fagiolini saltati e qualche spicchio di limone per una freschezza che bilancia il burro.\nPronta in meno di mezz'ora, perfetta per una cena semplice ma piena di gusto.\nSalva la ricetta e provala questo weekend 🌿🐟🥕",
+    "formats": {
+      "instagram": {
+        "caption": "Platessa cremosa al limone: comfort food leggero che sa di casa 🍋\nInfarino i filetti e li rosolo appena due minuti per lato, poi sfumo con limone e acqua fino a ottenere una cremina vellutata che avvolge tutto.\nServo con carote e fagiolini saltati e qualche spicchio di limone per una freschezza che bilancia il burro.\nPronta in meno di mezz'ora, perfetta per una cena semplice ma piena di gusto.\nSalva la ricetta e provala questo weekend 🌿🐟🥕"
+      },
+      "tiktok": {
+        "script": [
+          "Platessa cremosa al limone con carote e fagiolini!",
+          "Lavo le verdure e taglio tutto a pezzetti.",
+          "Infarino i filetti e rosolo due minuti per lato.",
+          "Sfumo con limone e acqua fino a crema.",
+          "Servo con spicchi di limone e verdure saltate."
+        ]
+      },
+      "x": {
+        "thread": [
+          "La platessa cremosa al limone che sembra un piatto da ristorante ma si fa in 15 minuti. Filetti morbidi, salsa vellutata, verdure croccanti: la cena perfetta quando non hai voglia di complicarti la vita. 🍋",
+          "Ti serve poco: filetti di platessa, limone, burro, carote e fagiolini. Tutto qui. Il segreto è infarinare i filetti e rosolarli 2 minuti per lato: crosticina dorata fuori, morbidezza dentro.",
+          "Sfuma con succo di limone e un goccio d'acqua, aggiungi una noce di burro e lascia che si trasformi in una crema lucida. Muovi la padella, non i filetti: si rompono.",
+          "Nel frattempo salta le verdure in padella con un filo d'olio: carote e fagiolini devono restare croccanti. Servi i filetti con la loro crema, uno spicchio di limone e le verdure accanto.",
+          "Il trucco? Un pizzico di scorza di limone grattugiata sulla crema a fine cottura: esplode l'aroma. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Platessa cremosa al limone con carote e fagiolini!",
+      "Lavo le verdure e taglio tutto a pezzetti.",
+      "Infarino i filetti e rosolo due minuti per lato.",
+      "Sfumo con limone e acqua fino a crema.",
+      "Servo con spicchi di limone e verdure saltate."
+    ],
+    "thread_text": [
+      "La platessa cremosa al limone che sembra un piatto da ristorante ma si fa in 15 minuti. Filetti morbidi, salsa vellutata, verdure croccanti: la cena perfetta quando non hai voglia di complicarti la vita. 🍋",
+      "Ti serve poco: filetti di platessa, limone, burro, carote e fagiolini. Tutto qui. Il segreto è infarinare i filetti e rosolarli 2 minuti per lato: crosticina dorata fuori, morbidezza dentro.",
+      "Sfuma con succo di limone e un goccio d'acqua, aggiungi una noce di burro e lascia che si trasformi in una crema lucida. Muovi la padella, non i filetti: si rompono.",
+      "Nel frattempo salta le verdure in padella con un filo d'olio: carote e fagiolini devono restare croccanti. Servi i filetti con la loro crema, uno spicchio di limone e le verdure accanto.",
+      "Il trucco? Un pizzico di scorza di limone grattugiata sulla crema a fine cottura: esplode l'aroma. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Filetti di platessa cremosi al limone",
+        "description": "Un piatto delicato e cremoso, pronto in pochi minuti. Perfetto per una cena leggera e saporita.",
+        "visual_hint": "filetti dorati con salsa al limone",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory lemon fish"
+      },
+      {
+        "hook": "Ingredienti semplici per un piatto speciale",
+        "description": "Platessa fresca, limone, burro, carote e fagiolini: tutto il gusto del mare in una ricetta facile.",
+        "visual_hint": "ingredienti freschi disposti sul tagliere",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory fish ingredients",
+        "image": "https://images.pexels.com/photos/34530199/pexels-photo-34530199.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Infarina e rosola per una crosticina perfetta",
+        "description": "Passa i filetti nella farina e rosolali due minuti per lato: la base per una consistenza dorata e saporita.",
+        "visual_hint": "filetti infarinati in padella",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory fish frying",
+        "image": "https://images.pexels.com/photos/31545408/pexels-photo-31545408.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Sfuma con limone e acqua per la crema",
+        "description": "Sfuma con succo di limone e un po' d'acqua, lasciando che il burro crei una salsa cremosa e avvolgente.",
+        "visual_hint": "salsa cremosa con limone",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory lemon sauce",
+        "image": "https://images.pexels.com/photos/15847734/pexels-photo-15847734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Servi con limone e verdure saltate",
+        "description": "Completa con spicchi di limone fresco e verdure saltate per un piatto colorato e bilanciato. Provalo subito!",
+        "visual_hint": "piatto servito con verdure",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory plated fish",
+        "image": "https://images.pexels.com/photos/32560853/pexels-photo-32560853.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "fish",
+    "signature_ingredients": [
+      "platessa",
+      "limone",
+      "burro"
+    ],
+    "image": "https://www.giallozafferano.it/images/369-36938/Filetti-di-pesce-cremosi_1200x800_wm.jpg",
+    "savedAt": "2026-12-04T07:08:14.078Z",
+    "sourceId": "844912d669fbef8c40f6554eeba053f5"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
     "slug": "dolce-di-natale-in-15-minuti",
     "prompt_version": "1.0.0",
     "status": "published",

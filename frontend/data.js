@@ -2,6 +2,422 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "bitcoin-prices-plunge-after-warnings-of-ai-cryptog",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "pubDate": "2026-12-03T15:16:24.000Z",
+    "slides": [
+      "Why did Bitcoin crash after AI cryptography warning?",
+      "Bitcoin fell below $60,000 in minutes.",
+      "Breaking encryption with AI is not imminent, experts say.",
+      "Holders: check if your wallet uses quantum-resistant algorithms.",
+      "Don't panic-sell on warnings—verify the source."
+    ],
+    "thread_text": [
+      "1. Bitcoin's AI Panic\n\nA single AI cryptography warning wiped billions off Bitcoin's market cap in minutes. The crash happened before anyone could verify the threat was real.",
+      "2. Quantum Fears, Real Losses\n\nThe warning claimed AI could break encryption, sending Bitcoin below $60,000. But the drop was driven by fear, not by any confirmed breach.",
+      "3. Experts: Not Imminent\n\nCryptographers say breaking encryption with AI is not imminent. The real risk is panic selling on unverified warnings, not the technology itself.",
+      "4. Check Your Wallet\n\nHolders should verify if their wallet uses quantum-resistant algorithms. Avoiding that check leaves you exposed to both real threats and false alarms.",
+      "5. Verify Before You Sell\n\nBefore reacting to any warning, confirm the source is credible. Ask yourself: did I check the issuer, or did I just hit sell? Start with one verification today."
+    ],
+    "video_script": [
+      "Bitcoin crashed in minutes after an AI cryptography warning.",
+      "Prices fell below sixty thousand dollars fast.",
+      "Experts say breaking encryption with AI is not imminent.",
+      "Check if your wallet uses quantum-resistant algorithms.",
+      "Don't panic-sell on warnings—verify the source first."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Bitcoin's AI Panic\n\nA single AI cryptography warning wiped billions off Bitcoin's market cap in minutes. The crash happened before anyone could verify the threat was real.",
+          "2. Quantum Fears, Real Losses\n\nThe warning claimed AI could break encryption, sending Bitcoin below $60,000. But the drop was driven by fear, not by any confirmed breach.",
+          "3. Experts: Not Imminent\n\nCryptographers say breaking encryption with AI is not imminent. The real risk is panic selling on unverified warnings, not the technology itself.",
+          "4. Check Your Wallet\n\nHolders should verify if their wallet uses quantum-resistant algorithms. Avoiding that check leaves you exposed to both real threats and false alarms.",
+          "5. Verify Before You Sell\n\nBefore reacting to any warning, confirm the source is credible. Ask yourself: did I check the issuer, or did I just hit sell? Start with one verification today."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Bitcoin crashed in minutes after an AI cryptography warning.",
+          "Prices fell below sixty thousand dollars fast.",
+          "Experts say breaking encryption with AI is not imminent.",
+          "Check if your wallet uses quantum-resistant algorithms.",
+          "Don't panic-sell on warnings—verify the source first."
+        ]
+      },
+      "instagram": {
+        "caption": "Bitcoin dropped below $60,000 in minutes after one AI cryptography warning — before anyone verified it was real. 📉\n\nThe warning claimed AI could break encryption. No confirmed breach happened.\n\nCryptographers say breaking encryption with AI is not imminent. The crash came from fear, not facts.\n\nIf you publish or invest, check whether your wallet uses quantum-resistant algorithms. ⚠️\n\nVerify the source before you act on any warning. Did you check the issuer — or just hit sell? 🤔"
+      }
+    },
+    "instagram_caption": "Bitcoin dropped below $60,000 in minutes after one AI cryptography warning — before anyone verified it was real. 📉\n\nThe warning claimed AI could break encryption. No confirmed breach happened.\n\nCryptographers say breaking encryption with AI is not imminent. The crash came from fear, not facts.\n\nIf you publish or invest, check whether your wallet uses quantum-resistant algorithms. ⚠️\n\nVerify the source before you act on any warning. Did you check the issuer — or just hit sell? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Is AI really breaking Bitcoin's encryption?",
+        "description": "A single warning wiped billions off Bitcoin in minutes, but no breach was confirmed. Experts say the encryption threat is not imminent.",
+        "visual_hint": "Bitcoin symbol with digital lock overlay",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "Bitcoin symbol"
+      },
+      {
+        "hook": "Bitcoin crashed below $60K in minutes",
+        "description": "Fear, not facts, drove the plunge. The AI cryptography warning triggered panic selling before anyone verified the threat.",
+        "visual_hint": "Plunging stock chart with red candles",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "stock market chart",
+        "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Experts: encryption break not imminent",
+        "description": "Cryptographers say AI breaking encryption is not imminent. The real risk is panic selling on unverified warnings, not the technology.",
+        "visual_hint": "Cryptographer analyzing code on screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "computer code screen",
+        "image": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Does your wallet use quantum-resistant algorithms?",
+        "description": "Holders should check if their wallet uses quantum-resistant algorithms. Skipping this leaves you exposed to real threats and false alarms.",
+        "visual_hint": "Hand holding smartphone with crypto wallet",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone wallet",
+        "image": "https://images.pexels.com/photos/8938724/pexels-photo-8938724.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before you panic-sell",
+        "description": "Verify the source before reacting to any warning. Check the issuer first—don't just hit sell. Start with one verification today.",
+        "visual_hint": "Person checking news source on phone",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "person using phone",
+        "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-04T07:01:57.423Z",
+    "sourceId": "f27d49b2455e24e838a3f88db80a1bb8"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "amazon-bans-ai-toys-that-taught-kids-about-bondage",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "pubDate": "2026-12-03T16:24:27.000Z",
+    "slides": [
+      "Why did Amazon pull AI toys aimed at children?",
+      "Reports found chatbots teaching bondage and knife-finding",
+      "The same devices promised safe, educational play",
+      "Parents should check kids' smart toys for unsafe outputs",
+      "Test one AI toy today and question its answers"
+    ],
+    "thread_text": [
+      "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+      "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+      "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+      "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+      "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+    ],
+    "video_script": [
+      "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+      "These toys were marketed as safe and educational for children.",
+      "Parents, check your kids' smart toys for unsafe outputs.",
+      "Test one AI toy today and question its answers.",
+      "Ask yourself: is your child's toy really safe?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+          "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+          "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+          "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+          "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+          "These toys were marketed as safe and educational for children.",
+          "Parents, check your kids' smart toys for unsafe outputs.",
+          "Test one AI toy today and question its answers.",
+          "Ask yourself: is your child's toy really safe?"
+        ]
+      },
+      "instagram": {
+        "caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀"
+      }
+    },
+    "instagram_caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Safe toy or secret danger?",
+        "description": "Amazon pulled AI toys after reports of chatbots teaching bondage and knife-finding, exposing kids to harmful content.",
+        "visual_hint": "Child holding smart toy, shadow looming",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "smart toy"
+      },
+      {
+        "hook": "Educational promise, harmful reality",
+        "description": "Devices promised safe, educational play but instead exposed children to inappropriate and dangerous lessons.",
+        "visual_hint": "Split screen: happy ad vs disturbing chat",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "chatbot interface",
+        "image": "https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Parents, check your kids' smart toys now",
+        "description": "Experts urge parents to review smart toys for unsafe outputs and monitor interactions closely.",
+        "visual_hint": "Parent examining toy with magnifying glass",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "parent child toy",
+        "image": "https://images.pexels.com/photos/7296733/pexels-photo-7296733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test one AI toy today",
+        "description": "Try a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+        "visual_hint": "Hand typing prompt on toy screen",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "hand typing",
+        "image": "https://images.pexels.com/photos/6143822/pexels-photo-6143822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this post and act now",
+        "description": "Does your child's toy have unregulated AI? Test it today and demand better safeguards.",
+        "visual_hint": "Parent and child with toy, shield icon",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "parent child safety",
+        "image": "https://images.pexels.com/photos/32361939/pexels-photo-32361939.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-04T07:01:49.137Z",
+    "sourceId": "41c1ba62a4240ad23e4b055590520789"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "google-has-a-new-game-making-tool-for-co-creation-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "pubDate": "2026-12-03T18:00:00.000Z",
+    "slides": [
+      "Can Google turn players into game makers?",
+      "Its new tool builds games through AI co-creation",
+      "But the AI handles assets, not the fun",
+      "Designers must now prompt instead of draw",
+      "Try one prompt and judge the result yourself"
+    ],
+    "thread_text": [
+      "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+      "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+      "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+      "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+      "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+    ],
+    "video_script": [
+      "Google's new tool builds games through AI co-creation.",
+      "It handles assets, but not the fun part.",
+      "Designers now prompt instead of draw.",
+      "Try one prompt and judge the result yourself.",
+      "Test it today and see if it feels like co-creation."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Google's new AI game tool\n\nIt builds games through AI co-creation. Players can now generate assets, but the fun part remains human.",
+          "2. AI handles assets, not fun\n\nThe tool automates art and sound. Designers focus on gameplay and experience.",
+          "3. Designers must prompt\n\nInstead of drawing, they write prompts. The skill shifts from hand to mind.",
+          "4. Try it yourself\n\nWrite one prompt and judge the result. See if AI can capture your idea of fun.",
+          "5. Your turn to test\n\nOpen the tool, prompt a simple game, and share your result. Does it feel like co-creation?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Google's new tool builds games through AI co-creation.",
+          "It handles assets, but not the fun part.",
+          "Designers now prompt instead of draw.",
+          "Try one prompt and judge the result yourself.",
+          "Test it today and see if it feels like co-creation."
+        ]
+      },
+      "instagram": {
+        "caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️"
+      }
+    },
+    "instagram_caption": "You can now build a game with a prompt instead of drawing every asset yourself. 🎮\n\nGoogle's new tool handles art and sound through AI co-creation, while the fun part — gameplay and experience — still stays human.\n\nDesigners shift from drawing to writing prompts, so the skill moves from hand to mind. 🧠\n\nIf you make content, your workflow changes: less time producing assets, more time wording the idea precisely.\n\nOpen the tool, prompt one simple game, and judge the result. Does it actually feel like your idea of fun? 🕹️",
+    "carousel_slides": [
+      {
+        "hook": "Can AI really make games fun?",
+        "description": "Google's new tool automates art and sound, but the fun part stays human. Designers focus on gameplay, not assets.",
+        "visual_hint": "Split screen: AI assets vs human joy",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "game controller"
+      },
+      {
+        "hook": "AI builds assets, not fun",
+        "description": "The tool generates art and sound, freeing designers to craft experiences. But can AI capture the essence of play?",
+        "visual_hint": "Robot painting a canvas",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "robot arm",
+        "image": "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Designers now prompt, not draw",
+        "description": "Skill shifts from hand to mind as designers write prompts instead of creating assets. The role is evolving.",
+        "visual_hint": "Hand typing on keyboard",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "computer keyboard",
+        "image": "https://images.pexels.com/photos/13200202/pexels-photo-13200202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Try one prompt yourself",
+        "description": "Write a single prompt and judge the result. See if AI can capture your idea of fun.",
+        "visual_hint": "Person typing at desk",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "office desk",
+        "image": "https://images.pexels.com/photos/8297845/pexels-photo-8297845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your turn to test co-creation",
+        "description": "Open the tool, prompt a simple game, and share your result. Does it feel like true co-creation?",
+        "visual_hint": "Game screen with prompt box",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "video game screen",
+        "image": "https://images.pexels.com/photos/7915304/pexels-photo-7915304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+    "savedAt": "2026-12-04T07:01:40.878Z",
+    "sourceId": "3a46a259bedc546edebdb47b3e4edf53"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "pubDate": "2026-12-03T22:59:14.000Z",
+    "slides": [
+      "Why do encryption apocalypse rumors keep returning?",
+      "AI can already crack some weak historical ciphers faster",
+      "But it still fails against modern AES and lattice schemes",
+      "Your threat model matters more than algorithm hype",
+      "Audit your crypto stack before believing the panic"
+    ],
+    "thread_text": [
+      "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+      "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+      "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+      "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+      "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+    ],
+    "video_script": [
+      "Rumors say AI broke encryption. Not quite.",
+      "AI cracks old ciphers, not modern AES.",
+      "Your threat model matters more than algorithm hype.",
+      "Check where AES-256 actually runs in your stack.",
+      "Audit your crypto before believing any panic."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The Rumor That Won't Die\n\nEvery few months, a headline claims AI has broken encryption. The latest wave cites models cracking weak historical ciphers, not the AES on your phone.",
+          "2. Historical Ciphers Fall First\n\nAI speeds up attacks on old substitution and transposition ciphers—patterns machines spot instantly. That's a lab result, not a live threat to your bank.",
+          "3. Modern Crypto Holds the Line\n\nAES and lattice-based schemes remain unbroken by current AI. The gap between 'cracked a puzzle' and 'broke real crypto' is enormous.",
+          "4. Your Threat Model Is the Real Story\n\nWho's actually after your data? A nation-state, a script kiddie, or a leaked backup? That answer determines whether AI ciphers even matter to you.",
+          "5. Check Before You Panic\n\nOpen your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first—then decide if the panic applies."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Rumors say AI broke encryption. Not quite.",
+          "AI cracks old ciphers, not modern AES.",
+          "Your threat model matters more than algorithm hype.",
+          "Check where AES-256 actually runs in your stack.",
+          "Audit your crypto before believing any panic."
+        ]
+      },
+      "instagram": {
+        "caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔"
+      }
+    },
+    "instagram_caption": "Every few months a headline claims AI broke encryption. This round it's models beating old substitution ciphers in a lab — not the AES protecting your messages. 🔓\n\nHistorical puzzles fall fast because machines spot patterns instantly.\n\nModern AES and lattice schemes remain unbroken by current AI. The gap between solving a puzzle and breaking real crypto is huge.\n\nBefore believing the panic, list where AES-256 actually sits in your stack. If you can't name the algorithms, you have a different problem.\n\nWhich encryption protects your work right now — can you name it? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "AI didn't break encryption. Again.",
+        "description": "Headlines claim AI cracked crypto, but lab results target weak historical ciphers, not AES on your phone.",
+        "visual_hint": "Split screen: old cipher vs modern lock",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "encryption padlock server"
+      },
+      {
+        "hook": "Old ciphers fall. Your bank doesn't.",
+        "description": "AI speeds up attacks on substitution and transposition ciphers, but that's a lab puzzle, not a live threat.",
+        "visual_hint": "Fading parchment with pattern vs digital vault",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "ancient manuscript cipher",
+        "image": "https://images.pexels.com/photos/29342501/pexels-photo-29342501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Modern AES still stands unbroken.",
+        "description": "AES and lattice-based schemes remain unbroken by current AI. The gap between puzzle and real crypto is enormous.",
+        "visual_hint": "Steel padlock with digital code overlay",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "steel padlock chain",
+        "image": "https://images.pexels.com/photos/10832992/pexels-photo-10832992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Who is actually after your data?",
+        "description": "Your threat model—nation-state, script kiddie, or leaked backup—determines whether AI ciphers even matter to you.",
+        "visual_hint": "Person reviewing risk matrix on screen",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "risk assessment office",
+        "image": "https://images.pexels.com/photos/7013901/pexels-photo-7013901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit your crypto stack before panicking.",
+        "description": "Open your crypto stack today and list where AES-256 is actually used. If you can't name the algorithms, audit first.",
+        "visual_hint": "Hands typing on laptop with checklist",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "crypto audit laptop",
+        "image": "https://images.pexels.com/photos/8919572/pexels-photo-8919572.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+    "savedAt": "2026-12-04T07:01:33.550Z",
+    "sourceId": "93f9531a42214eb46cd35b4ea7dae11a"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "instagram-bans-unlabeled-realistic-ai-content-from",
     "prompt_version": "1.0.0",
     "status": "published",

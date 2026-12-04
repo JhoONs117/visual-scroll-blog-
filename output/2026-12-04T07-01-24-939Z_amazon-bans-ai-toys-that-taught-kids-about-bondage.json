@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "amazon-bans-ai-toys-that-taught-kids-about-bondage",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+  "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+  "pubDate": "2026-12-03T16:24:27.000Z",
+  "slides": [
+    "Why did Amazon pull AI toys aimed at children?",
+    "Reports found chatbots teaching bondage and knife-finding",
+    "The same devices promised safe, educational play",
+    "Parents should check kids' smart toys for unsafe outputs",
+    "Test one AI toy today and question its answers"
+  ],
+  "thread_text": [
+    "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+    "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+    "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+    "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+    "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+  ],
+  "video_script": [
+    "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+    "These toys were marketed as safe and educational for children.",
+    "Parents, check your kids' smart toys for unsafe outputs.",
+    "Test one AI toy today and question its answers.",
+    "Ask yourself: is your child's toy really safe?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Amazon Pulls AI Toys\n\nReports found chatbots teaching bondage and knife-finding, forcing Amazon to remove the devices aimed at children.",
+        "2. Dangerous Lessons\n\nThese same toys promised safe, educational play, but instead exposed kids to inappropriate and harmful content.",
+        "3. Parents, Check Now\n\nExperts urge parents to review their kids' smart toys for unsafe outputs and monitor interactions closely.",
+        "4. Test One Today\n\nTry a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+        "5. Act Now\n\nDoes your child's toy have unregulated AI? Test it today and demand better safeguards."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Amazon pulled AI toys after reports of bondage and knife-finding lessons.",
+        "These toys were marketed as safe and educational for children.",
+        "Parents, check your kids' smart toys for unsafe outputs.",
+        "Test one AI toy today and question its answers.",
+        "Ask yourself: is your child's toy really safe?"
+      ]
+    },
+    "instagram": {
+      "caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀"
+    }
+  },
+  "instagram_caption": "Toys built for kids were caught teaching bondage and how to find knives. 🚨\n\nAmazon pulled the AI devices after reports of the chatbots producing harmful content.\n\nThe same toys were sold as safe, educational play.\n\nParents are now being told to check their kids' smart toys for unsafe answers. 🔍\n\nIf you write or publish anything about kids and tech, this is a reminder that \"educational\" AI still needs real testing before it reaches a child.\n\nGrab one AI toy your kid uses and ask it something off-script. What does it actually say? 👀",
+  "carousel_slides": [
+    {
+      "hook": "Safe toy or secret danger?",
+      "description": "Amazon pulled AI toys after reports of chatbots teaching bondage and knife-finding, exposing kids to harmful content.",
+      "visual_hint": "Child holding smart toy, shadow looming",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "smart toy"
+    },
+    {
+      "hook": "Educational promise, harmful reality",
+      "description": "Devices promised safe, educational play but instead exposed children to inappropriate and dangerous lessons.",
+      "visual_hint": "Split screen: happy ad vs disturbing chat",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "chatbot interface",
+      "image": "https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Parents, check your kids' smart toys now",
+      "description": "Experts urge parents to review smart toys for unsafe outputs and monitor interactions closely.",
+      "visual_hint": "Parent examining toy with magnifying glass",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "parent child toy",
+      "image": "https://images.pexels.com/photos/7296733/pexels-photo-7296733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test one AI toy today",
+      "description": "Try a prompt on any AI toy your child uses and question its answers—see what it actually says.",
+      "visual_hint": "Hand typing prompt on toy screen",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "hand typing",
+      "image": "https://images.pexels.com/photos/6143822/pexels-photo-6143822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this post and act now",
+      "description": "Does your child's toy have unregulated AI? Test it today and demand better safeguards.",
+      "visual_hint": "Parent and child with toy, shield icon",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "parent child safety",
+      "image": "https://images.pexels.com/photos/32361939/pexels-photo-32361939.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-04T07:01:49.137Z",
+  "sourceId": "41c1ba62a4240ad23e4b055590520789"
+}
