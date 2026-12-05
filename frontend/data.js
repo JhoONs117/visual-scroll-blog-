@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "pubDate": "2026-12-05T15:00:00.000Z",
+    "slides": [
+      "Can Oliver Cameron teach robots to see like humans?",
+      "Odyssey builds world models for robotic training.",
+      "But real-world footage alone won't scale fast enough.",
+      "Teams can now train robots on generated environments.",
+      "Test one robotic task against a world model this week."
+    ],
+    "thread_text": [
+      "1. Robots Learn to See\n\nOliver Cameron's Odyssey is building world models that let robots train on generated environments. Real footage alone can't scale fast enough.",
+      "2. One Limitation, One Fix\n\nReal-world data is expensive and slow to collect. Generated environments let teams simulate rare scenarios without the hardware.",
+      "3. Train Without the Hardware\n\nTeams can now run robotic tasks against a world model, cutting iteration time from weeks to hours. No physical robot needed.",
+      "4. Test Your Task This Week\n\nPick one robotic task you've been putting off. Run it against a world model and compare the failure modes to your real setup.",
+      "5. Where Do You Start?\n\nIf you had a world model tomorrow, which task would you test first? The answer reveals where your pipeline actually breaks."
+    ],
+    "video_script": [
+      "Can Oliver Cameron teach robots to see like humans?",
+      "Odyssey builds world models for robotic training.",
+      "But real-world footage alone won't scale fast enough.",
+      "Teams can now train robots on generated environments.",
+      "Test one robotic task against a world model this week."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Robots Learn to See\n\nOliver Cameron's Odyssey is building world models that let robots train on generated environments. Real footage alone can't scale fast enough.",
+          "2. One Limitation, One Fix\n\nReal-world data is expensive and slow to collect. Generated environments let teams simulate rare scenarios without the hardware.",
+          "3. Train Without the Hardware\n\nTeams can now run robotic tasks against a world model, cutting iteration time from weeks to hours. No physical robot needed.",
+          "4. Test Your Task This Week\n\nPick one robotic task you've been putting off. Run it against a world model and compare the failure modes to your real setup.",
+          "5. Where Do You Start?\n\nIf you had a world model tomorrow, which task would you test first? The answer reveals where your pipeline actually breaks."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Can Oliver Cameron teach robots to see like humans?",
+          "Odyssey builds world models for robotic training.",
+          "But real-world footage alone won't scale fast enough.",
+          "Teams can now train robots on generated environments.",
+          "Test one robotic task against a world model this week."
+        ]
+      },
+      "instagram": {
+        "caption": "You can now train a robot task against a generated world instead of waiting weeks for real footage.\n\nOdyssey builds world models that simulate environments for robotic training. ⚙️ Real-world video is too slow and expensive to collect at scale.\n\nSo teams run tasks against the model, no physical robot needed, and cut iteration from weeks to hours.\n\nIf you work with robotics or simulation, testing one task this week is now realistic. 🤖\n\nWhich task would you run first against a world model? That answer shows where your pipeline actually breaks. 👇"
+      }
+    },
+    "instagram_caption": "You can now train a robot task against a generated world instead of waiting weeks for real footage.\n\nOdyssey builds world models that simulate environments for robotic training. ⚙️ Real-world video is too slow and expensive to collect at scale.\n\nSo teams run tasks against the model, no physical robot needed, and cut iteration from weeks to hours.\n\nIf you work with robotics or simulation, testing one task this week is now realistic. 🤖\n\nWhich task would you run first against a world model? That answer shows where your pipeline actually breaks. 👇",
+    "carousel_slides": [
+      {
+        "hook": "Can robots learn without real footage?",
+        "description": "Real-world data is slow and expensive, so Odyssey builds world models that generate training environments, letting robots learn faster.",
+        "visual_hint": "Robot arm in generated simulation",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "robot arm"
+      },
+      {
+        "hook": "World models: the new training ground",
+        "description": "Odyssey creates simulated worlds where robots practice tasks, avoiding costly hardware and rare-scenario collection.",
+        "visual_hint": "Virtual 3D environment with robot",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "virtual reality simulator",
+        "image": "https://images.pexels.com/photos/6498772/pexels-photo-6498772.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Why real footage won't scale",
+        "description": "Collecting real-world data is expensive and slow, so generated environments let teams simulate rare cases without hardware.",
+        "visual_hint": "Split screen: real vs simulated robot",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "data center servers",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Train robots without hardware",
+        "description": "Teams can now run robotic tasks against a world model, cutting iteration time from weeks to hours.",
+        "visual_hint": "Hands typing on laptop with robot simulation",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "laptop coding",
+        "image": "https://images.pexels.com/photos/12899149/pexels-photo-12899149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test one robotic task this week",
+        "description": "Pick a task you've been putting off, run it against a world model, and compare failure modes to your real setup.",
+        "visual_hint": "Checklist with robot task highlighted",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "checklist clipboard",
+        "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.711631919237%2C100%2C78.576736161526&amp;w=1200",
+    "savedAt": "2026-12-05T18:38:57.238Z",
+    "sourceId": "344eb401412d9b45f8ad35a74262d4f1"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "my-ai-shopping-agent-failed-me-on-black-friday",
     "prompt_version": "1.0.0",
     "status": "published",
