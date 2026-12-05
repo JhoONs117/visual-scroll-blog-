@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "my-ai-shopping-agent-failed-me-on-black-friday",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "My AI shopping agent failed me on Black Friday",
+  "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "pubDate": "2026-12-03T17:42:52.000Z",
+  "slides": [
+    "Black Friday, my AI shopping agent failed me",
+    "It was meant to track prices automatically",
+    "It bought the wrong size twice, unnoticed",
+    "Check return policies before trusting any agent",
+    "Test agents on small purchases first"
+  ],
+  "thread_text": [
+    "1. My AI agent bombed Black Friday\n\nIt was supposed to track prices automatically and buy when they dropped. Instead, it bought the wrong size twice — and I didn't notice until the packages arrived.",
+    "2. It bought the wrong size twice\n\nBoth times, the agent confirmed the order and moved on. No alert, no review step. I only found out after delivery.",
+    "3. Check return policies first\n\nThe agent didn't check if the items were returnable. Two wrong orders, two return windows already closing by the time I realized.",
+    "4. Test on small purchases\n\nBefore letting an agent handle your holiday shopping, have it buy something cheap and track the whole process. If it fails there, you'll know.",
+    "5. Would you trust an agent again?\n\nIt saved me time but cost me double the hassle. Try one small purchase with your agent today — does the time saved justify the risk?"
+  ],
+  "video_script": [
+    "My AI shopping agent failed me on Black Friday.",
+    "It was supposed to track prices automatically.",
+    "It bought the wrong size twice, unnoticed.",
+    "Check return policies before trusting any agent.",
+    "Test agents on small purchases first."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. My AI agent bombed Black Friday\n\nIt was supposed to track prices automatically and buy when they dropped. Instead, it bought the wrong size twice — and I didn't notice until the packages arrived.",
+        "2. It bought the wrong size twice\n\nBoth times, the agent confirmed the order and moved on. No alert, no review step. I only found out after delivery.",
+        "3. Check return policies first\n\nThe agent didn't check if the items were returnable. Two wrong orders, two return windows already closing by the time I realized.",
+        "4. Test on small purchases\n\nBefore letting an agent handle your holiday shopping, have it buy something cheap and track the whole process. If it fails there, you'll know.",
+        "5. Would you trust an agent again?\n\nIt saved me time but cost me double the hassle. Try one small purchase with your agent today — does the time saved justify the risk?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "My AI shopping agent failed me on Black Friday.",
+        "It was supposed to track prices automatically.",
+        "It bought the wrong size twice, unnoticed.",
+        "Check return policies before trusting any agent.",
+        "Test agents on small purchases first."
+      ]
+    },
+    "instagram": {
+      "caption": "It bought the wrong size twice and never told me. 🛍️\n\nMy AI shopping agent was set to track prices and buy on drops. It confirmed both orders on its own, no review step, no alert.\n\nI found out when the packages arrived — and the return windows were already closing. 😬\n\nIf you let an agent handle holiday shopping, check the return policy first. Then test it on one cheap purchase and watch the whole process. ⚠️\n\nTime saved doesn't mean much when you're returning double. Would you hand your card to an agent that never asks before buying? 🤔"
+    }
+  },
+  "instagram_caption": "It bought the wrong size twice and never told me. 🛍️\n\nMy AI shopping agent was set to track prices and buy on drops. It confirmed both orders on its own, no review step, no alert.\n\nI found out when the packages arrived — and the return windows were already closing. 😬\n\nIf you let an agent handle holiday shopping, check the return policy first. Then test it on one cheap purchase and watch the whole process. ⚠️\n\nTime saved doesn't mean much when you're returning double. Would you hand your card to an agent that never asks before buying? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "AI agent bought wrong size twice",
+      "description": "My AI shopping agent failed on Black Friday, ordering incorrect sizes without alerting me until delivery.",
+      "visual_hint": "AI agent screen showing wrong order",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "shopping cart screen"
+    },
+    {
+      "hook": "It was meant to track prices automatically",
+      "description": "The agent was supposed to monitor prices and buy when they dropped, but it made errors instead.",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "visual_hint": "Price graph with downward trend",
+      "image_query": "stock market chart",
+      "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It bought the wrong size twice, unnoticed",
+      "description": "Both orders were confirmed without review, and I only discovered the mistake after packages arrived.",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "visual_hint": "Close-up of order confirmation screen",
+      "image_query": "online order confirmation",
+      "image": "https://images.pexels.com/photos/9461752/pexels-photo-9461752.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check return policies before trusting any agent",
+      "description": "The agent didn't check return policies, leaving me with closing return windows for two wrong orders.",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "visual_hint": "Hand holding policy document",
+      "image_query": "return policy document",
+      "image": "https://images.pexels.com/photos/7736031/pexels-photo-7736031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test agents on small purchases first",
+      "description": "Before holiday shopping, have your agent buy something cheap and track the process to avoid costly errors.",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "visual_hint": "Small purchase test with agent",
+      "image_query": "small online purchase",
+      "image": "https://images.pexels.com/photos/6214478/pexels-photo-6214478.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-05T00:23:03.963Z",
+  "sourceId": "7d07e979ee17580bbb6f594d2a951bc7"
+}
