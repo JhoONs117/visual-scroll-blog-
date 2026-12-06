@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "youtube-is-demonetizing-ai-music",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "pubDate": "2026-12-06T16:21:15.000Z",
+  "slides": [
+    "YouTube just labeled AI music a demonetization target — but why now?",
+    "Its new policy flags synthetic audio in Content ID scans",
+    "The twist: human-made tracks get caught in the net too",
+    "Creators must now prove authorship or lose ad revenue",
+    "Audit your uploads before the next payout cycle"
+  ],
+  "thread_text": [
+    "1. YouTube's Quiet Crackdown\n\nContent ID now scans for synthetic audio, meaning AI-generated music can be flagged for demonetization.",
+    "2. Humans Caught Too\n\nThe policy doesn't just target AI—human-made tracks using similar samples or styles can also get swept up in the net.",
+    "3. Prove You Made It\n\nCreators must now submit authorship proof or risk losing ad revenue on flagged tracks.",
+    "4. Deadline Before Payout\n\nYouTube is urging creators to audit uploads before the next payout cycle to avoid surprise demonetization.",
+    "5. Check Your Catalog Today\n\nReview your uploads for any tracks that could be flagged—AI or not—before your next payment. Will you risk it?"
+  ],
+  "video_script": [
+    "YouTube just made AI music a demonetization target.",
+    "Content ID now flags synthetic audio during scans.",
+    "But human-made tracks get caught too.",
+    "Creators must prove authorship or lose ad revenue.",
+    "Audit your uploads before the next payout cycle."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. YouTube's Quiet Crackdown\n\nContent ID now scans for synthetic audio, meaning AI-generated music can be flagged for demonetization.",
+        "2. Humans Caught Too\n\nThe policy doesn't just target AI—human-made tracks using similar samples or styles can also get swept up in the net.",
+        "3. Prove You Made It\n\nCreators must now submit authorship proof or risk losing ad revenue on flagged tracks.",
+        "4. Deadline Before Payout\n\nYouTube is urging creators to audit uploads before the next payout cycle to avoid surprise demonetization.",
+        "5. Check Your Catalog Today\n\nReview your uploads for any tracks that could be flagged—AI or not—before your next payment. Will you risk it?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "YouTube just made AI music a demonetization target.",
+        "Content ID now flags synthetic audio during scans.",
+        "But human-made tracks get caught too.",
+        "Creators must prove authorship or lose ad revenue.",
+        "Audit your uploads before the next payout cycle."
+      ]
+    },
+    "instagram": {
+      "caption": "Your Content ID scans can now flag synthetic audio and strip ad revenue from your uploads.\n\nYouTube added AI music detection to its copyright system, but human-made tracks using similar samples or styles get caught too 🔍\n\nFlagged creators have to submit authorship proof or lose monetization.\n\nThe audit needs to happen before the next payout cycle, not after.\n\nIndependent artists with sample-heavy production are the most exposed here 🎛️\n\nHave you checked your catalog for tracks that could read as synthetic?"
+    }
+  },
+  "instagram_caption": "Your Content ID scans can now flag synthetic audio and strip ad revenue from your uploads.\n\nYouTube added AI music detection to its copyright system, but human-made tracks using similar samples or styles get caught too 🔍\n\nFlagged creators have to submit authorship proof or lose monetization.\n\nThe audit needs to happen before the next payout cycle, not after.\n\nIndependent artists with sample-heavy production are the most exposed here 🎛️\n\nHave you checked your catalog for tracks that could read as synthetic?",
+  "carousel_slides": [
+    {
+      "hook": "Is Your Human Music Next?",
+      "description": "YouTube's Content ID now flags synthetic audio, but human-made tracks with similar samples can also be demonetized. Are you safe?",
+      "visual_hint": "Split screen: robot vs human making music",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "music studio"
+    },
+    {
+      "hook": "AI Music Flagged for Demonetization",
+      "description": "YouTube's new policy scans for synthetic audio in Content ID, targeting AI-generated music for demonetization.",
+      "visual_hint": "Content ID scan interface with warning",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "server room",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Humans Caught in the Net",
+      "description": "Even human-made tracks using similar samples or styles can get swept up in the crackdown, risking ad revenue.",
+      "visual_hint": "Human hand tangled in musical notes net",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "fishing net",
+      "image": "https://images.pexels.com/photos/40882156/pexels-photo-40882156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Prove Authorship or Lose Revenue",
+      "description": "Creators must now submit authorship proof or risk losing ad revenue on flagged tracks. The burden is on you.",
+      "visual_hint": "Creator holding copyright certificate",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "copyright document",
+      "image": "https://images.pexels.com/photos/7681200/pexels-photo-7681200.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Audit Before the Next Payout",
+      "description": "Review your uploads for any tracks that could be flagged—AI or not—before your next payment. Will you risk it?",
+      "visual_hint": "Checklist with payout calendar",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "calendar checkmark",
+      "image": "https://images.pexels.com/photos/8850720/pexels-photo-8850720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-06T18:24:19.553Z",
+  "sourceId": "7d474ec9f74d05a826cdb36c9e27811a"
+}
