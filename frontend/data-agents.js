@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "openai-and-anthropic-found-weaknesses-in-internet-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "pubDate": "2026-12-05T19:49:32.000Z",
+      "slides": [
+        "Did OpenAI and Anthropic just break the internet's crypto?",
+        "They probed real systems during a joint security review",
+        "The weakness was in implementations, not the core algorithms",
+        "Patches are rolling out; check your TLS library versions now",
+        "Audit your crypto stack before someone else does"
+      ],
+      "thread_text": [
+        "1. Crypto Internet Broken?\n\nOpenAI and Anthropic found a flaw that could affect secure connections across the web. The issue isn't in the math—it's in how it's built.",
+        "2. Real Systems Probed\n\nDuring a joint review, they tested live environments, not just theory. This means the weakness is exploitable in practice.",
+        "3. Implementations at Fault\n\nThe core algorithms are solid; the bug lies in how developers implemented them. That's both good news and bad news.",
+        "4. Patches Rolling Out\n\nUpdates are being released now. Check your TLS library versions immediately—outdated ones may leave you exposed.",
+        "5. Audit Your Crypto Stack\n\nReview your dependencies and apply patches today. Don't wait for someone else to find the gap."
+      ],
+      "video_script": [
+        "OpenAI and Anthropic probed real systems and found a crypto weakness.",
+        "The flaw is in implementations, not the core algorithms.",
+        "Patches are rolling out now—check your TLS library versions.",
+        "Audit your crypto stack before attackers exploit it.",
+        "Update your dependencies today to stay secure."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Crypto Internet Broken?\n\nOpenAI and Anthropic found a flaw that could affect secure connections across the web. The issue isn't in the math—it's in how it's built.",
+            "2. Real Systems Probed\n\nDuring a joint review, they tested live environments, not just theory. This means the weakness is exploitable in practice.",
+            "3. Implementations at Fault\n\nThe core algorithms are solid; the bug lies in how developers implemented them. That's both good news and bad news.",
+            "4. Patches Rolling Out\n\nUpdates are being released now. Check your TLS library versions immediately—outdated ones may leave you exposed.",
+            "5. Audit Your Crypto Stack\n\nReview your dependencies and apply patches today. Don't wait for someone else to find the gap."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "OpenAI and Anthropic probed real systems and found a crypto weakness.",
+            "The flaw is in implementations, not the core algorithms.",
+            "Patches are rolling out now—check your TLS library versions.",
+            "Audit your crypto stack before attackers exploit it.",
+            "Update your dependencies today to stay secure."
+          ]
+        },
+        "instagram": {
+          "caption": "If you're running an outdated TLS library, your \"secure\" connections may not be as locked down as you think 🔓\n\nOpenAI and Anthropic ran a joint security review against live systems, not just theory.\n\nThe flaw sits in how developers implemented the crypto—not in the core math itself.\n\nPatches are rolling out now, so outdated versions could leave you exposed.\n\nIf you publish or build anything online, check your TLS library versions today and audit your crypto dependencies before someone else finds the gap ⚠️\n\nHave you checked which TLS version your stack is actually running? 🔍"
+        }
+      },
+      "instagram_caption": "If you're running an outdated TLS library, your \"secure\" connections may not be as locked down as you think 🔓\n\nOpenAI and Anthropic ran a joint security review against live systems, not just theory.\n\nThe flaw sits in how developers implemented the crypto—not in the core math itself.\n\nPatches are rolling out now, so outdated versions could leave you exposed.\n\nIf you publish or build anything online, check your TLS library versions today and audit your crypto dependencies before someone else finds the gap ⚠️\n\nHave you checked which TLS version your stack is actually running? 🔍",
+      "carousel_slides": [
+        {
+          "hook": "Is the internet's crypto actually broken?",
+          "description": "OpenAI and Anthropic found a flaw affecting secure web connections; the issue lies in implementation, not math.",
+          "visual_hint": "Glowing padlock with cracked code",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "computer lock"
+        },
+        {
+          "hook": "They probed real systems, not theory",
+          "description": "A joint security review tested live environments, confirming the weakness is exploitable in practice, not just theoretically.",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "visual_hint": "Server room with active probes",
+          "image_query": "server room",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The core algorithms are solid",
+          "description": "The bug is in how developers implemented them, which is both good news and bad news for security.",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "visual_hint": "Code lines with highlight on bug",
+          "image_query": "source code",
+          "image": "https://images.pexels.com/photos/34804021/pexels-photo-34804021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Patches are rolling out now",
+          "description": "Check your TLS library versions immediately; outdated ones may leave you exposed to this flaw.",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "visual_hint": "Hand updating software interface",
+          "image_query": "software update",
+          "image": "https://images.pexels.com/photos/17789079/pexels-photo-17789079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this: audit your crypto stack today",
+          "description": "Review your dependencies and apply patches now. Don't wait for someone else to find the gap.",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "visual_hint": "Checklist with crypto icons",
+          "image_query": "checklist security",
+          "image": "https://images.pexels.com/photos/33222053/pexels-photo-33222053.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+      "savedAt": "2026-12-06T09:41:27.806Z",
+      "sourceId": "e4bb45878045e24af52356a48eaee9bf"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca",
       "prompt_version": "1.0.0",
       "status": "published",
