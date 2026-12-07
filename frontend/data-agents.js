@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "apple-could-build-an-app-store-for-ai-agents",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "pubDate": "2026-12-06T19:11:59.000Z",
+      "slides": [
+        "Can Apple turn AI agents into its next App Store?",
+        "Apple is exploring a marketplace for third-party AI agents",
+        "But agents act on your behalf, not just display content",
+        "Developers may soon submit agents for Apple review",
+        "One question: who is liable when an agent errs?"
+      ],
+      "thread_text": [
+        "1. Apple's Agent Store?\n\nApple is exploring a marketplace for third-party AI agents, potentially turning the App Store model into an agent economy.",
+        "2. Agents act for you\n\nUnlike apps that display content, agents take actions on your behalf—booking, buying, sending. That shift changes everything about oversight.",
+        "3. Review process ahead\n\nDevelopers may soon submit agents for Apple review, just like apps. But reviewing an agent's behavior is far harder than checking a static interface.",
+        "4. Who pays when wrong?\n\nIf an agent books the wrong flight or shares private data, liability is unclear. Apple, the developer, or the user—no one has defined the rules yet.",
+        "5. Your move: stress-test\n\nOpen your favorite AI assistant and ask it to perform a multi-step task with real consequences. Note where it fails. That's the liability gap."
+      ],
+      "video_script": [
+        "Apple might build a marketplace for AI agents.",
+        "These agents act for you, not just show content.",
+        "Developers could submit agents for Apple review.",
+        "But who is liable when an agent makes a mistake?",
+        "Test a multi-step task with your AI assistant today."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Apple's Agent Store?\n\nApple is exploring a marketplace for third-party AI agents, potentially turning the App Store model into an agent economy.",
+            "2. Agents act for you\n\nUnlike apps that display content, agents take actions on your behalf—booking, buying, sending. That shift changes everything about oversight.",
+            "3. Review process ahead\n\nDevelopers may soon submit agents for Apple review, just like apps. But reviewing an agent's behavior is far harder than checking a static interface.",
+            "4. Who pays when wrong?\n\nIf an agent books the wrong flight or shares private data, liability is unclear. Apple, the developer, or the user—no one has defined the rules yet.",
+            "5. Your move: stress-test\n\nOpen your favorite AI assistant and ask it to perform a multi-step task with real consequences. Note where it fails. That's the liability gap."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Apple might build a marketplace for AI agents.",
+            "These agents act for you, not just show content.",
+            "Developers could submit agents for Apple review.",
+            "But who is liable when an agent makes a mistake?",
+            "Test a multi-step task with your AI assistant today."
+          ]
+        },
+        "instagram": {
+          "caption": "Apple is exploring a marketplace where third-party AI agents could be submitted for review before reaching users.\n\nUnlike apps that just display content, these agents act on your behalf—booking flights, making purchases, sending messages. 🤖\n\nThat means Apple would have to review behavior, not just interfaces. Much harder to test.\n\nIf an agent books the wrong flight or leaks your data, nobody has defined who's liable—Apple, the developer, or you.\n\nTry this: ask your AI assistant to complete a multi-step task with real consequences and see where it fails. 🧪\n\nWould you trust an agent to act for you without knowing who covers the damage? 🤔"
+        }
+      },
+      "instagram_caption": "Apple is exploring a marketplace where third-party AI agents could be submitted for review before reaching users.\n\nUnlike apps that just display content, these agents act on your behalf—booking flights, making purchases, sending messages. 🤖\n\nThat means Apple would have to review behavior, not just interfaces. Much harder to test.\n\nIf an agent books the wrong flight or leaks your data, nobody has defined who's liable—Apple, the developer, or you.\n\nTry this: ask your AI assistant to complete a multi-step task with real consequences and see where it fails. 🧪\n\nWould you trust an agent to act for you without knowing who covers the damage? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Who pays when an AI agent errs?",
+          "description": "If an agent books a wrong flight or leaks data, liability is undefined. Apple, developer, or user?",
+          "visual_hint": "Gavel and law book close-up",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "gavel law book"
+        },
+        {
+          "hook": "Apple explores AI agent marketplace",
+          "description": "Apple is exploring a marketplace for third-party AI agents, potentially turning the App Store into an agent economy.",
+          "visual_hint": "App Store icon on phone",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "app store icon",
+          "image": "https://images.pexels.com/photos/15378959/pexels-photo-15378959.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Agents act, not just display",
+          "description": "Unlike apps that show content, agents take actions on your behalf—booking, buying, sending. Oversight becomes critical.",
+          "visual_hint": "Hand tapping smartphone screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "smartphone hand touch",
+          "image": "https://images.pexels.com/photos/7657488/pexels-photo-7657488.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Review process for agents ahead",
+          "description": "Developers may soon submit agents for Apple review, but checking behavior is harder than static interfaces.",
+          "visual_hint": "Developer coding on laptop",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "developer laptop code",
+          "image": "https://images.pexels.com/photos/12902862/pexels-photo-12902862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Stress-test your AI assistant now",
+          "description": "Open your AI assistant, give it a multi-step task with real consequences, and note where it fails.",
+          "visual_hint": "Person testing app on phone",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person using smartphone",
+          "image": "https://images.pexels.com/photos/9366612/pexels-photo-9366612.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.727837220746%2C100%2C78.544325558509&amp;w=1200",
+      "savedAt": "2026-12-07T01:38:09.492Z",
+      "sourceId": "5021cb99f8d7db1e0ce1ea117b040de7"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "youtube-is-demonetizing-ai-music",
       "prompt_version": "1.0.0",
       "status": "published",
