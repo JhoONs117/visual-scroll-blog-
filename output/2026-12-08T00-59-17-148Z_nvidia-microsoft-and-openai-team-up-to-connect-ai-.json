@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "nvidia-microsoft-and-openai-team-up-to-connect-ai-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "pubDate": "2026-12-07T18:26:12.000Z",
+  "slides": [
+    "Nvidia, Microsoft, OpenAI unite: will your AI agents finally work together?",
+    "They're building a shared protocol for agent communication.",
+    "But early tests show agents still fail on simple handoffs.",
+    "You'll soon need to design agents that speak this new language.",
+    "Start by mapping which of your agents must talk to each other."
+  ],
+  "thread_text": [
+    "1. AI agents can't talk\n\nNvidia, Microsoft and OpenAI are building a shared protocol for agent communication, but early tests show agents still fail on simple handoffs.",
+    "2. The handoff problem\n\nAgents struggle to pass tasks to each other even when they understand the goal. The protocol aims to fix that, but it's still early days.",
+    "3. A new language to learn\n\nSoon you'll need to design agents that speak this protocol. That means rethinking how your tools exchange context and intent.",
+    "4. Map your agent network\n\nStart by listing which of your agents must talk to each other. Most teams discover half of them never actually need to.",
+    "5. Test one handoff today\n\nTake two agents that should collaborate and try a simple task handoff. If it fails, you've found your first integration gap."
+  ],
+  "video_script": [
+    "Nvidia, Microsoft, and OpenAI are building a shared protocol.",
+    "Their agents still fail on simple handoffs in early tests.",
+    "Soon you'll need to design agents that speak this new language.",
+    "Start by mapping which of your agents must talk.",
+    "Test one handoff today and see where it breaks."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. AI agents can't talk\n\nNvidia, Microsoft and OpenAI are building a shared protocol for agent communication, but early tests show agents still fail on simple handoffs.",
+        "2. The handoff problem\n\nAgents struggle to pass tasks to each other even when they understand the goal. The protocol aims to fix that, but it's still early days.",
+        "3. A new language to learn\n\nSoon you'll need to design agents that speak this protocol. That means rethinking how your tools exchange context and intent.",
+        "4. Map your agent network\n\nStart by listing which of your agents must talk to each other. Most teams discover half of them never actually need to.",
+        "5. Test one handoff today\n\nTake two agents that should collaborate and try a simple task handoff. If it fails, you've found your first integration gap."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Nvidia, Microsoft, and OpenAI are building a shared protocol.",
+        "Their agents still fail on simple handoffs in early tests.",
+        "Soon you'll need to design agents that speak this new language.",
+        "Start by mapping which of your agents must talk.",
+        "Test one handoff today and see where it breaks."
+      ]
+    },
+    "instagram": {
+      "caption": "Your AI agents still can't pass a simple task to each other 🤖\n\nNvidia, Microsoft and OpenAI are building a shared protocol for agent communication.\n\nEarly tests show agents still fail on basic handoffs, even when they understand the goal.\n\nSoon you'll need to design agents that speak this new language.\n\nStart by listing which of your agents actually need to talk to each other. Most teams find half never do 🔍\n\nThen test one handoff today between two agents that should collaborate.\n\nIf it fails, you've found your first integration gap.\n\nWhich two of your agents would you test first?"
+    }
+  },
+  "instagram_caption": "Your AI agents still can't pass a simple task to each other 🤖\n\nNvidia, Microsoft and OpenAI are building a shared protocol for agent communication.\n\nEarly tests show agents still fail on basic handoffs, even when they understand the goal.\n\nSoon you'll need to design agents that speak this new language.\n\nStart by listing which of your agents actually need to talk to each other. Most teams find half never do 🔍\n\nThen test one handoff today between two agents that should collaborate.\n\nIf it fails, you've found your first integration gap.\n\nWhich two of your agents would you test first?",
+  "carousel_slides": [
+    {
+      "hook": "Will your AI agents ever collaborate?",
+      "description": "Nvidia, Microsoft, and OpenAI are building a shared protocol, but early tests show agents still fail on simple handoffs.",
+      "visual_hint": "Three tech logos connected by glowing lines",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "server room"
+    },
+    {
+      "hook": "A shared language for agents",
+      "description": "The new protocol aims to standardize how agents exchange context and intent, but it's still in early development.",
+      "visual_hint": "Digital handshake between robot arms",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "robot arm",
+      "image": "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Simple handoffs still fail",
+      "description": "Agents struggle to pass tasks even when they understand the goal, revealing a critical integration gap.",
+      "visual_hint": "Broken chain link with red warning",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "broken chain",
+      "image": "https://images.pexels.com/photos/5691777/pexels-photo-5691777.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Design agents that speak protocol",
+      "description": "Soon you'll need to rethink how your tools exchange context and intent to work with the new standard.",
+      "visual_hint": "Developer coding on multiple screens",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "computer code",
+      "image": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Map your agent network now",
+      "description": "List which agents must talk to each other. Most teams find half never need to connect. Save this for your next design sprint.",
+      "visual_hint": "Network diagram with nodes and arrows",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "network diagram",
+      "image": "https://images.pexels.com/photos/6642542/pexels-photo-6642542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-08T00:59:24.518Z",
+  "sourceId": "3fc348dc26e58d665862c760f540d3ca"
+}
