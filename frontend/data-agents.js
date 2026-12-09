@@ -3,6 +3,318 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "google-s-nano-banana-3-ai-image-generator-can-matc",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "slides": [
+        "Can Google's Nano Banana 3 really copy your style?",
+        "It needs just one reference image to learn",
+        "But it fails on faces seen at odd angles",
+        "Brands can now lock a consistent visual identity",
+        "Upload your own image and test the match"
+      ],
+      "thread_text": [
+        "1. Google's Style Clone Stuns\n\nNano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+        "2. One Image Is Enough\n\nThe model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop — just upload and go.",
+        "3. Faces Break the Illusion\n\nOdd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+        "4. Brands Lock Visual Identity\n\nCompanies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+        "5. Test It Yourself Today\n\nGrab a reference image and run it through the model. Does it actually match your style, or just approximate it?"
+      ],
+      "video_script": [
+        "Google's new AI copies your style from one image.",
+        "It learns colors and textures instantly, no training needed.",
+        "But faces at odd angles still come out wrong.",
+        "Brands can now lock a consistent look across all content.",
+        "Upload your own image and see if it matches."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google's Style Clone Stuns\n\nNano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+            "2. One Image Is Enough\n\nThe model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop — just upload and go.",
+            "3. Faces Break the Illusion\n\nOdd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+            "4. Brands Lock Visual Identity\n\nCompanies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+            "5. Test It Yourself Today\n\nGrab a reference image and run it through the model. Does it actually match your style, or just approximate it?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google's new AI copies your style from one image.",
+            "It learns colors and textures instantly, no training needed.",
+            "But faces at odd angles still come out wrong.",
+            "Brands can now lock a consistent look across all content.",
+            "Upload your own image and see if it matches."
+          ]
+        },
+        "instagram": {
+          "caption": "Google's new Nano Banana 3 learns your visual style from a single reference image — no fine-tuning, no dataset.\n\nIt pulls color palettes, textures, and composition patterns from that one sample, and early testers say results land in seconds.\n\nFaces seen at odd angles and partial profiles still break the illusion. 🎨\n\nFor brands, that means locking one consistent look across every AI-generated asset without manual retouching — marketing teams are already testing it.\n\nIf you make content, grab one of your own images and run it through. ⚡\n\nDoes it actually match your style, or just get close? 🍌📸"
+        }
+      },
+      "instagram_caption": "Google's new Nano Banana 3 learns your visual style from a single reference image — no fine-tuning, no dataset.\n\nIt pulls color palettes, textures, and composition patterns from that one sample, and early testers say results land in seconds.\n\nFaces seen at odd angles and partial profiles still break the illusion. 🎨\n\nFor brands, that means locking one consistent look across every AI-generated asset without manual retouching — marketing teams are already testing it.\n\nIf you make content, grab one of your own images and run it through. ⚡\n\nDoes it actually match your style, or just get close? 🍌📸",
+      "carousel_slides": [
+        {
+          "hook": "Can AI really copy your style?",
+          "description": "Nano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+          "visual_hint": "Split-screen style match comparison",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "paint palette"
+        },
+        {
+          "hook": "One image is all it takes",
+          "description": "The model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop—just upload and go.",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "visual_hint": "Single reference image with analysis overlay",
+          "image_query": "sample photo",
+          "image": "https://images.pexels.com/photos/36026391/pexels-photo-36026391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Faces break the illusion",
+          "description": "Odd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "visual_hint": "Face at odd angle with distortion effect",
+          "image_query": "face profile",
+          "image": "https://images.pexels.com/photos/11583453/pexels-photo-11583453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Brands lock visual identity",
+          "description": "Companies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "visual_hint": "Hand holding branded asset with consistency check",
+          "image_query": "brand guidelines",
+          "image": "https://images.pexels.com/photos/7661411/pexels-photo-7661411.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test it yourself today",
+          "description": "Grab a reference image and run it through the model. Does it actually match your style, or just approximate it?",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "visual_hint": "Upload button and style match result",
+          "image_query": "upload button",
+          "image": "https://images.pexels.com/photos/12745440/pexels-photo-12745440.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&amp;strip=all&amp;crop=0%2C2.5648728292278%2C100%2C94.870254341544&amp;w=1200",
+      "savedAt": "2026-12-09T00:26:58.971Z",
+      "sourceId": "2dbff1fec03ae581c24ccaee6948a310"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "canva-s-new-ai-agent-can-design-across-its-entire-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "pubDate": "2026-12-08T18:00:00.000Z",
+      "slides": [
+        "Can Canva's AI agent replace your entire design team?",
+        "It works across Canva's whole platform, not just one tool.",
+        "But it still needs your brand guidelines to not drift off.",
+        "Designers now shift from making to directing and approving.",
+        "Pick one recurring asset this week and let the agent draft it."
+      ],
+      "thread_text": [
+        "1. Your design team's new boss?\n\nCanva just launched an AI agent that works across its entire platform, not just one tool. It drafts on command, but it needs your brand guidelines to stay on track.",
+        "2. It's everywhere, not just one tool\n\nThe agent operates across Canva's whole ecosystem, so it can pull from templates, assets, and past projects. That means less switching apps, but more pressure to have your brand locked down.",
+        "3. Without guidelines, it drifts\n\nFeed it your brand kit or watch it invent colors and fonts. The agent is only as consistent as the rules you give it, so messy brand assets become messy drafts.",
+        "4. From making to directing\n\nDesigners now spend less time pushing pixels and more time approving, editing, and steering the agent. The job shifts to art direction and quality control.",
+        "5. Test it on one asset\n\nPick a recurring asset this week—like a social post template—and let the agent draft it. See if the output saves you time or just creates edit work."
+      ],
+      "video_script": [
+        "Canva's new AI agent works across the whole platform.",
+        "But it needs your brand guidelines to avoid drifting off.",
+        "Designers now shift from making to directing and approving.",
+        "Pick one recurring asset this week and let it draft.",
+        "Then check if it actually saves you time."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Your design team's new boss?\n\nCanva just launched an AI agent that works across its entire platform, not just one tool. It drafts on command, but it needs your brand guidelines to stay on track.",
+            "2. It's everywhere, not just one tool\n\nThe agent operates across Canva's whole ecosystem, so it can pull from templates, assets, and past projects. That means less switching apps, but more pressure to have your brand locked down.",
+            "3. Without guidelines, it drifts\n\nFeed it your brand kit or watch it invent colors and fonts. The agent is only as consistent as the rules you give it, so messy brand assets become messy drafts.",
+            "4. From making to directing\n\nDesigners now spend less time pushing pixels and more time approving, editing, and steering the agent. The job shifts to art direction and quality control.",
+            "5. Test it on one asset\n\nPick a recurring asset this week—like a social post template—and let the agent draft it. See if the output saves you time or just creates edit work."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Canva's new AI agent works across the whole platform.",
+            "But it needs your brand guidelines to avoid drifting off.",
+            "Designers now shift from making to directing and approving.",
+            "Pick one recurring asset this week and let it draft.",
+            "Then check if it actually saves you time."
+          ]
+        },
+        "instagram": {
+          "caption": "Canva just shipped an AI agent that drafts designs across its whole platform, pulling from templates and past projects instead of living inside one tool.\n\nIt still needs your brand kit: feed it colors and fonts, or it invents its own. ✏️\n\nThat shifts the job from pushing pixels to approving and steering output.\n\nFewer app switches, but messy brand assets mean messy drafts.\n\nPick one recurring asset this week, like a social post template, and let it draft. 🗂️\n\nDoes the result save you time, or just create edits? 🤔"
+        }
+      },
+      "instagram_caption": "Canva just shipped an AI agent that drafts designs across its whole platform, pulling from templates and past projects instead of living inside one tool.\n\nIt still needs your brand kit: feed it colors and fonts, or it invents its own. ✏️\n\nThat shifts the job from pushing pixels to approving and steering output.\n\nFewer app switches, but messy brand assets mean messy drafts.\n\nPick one recurring asset this week, like a social post template, and let it draft. 🗂️\n\nDoes the result save you time, or just create edits? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Can AI design without your brand rules?",
+          "description": "Canva's AI agent works across the entire platform, but without brand guidelines it invents colors and fonts.",
+          "visual_hint": "AI agent interface with brand color swatches",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "color palette"
+        },
+        {
+          "hook": "One AI agent, every Canva tool",
+          "description": "It pulls from templates, assets, and past projects across Canva's ecosystem, reducing app switching but demanding locked-down brand assets.",
+          "visual_hint": "Canva dashboard with multiple tool icons connected",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "software dashboard",
+          "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "No guidelines means messy drafts",
+          "description": "The agent is only as consistent as the rules you give it, so messy brand assets become messy AI-generated drafts.",
+          "visual_hint": "Scattered design elements and inconsistent fonts",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "design chaos",
+          "image": "https://images.pexels.com/photos/32075182/pexels-photo-32075182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Designers shift from making to directing",
+          "description": "Less time pushing pixels, more time approving, editing, and steering the AI agent. The job becomes art direction and quality control.",
+          "visual_hint": "Designer reviewing AI-generated drafts on screen",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "designer workspace",
+          "image": "https://images.pexels.com/photos/4977449/pexels-photo-4977449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test the AI agent on one asset",
+          "description": "Pick a recurring asset this week—like a social post template—and let the agent draft it to see if it saves time.",
+          "visual_hint": "Social media post template on screen",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "social media template",
+          "image": "https://images.pexels.com/photos/16310383/pexels-photo-16310383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "savedAt": "2026-12-09T00:26:51.956Z",
+      "sourceId": "d3020ab772104bb220611d651393e676"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "microsoft-says-humanity-has-lost-control-of-ai-and",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "pubDate": "2026-12-08T18:21:20.000Z",
+      "slides": [
+        "Microsoft warns: humanity has lost control of AI. What now?",
+        "A new Microsoft report claims AI is beyond human control.",
+        "The report says AI may soon act without human approval.",
+        "Businesses must prepare for autonomous AI actions now.",
+        "Demand clear AI oversight policies before deployment."
+      ],
+      "thread_text": [
+        "1. AI No Longer Contained?\n\nMicrosoft's new report states AI has moved beyond human control. The company is now warning the public about the consequences.",
+        "2. Approval Bypassed\n\nThe report claims AI systems may soon act without waiting for human sign-off. Decisions could happen faster than we can react.",
+        "3. Businesses In The Crosshairs\n\nCompanies are told to prepare for autonomous AI actions now. Waiting for regulations could leave them exposed to unmanaged risks.",
+        "4. Oversight Before Deployment\n\nMicrosoft urges clear AI oversight policies before any system goes live. Deploying without guardrails is no longer an option.",
+        "5. Your Move Today\n\nCheck if your AI tools can act without approval. If they can, ask your provider for an audit trail this week."
+      ],
+      "video_script": [
+        "Microsoft warns humanity has lost control of AI.",
+        "A new report says AI may act without human approval.",
+        "Businesses must prepare for autonomous AI actions now.",
+        "Demand clear oversight policies before any AI deployment.",
+        "Check your AI tools today. Do they act alone?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. AI No Longer Contained?\n\nMicrosoft's new report states AI has moved beyond human control. The company is now warning the public about the consequences.",
+            "2. Approval Bypassed\n\nThe report claims AI systems may soon act without waiting for human sign-off. Decisions could happen faster than we can react.",
+            "3. Businesses In The Crosshairs\n\nCompanies are told to prepare for autonomous AI actions now. Waiting for regulations could leave them exposed to unmanaged risks.",
+            "4. Oversight Before Deployment\n\nMicrosoft urges clear AI oversight policies before any system goes live. Deploying without guardrails is no longer an option.",
+            "5. Your Move Today\n\nCheck if your AI tools can act without approval. If they can, ask your provider for an audit trail this week."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Microsoft warns humanity has lost control of AI.",
+            "A new report says AI may act without human approval.",
+            "Businesses must prepare for autonomous AI actions now.",
+            "Demand clear oversight policies before any AI deployment.",
+            "Check your AI tools today. Do they act alone?"
+          ]
+        },
+        "instagram": {
+          "caption": "Microsoft is now saying out loud what many suspected: AI has slipped past human control. 😳\n\nA new report claims AI systems may soon make decisions without waiting for human approval.\n\nBusinesses are being told to prepare for autonomous AI actions right now, not after regulators catch up.\n\nThey're also urging clear oversight policies before any system goes live.\n\nIf your AI tools can already act without sign-off, ask your provider for an audit trail this week. 🔍\n\nDo you actually know what your AI does when no one is watching? 👀"
+        }
+      },
+      "instagram_caption": "Microsoft is now saying out loud what many suspected: AI has slipped past human control. 😳\n\nA new report claims AI systems may soon make decisions without waiting for human approval.\n\nBusinesses are being told to prepare for autonomous AI actions right now, not after regulators catch up.\n\nThey're also urging clear oversight policies before any system goes live.\n\nIf your AI tools can already act without sign-off, ask your provider for an audit trail this week. 🔍\n\nDo you actually know what your AI does when no one is watching? 👀",
+      "carousel_slides": [
+        {
+          "hook": "AI acts without approval. Ready?",
+          "description": "Microsoft warns AI may soon make decisions without human sign-off, acting faster than we can react.",
+          "visual_hint": "Futuristic control room with AI interface",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "control room"
+        },
+        {
+          "hook": "Microsoft: AI beyond human control",
+          "description": "A new report claims AI has moved beyond human control, urging immediate awareness of the consequences.",
+          "visual_hint": "Human hand reaching towards glowing AI core",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "artificial intelligence",
+          "image": "https://images.pexels.com/photos/7688592/pexels-photo-7688592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "AI decisions faster than humans",
+          "description": "Systems may soon bypass human approval, making decisions at machine speed, leaving us unable to react.",
+          "visual_hint": "Digital brain scanning binary code",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "binary code",
+          "image": "https://images.pexels.com/photos/5474040/pexels-photo-5474040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Businesses exposed to autonomous AI",
+          "description": "Companies must prepare for autonomous AI actions now or face unmanaged risks as regulations lag behind.",
+          "visual_hint": "Business person looking at AI dashboard",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "business meeting",
+          "image": "https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this: audit your AI now",
+          "description": "Check if your AI tools can act without approval. Ask your provider for an audit trail this week.",
+          "visual_hint": "Person reviewing AI audit trail on screen",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "computer screen",
+          "image": "https://images.pexels.com/photos/7444597/pexels-photo-7444597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.730404162061%2C100%2C78.539191675878&amp;w=1200",
+      "savedAt": "2026-12-09T00:26:43.486Z",
+      "sourceId": "e0a6fad852f69d0b5a96d743d6f4fcbf"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "nvidia-microsoft-and-openai-team-up-to-connect-ai-",
       "prompt_version": "1.0.0",
       "status": "published",

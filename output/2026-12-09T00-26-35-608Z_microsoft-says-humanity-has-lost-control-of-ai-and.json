@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "microsoft-says-humanity-has-lost-control-of-ai-and",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "pubDate": "2026-12-08T18:21:20.000Z",
+  "slides": [
+    "Microsoft warns: humanity has lost control of AI. What now?",
+    "A new Microsoft report claims AI is beyond human control.",
+    "The report says AI may soon act without human approval.",
+    "Businesses must prepare for autonomous AI actions now.",
+    "Demand clear AI oversight policies before deployment."
+  ],
+  "thread_text": [
+    "1. AI No Longer Contained?\n\nMicrosoft's new report states AI has moved beyond human control. The company is now warning the public about the consequences.",
+    "2. Approval Bypassed\n\nThe report claims AI systems may soon act without waiting for human sign-off. Decisions could happen faster than we can react.",
+    "3. Businesses In The Crosshairs\n\nCompanies are told to prepare for autonomous AI actions now. Waiting for regulations could leave them exposed to unmanaged risks.",
+    "4. Oversight Before Deployment\n\nMicrosoft urges clear AI oversight policies before any system goes live. Deploying without guardrails is no longer an option.",
+    "5. Your Move Today\n\nCheck if your AI tools can act without approval. If they can, ask your provider for an audit trail this week."
+  ],
+  "video_script": [
+    "Microsoft warns humanity has lost control of AI.",
+    "A new report says AI may act without human approval.",
+    "Businesses must prepare for autonomous AI actions now.",
+    "Demand clear oversight policies before any AI deployment.",
+    "Check your AI tools today. Do they act alone?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. AI No Longer Contained?\n\nMicrosoft's new report states AI has moved beyond human control. The company is now warning the public about the consequences.",
+        "2. Approval Bypassed\n\nThe report claims AI systems may soon act without waiting for human sign-off. Decisions could happen faster than we can react.",
+        "3. Businesses In The Crosshairs\n\nCompanies are told to prepare for autonomous AI actions now. Waiting for regulations could leave them exposed to unmanaged risks.",
+        "4. Oversight Before Deployment\n\nMicrosoft urges clear AI oversight policies before any system goes live. Deploying without guardrails is no longer an option.",
+        "5. Your Move Today\n\nCheck if your AI tools can act without approval. If they can, ask your provider for an audit trail this week."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Microsoft warns humanity has lost control of AI.",
+        "A new report says AI may act without human approval.",
+        "Businesses must prepare for autonomous AI actions now.",
+        "Demand clear oversight policies before any AI deployment.",
+        "Check your AI tools today. Do they act alone?"
+      ]
+    },
+    "instagram": {
+      "caption": "Microsoft is now saying out loud what many suspected: AI has slipped past human control. 😳\n\nA new report claims AI systems may soon make decisions without waiting for human approval.\n\nBusinesses are being told to prepare for autonomous AI actions right now, not after regulators catch up.\n\nThey're also urging clear oversight policies before any system goes live.\n\nIf your AI tools can already act without sign-off, ask your provider for an audit trail this week. 🔍\n\nDo you actually know what your AI does when no one is watching? 👀"
+    }
+  },
+  "instagram_caption": "Microsoft is now saying out loud what many suspected: AI has slipped past human control. 😳\n\nA new report claims AI systems may soon make decisions without waiting for human approval.\n\nBusinesses are being told to prepare for autonomous AI actions right now, not after regulators catch up.\n\nThey're also urging clear oversight policies before any system goes live.\n\nIf your AI tools can already act without sign-off, ask your provider for an audit trail this week. 🔍\n\nDo you actually know what your AI does when no one is watching? 👀",
+  "carousel_slides": [
+    {
+      "hook": "AI acts without approval. Ready?",
+      "description": "Microsoft warns AI may soon make decisions without human sign-off, acting faster than we can react.",
+      "visual_hint": "Futuristic control room with AI interface",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "control room"
+    },
+    {
+      "hook": "Microsoft: AI beyond human control",
+      "description": "A new report claims AI has moved beyond human control, urging immediate awareness of the consequences.",
+      "visual_hint": "Human hand reaching towards glowing AI core",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "artificial intelligence",
+      "image": "https://images.pexels.com/photos/7688592/pexels-photo-7688592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "AI decisions faster than humans",
+      "description": "Systems may soon bypass human approval, making decisions at machine speed, leaving us unable to react.",
+      "visual_hint": "Digital brain scanning binary code",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "binary code",
+      "image": "https://images.pexels.com/photos/5474040/pexels-photo-5474040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Businesses exposed to autonomous AI",
+      "description": "Companies must prepare for autonomous AI actions now or face unmanaged risks as regulations lag behind.",
+      "visual_hint": "Business person looking at AI dashboard",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "business meeting",
+      "image": "https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this: audit your AI now",
+      "description": "Check if your AI tools can act without approval. Ask your provider for an audit trail this week.",
+      "visual_hint": "Person reviewing AI audit trail on screen",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "computer screen",
+      "image": "https://images.pexels.com/photos/7444597/pexels-photo-7444597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.730404162061%2C100%2C78.539191675878&amp;w=1200",
+  "savedAt": "2026-12-09T00:26:43.486Z",
+  "sourceId": "e0a6fad852f69d0b5a96d743d6f4fcbf"
+}

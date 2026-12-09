@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "canva-s-new-ai-agent-can-design-across-its-entire-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "pubDate": "2026-12-08T18:00:00.000Z",
+  "slides": [
+    "Can Canva's AI agent replace your entire design team?",
+    "It works across Canva's whole platform, not just one tool.",
+    "But it still needs your brand guidelines to not drift off.",
+    "Designers now shift from making to directing and approving.",
+    "Pick one recurring asset this week and let the agent draft it."
+  ],
+  "thread_text": [
+    "1. Your design team's new boss?\n\nCanva just launched an AI agent that works across its entire platform, not just one tool. It drafts on command, but it needs your brand guidelines to stay on track.",
+    "2. It's everywhere, not just one tool\n\nThe agent operates across Canva's whole ecosystem, so it can pull from templates, assets, and past projects. That means less switching apps, but more pressure to have your brand locked down.",
+    "3. Without guidelines, it drifts\n\nFeed it your brand kit or watch it invent colors and fonts. The agent is only as consistent as the rules you give it, so messy brand assets become messy drafts.",
+    "4. From making to directing\n\nDesigners now spend less time pushing pixels and more time approving, editing, and steering the agent. The job shifts to art direction and quality control.",
+    "5. Test it on one asset\n\nPick a recurring asset this week—like a social post template—and let the agent draft it. See if the output saves you time or just creates edit work."
+  ],
+  "video_script": [
+    "Canva's new AI agent works across the whole platform.",
+    "But it needs your brand guidelines to avoid drifting off.",
+    "Designers now shift from making to directing and approving.",
+    "Pick one recurring asset this week and let it draft.",
+    "Then check if it actually saves you time."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Your design team's new boss?\n\nCanva just launched an AI agent that works across its entire platform, not just one tool. It drafts on command, but it needs your brand guidelines to stay on track.",
+        "2. It's everywhere, not just one tool\n\nThe agent operates across Canva's whole ecosystem, so it can pull from templates, assets, and past projects. That means less switching apps, but more pressure to have your brand locked down.",
+        "3. Without guidelines, it drifts\n\nFeed it your brand kit or watch it invent colors and fonts. The agent is only as consistent as the rules you give it, so messy brand assets become messy drafts.",
+        "4. From making to directing\n\nDesigners now spend less time pushing pixels and more time approving, editing, and steering the agent. The job shifts to art direction and quality control.",
+        "5. Test it on one asset\n\nPick a recurring asset this week—like a social post template—and let the agent draft it. See if the output saves you time or just creates edit work."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Canva's new AI agent works across the whole platform.",
+        "But it needs your brand guidelines to avoid drifting off.",
+        "Designers now shift from making to directing and approving.",
+        "Pick one recurring asset this week and let it draft.",
+        "Then check if it actually saves you time."
+      ]
+    },
+    "instagram": {
+      "caption": "Canva just shipped an AI agent that drafts designs across its whole platform, pulling from templates and past projects instead of living inside one tool.\n\nIt still needs your brand kit: feed it colors and fonts, or it invents its own. ✏️\n\nThat shifts the job from pushing pixels to approving and steering output.\n\nFewer app switches, but messy brand assets mean messy drafts.\n\nPick one recurring asset this week, like a social post template, and let it draft. 🗂️\n\nDoes the result save you time, or just create edits? 🤔"
+    }
+  },
+  "instagram_caption": "Canva just shipped an AI agent that drafts designs across its whole platform, pulling from templates and past projects instead of living inside one tool.\n\nIt still needs your brand kit: feed it colors and fonts, or it invents its own. ✏️\n\nThat shifts the job from pushing pixels to approving and steering output.\n\nFewer app switches, but messy brand assets mean messy drafts.\n\nPick one recurring asset this week, like a social post template, and let it draft. 🗂️\n\nDoes the result save you time, or just create edits? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Can AI design without your brand rules?",
+      "description": "Canva's AI agent works across the entire platform, but without brand guidelines it invents colors and fonts.",
+      "visual_hint": "AI agent interface with brand color swatches",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "color palette"
+    },
+    {
+      "hook": "One AI agent, every Canva tool",
+      "description": "It pulls from templates, assets, and past projects across Canva's ecosystem, reducing app switching but demanding locked-down brand assets.",
+      "visual_hint": "Canva dashboard with multiple tool icons connected",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "software dashboard",
+      "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "No guidelines means messy drafts",
+      "description": "The agent is only as consistent as the rules you give it, so messy brand assets become messy AI-generated drafts.",
+      "visual_hint": "Scattered design elements and inconsistent fonts",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "design chaos",
+      "image": "https://images.pexels.com/photos/32075182/pexels-photo-32075182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Designers shift from making to directing",
+      "description": "Less time pushing pixels, more time approving, editing, and steering the AI agent. The job becomes art direction and quality control.",
+      "visual_hint": "Designer reviewing AI-generated drafts on screen",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "designer workspace",
+      "image": "https://images.pexels.com/photos/4977449/pexels-photo-4977449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test the AI agent on one asset",
+      "description": "Pick a recurring asset this week—like a social post template—and let the agent draft it to see if it saves time.",
+      "visual_hint": "Social media post template on screen",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "social media template",
+      "image": "https://images.pexels.com/photos/16310383/pexels-photo-16310383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+  "savedAt": "2026-12-09T00:26:51.956Z",
+  "sourceId": "d3020ab772104bb220611d651393e676"
+}

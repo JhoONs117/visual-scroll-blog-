@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-s-nano-banana-3-ai-image-generator-can-matc",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "pubDate": "2026-12-08T17:00:00.000Z",
+  "slides": [
+    "Can Google's Nano Banana 3 really copy your style?",
+    "It needs just one reference image to learn",
+    "But it fails on faces seen at odd angles",
+    "Brands can now lock a consistent visual identity",
+    "Upload your own image and test the match"
+  ],
+  "thread_text": [
+    "1. Google's Style Clone Stuns\n\nNano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+    "2. One Image Is Enough\n\nThe model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop — just upload and go.",
+    "3. Faces Break the Illusion\n\nOdd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+    "4. Brands Lock Visual Identity\n\nCompanies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+    "5. Test It Yourself Today\n\nGrab a reference image and run it through the model. Does it actually match your style, or just approximate it?"
+  ],
+  "video_script": [
+    "Google's new AI copies your style from one image.",
+    "It learns colors and textures instantly, no training needed.",
+    "But faces at odd angles still come out wrong.",
+    "Brands can now lock a consistent look across all content.",
+    "Upload your own image and see if it matches."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google's Style Clone Stuns\n\nNano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+        "2. One Image Is Enough\n\nThe model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop — just upload and go.",
+        "3. Faces Break the Illusion\n\nOdd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+        "4. Brands Lock Visual Identity\n\nCompanies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+        "5. Test It Yourself Today\n\nGrab a reference image and run it through the model. Does it actually match your style, or just approximate it?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google's new AI copies your style from one image.",
+        "It learns colors and textures instantly, no training needed.",
+        "But faces at odd angles still come out wrong.",
+        "Brands can now lock a consistent look across all content.",
+        "Upload your own image and see if it matches."
+      ]
+    },
+    "instagram": {
+      "caption": "Google's new Nano Banana 3 learns your visual style from a single reference image — no fine-tuning, no dataset.\n\nIt pulls color palettes, textures, and composition patterns from that one sample, and early testers say results land in seconds.\n\nFaces seen at odd angles and partial profiles still break the illusion. 🎨\n\nFor brands, that means locking one consistent look across every AI-generated asset without manual retouching — marketing teams are already testing it.\n\nIf you make content, grab one of your own images and run it through. ⚡\n\nDoes it actually match your style, or just get close? 🍌📸"
+    }
+  },
+  "instagram_caption": "Google's new Nano Banana 3 learns your visual style from a single reference image — no fine-tuning, no dataset.\n\nIt pulls color palettes, textures, and composition patterns from that one sample, and early testers say results land in seconds.\n\nFaces seen at odd angles and partial profiles still break the illusion. 🎨\n\nFor brands, that means locking one consistent look across every AI-generated asset without manual retouching — marketing teams are already testing it.\n\nIf you make content, grab one of your own images and run it through. ⚡\n\nDoes it actually match your style, or just get close? 🍌📸",
+  "carousel_slides": [
+    {
+      "hook": "Can AI really copy your style?",
+      "description": "Nano Banana 3 learns your visual style from a single reference image, no fine-tuning needed. Early testers report convincing results in seconds.",
+      "visual_hint": "Split-screen style match comparison",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "paint palette"
+    },
+    {
+      "hook": "One image is all it takes",
+      "description": "The model extracts color palettes, textures, and composition patterns from just one sample. No dataset, no training loop—just upload and go.",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "visual_hint": "Single reference image with analysis overlay",
+      "image_query": "sample photo",
+      "image": "https://images.pexels.com/photos/36026391/pexels-photo-36026391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Faces break the illusion",
+      "description": "Odd angles and partial profiles still trip it up. The style transfers, but structural accuracy on faces remains inconsistent.",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "visual_hint": "Face at odd angle with distortion effect",
+      "image_query": "face profile",
+      "image": "https://images.pexels.com/photos/11583453/pexels-photo-11583453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Brands lock visual identity",
+      "description": "Companies can now enforce a consistent look across all AI-generated assets without manual retouching. Marketing teams are already testing it.",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "visual_hint": "Hand holding branded asset with consistency check",
+      "image_query": "brand guidelines",
+      "image": "https://images.pexels.com/photos/7661411/pexels-photo-7661411.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test it yourself today",
+      "description": "Grab a reference image and run it through the model. Does it actually match your style, or just approximate it?",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "visual_hint": "Upload button and style match result",
+      "image_query": "upload button",
+      "image": "https://images.pexels.com/photos/12745440/pexels-photo-12745440.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&amp;strip=all&amp;crop=0%2C2.5648728292278%2C100%2C94.870254341544&amp;w=1200",
+  "savedAt": "2026-12-09T00:26:58.971Z",
+  "sourceId": "2dbff1fec03ae581c24ccaee6948a310"
+}
