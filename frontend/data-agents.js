@@ -224447,6 +224447,117 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "food",
+      "slug": "pasta-vedova-al-sugo-finto",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Pasta vedova al sugo finto",
+      "link": "https://ricette.giallozafferano.it/Pasta-vedova-al-sugo-finto.html",
+      "pubDate": "Wed, 09 Dec 2026 12:06:00 +0100",
+      "content": "Pasta vedova al sugo finto Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Chef CHEF Primi piatti Pasta fresca Pasta vedova al sugo finto /5 Ricetta proposta da Silvia Baracchi CONDIVIDI INVIA FOTO COMMENTA SALVA Seguici Preferiti Difficoltà: Media Preparazione: 60 min Cottura: 1 h 5 min Dosi per: 4 persone Costo: Basso Nota + 30 min di riposo della pasta Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE In questa nuova puntata de ““ La ricetta che ti fa felice ””, lo psicoterapeuta Michele Mezzanotte incontra la chef Silvia Baracchi per parlare di gastronomia, passione e felicità. E qual è il piatto che la fa felice? La pasta vedova al sugo finto , un primo piatto della tradizione contadina toscana che racconta la ricchezza della cucina povera, capace di valorizzare pochi e semplici ingredienti. La pasta vedova è una pasta fresca senza uova , preparata con farina, acqua, sale e un filo di olio extravergine d'oliva, stesa al mattarello e tagliata a strisce per ricavare delle tagliatelle . Ad accompagnarla è il sugo finto, un condimento tipico della cucina toscana che deve il suo nome all'assenza di carne: un ricco battuto di sedano, carota e cipolla, sfumato con vino rosso e arricchito con pomodoro ed erbe aromatiche, viene cotto lentamente fino a ottenere un sugo corposo e profumato, che ricorda per consistenza e intensità il classico ragù. A completare il piatto, una generosa grattugiata di pecorino toscano. La pasta vedova al sugo finto diventa così il punto di partenza per raccontare una cucina fatta di memoria, radici e autenticità, in cui la semplicità degli ingredienti incontra il valore del tempo e dei gesti di una volta. Scoprite altre ricette della tradizione toscana : Paccheri al sugo finto Ribollita Acquacotta Pici toscani INGREDIENTI Per la pasta vedova Farina 0 400 g Acqua tiepida 200 ml Olio extravergine d'oliva q.b. Sale fino 1 pizzico per il sugo finto Passata di pomodoro 700 g Carote 1 Sedano 1 costa Cipolle 1 Aglio 2 spicchi Concentrato di pomodoro 20 g Brodo vegetale 500 g Vino rosso 100 ml Salvia 4 foglie Alloro 1 foglia Rosmarino 1 rametto Olio extravergine d'oliva 60 g Pepe nero q.b. Sale fino q.b. per guarnire Pecorino toscano 60 g AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta vedova al sugo finto Per preparare la pasta vedova al sugo finto, iniziate dal condimento: mondate la cipolla e tritatela finemente 1 , poi pelate la carota e riducetela a piccoli cubetti 2 . Fate lo stesso con il sedano 3 . Versate l'olio extravergine d'oliva in una casseruola capiente 4 , aggiungete il trito di sedano, carota e cipolla 5 e lasciate appassire a fuoco dolce, mescolando di tanto in tanto, fino a quando le verdure risulteranno morbide e dorate, ci vorranno circa 10 minuti. A questo punto alzate la fiamma e sfumate con il vino rosso 6 . Lasciate evaporare, quindi profumate con il rosmarino, la salvia e l'alloro 7 . Unite il concentrato di pomodoro 8 e mescolate bene per amalgamarlo al soffritto, poi versate la passata di pomodoro 9 . Regolate di sale 10 e pepe 11 , quindi sbucciate l'aglio e tagliatelo a fettine sottili 12 . Aggiungete l'aglio al sugo 13 , mescolate 14 e portate a un leggero bollore, poi abbassate la fiamma al minimo e proseguite la cottura con il coperchio per circa 50 minuti, mescolando di tanto in tanto. Se il sugo dovesse asciugarsi troppo, aggiungete un po' di brodo vegetale caldo 15 . Nel frattempo dedicatevi alla preparazione della pasta vedova: versate la farina in una ciotola e aggiungete un pizzico di sale 16 , l'acqua tiepida 17 e un filo di olio extravergine d'oliva 18 . Iniziate ad amalgamare gli ingredienti con una forchetta 19 , poi trasferite il composto sul piano di lavoro e impastate energicamente con le mani 20 fino a ottenere un panetto liscio e sodo. Avvolgetelo nella pellicola e lasciatelo riposare 30 minuti in frigo 21 . Trascorso il tempo di riposo, trasferite il panetto sulla spianatoia e spolverizzatelo con poca farina 22 , quindi stendetelo con il mattarello 23 fino a ottenere una sfoglia di circa 4 mm di spessore. Ripiegate i due lembi della sfoglia verso il centro 24 . Con un coltello affilato rifilate le estremità 25 , poi tagliate la sfoglia a strisce larghe circa 1,5 cm 26 . Srotolate delicatamente le strisce di pasta ottenute 27 , infarinatele leggermente e lasciatele asciugare su un vassoio. Lessate la pasta in acqua bollente salata 28 . Nel frattempo controllate il sugo, che dovrà aver assunto un colore intenso e una consistenza densa, con l'olio che affiora in superficie 29 . Prelevatene qualche mestolo e trasferitelo in una padella capiente 30 . Non appena la pasta verrà a galla, scolatela 31 direttamente nella padella con il condimento 32 . Aggiungete ancora un po' di sugo e un mestolino di acqua di cottura della pasta 33 . Saltate il tutto per qualche istante, in modo da amalgamare bene la pasta al condimento 34 . Impiattate e completate con una generosa grattugiata di pecorino toscano 35 . Guarnite con salvia e rosmarino e servite la vostra pasta vedova al sugo finto ben calda 36 ! Conservazione Consigliamo di consumare subito la pasta vedova al sugo finto. Il sugo finto si conserva in frigo per un paio di giorni oppure si può congelare. I nidi di pasta fresca cruda si possono congelare: poneteli ben distanziati su un vassoio e fateli indurire nel freezer, una volta rassodati, potrete trasferirli in pratici sacchetti gelo, in questo modo non si attaccheranno. Consiglio Per ottenere un sugo finto ancora più saporito, lasciate appassire lentamente il battuto di verdure e non abbiate fretta di terminare la cottura: il segreto di questo condimento sta proprio nella cottura dolce e prolungata. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salvia Pomodoro Aglio Sedano Olio di oliva Rosmarino Alloro Cipolla Scopri tutto sugli ingredienti STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> ULTIME RICETTE Pasta vedova al sugo finto Crostata al tiramisù 5.0 Benessere Panini alle olive al cucchiaio 1 4.7 SCOPRI Pasta al sugo di pomodoro Pasta al sugo di tonno Pasta sugo e melanzane Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Pasta fresca senza uova al sugo finto",
+        "Farina, acqua, sedano carota cipolla e pomodoro",
+        "Impasta e stendi una sfoglia sottile",
+        "Cuoci 50 minuti il sugo con brodo",
+        "Grattugiata di pecorino toscano abbondante"
+      ],
+      "instagram_caption": "La pasta vedova: quando la semplicità fa innamorare al primo morso 🍝\nFarina e acqua per una sfoglia sottile, poi un sugo finto che cuoce lento per 50 minuti con sedano, carota, cipolla e pomodoro, ammorbidito dal brodo. Il segreto? Una grattugiata abbondante di pecorino toscano che avvolge tutto di sapidità. Un piatto povero della tradizione che sa di casa, di mani che impastano e di domeniche lente. Salvate la ricetta e fatemi sapere se la provate 🌿🧀",
+      "formats": {
+        "instagram": {
+          "caption": "La pasta vedova: quando la semplicità fa innamorare al primo morso 🍝\nFarina e acqua per una sfoglia sottile, poi un sugo finto che cuoce lento per 50 minuti con sedano, carota, cipolla e pomodoro, ammorbidito dal brodo. Il segreto? Una grattugiata abbondante di pecorino toscano che avvolge tutto di sapidità. Un piatto povero della tradizione che sa di casa, di mani che impastano e di domeniche lente. Salvate la ricetta e fatemi sapere se la provate 🌿🧀"
+        },
+        "tiktok": {
+          "script": [
+            "Oggi pasta vedova con sugo finto, seguitemi!",
+            "Farina e acqua, impasto la sfoglia senza uova.",
+            "Stendo sottile e taglio la pasta fresca.",
+            "Sugo con sedano, carota, cipolla e pomodoro.",
+            "Pecorino toscano abbondante e si mangia!"
+          ]
+        },
+        "x": {
+          "thread": [
+            "La pasta vedova non ha uova. E non ha carne. Eppure è uno dei piatti più antichi e spiritosi della tradizione: pasta fresca, sugo finto, pecorino. Sembra povera, è ricchissima. Ti spiego come farla.",
+            "Ingredienti: farina e acqua per la pasta. Per il sugo finto: sedano, carota, cipolla e pomodoro. Niente uova nell'impasto, niente carne nel sugo. La magia è tutta nella pazienza e nel brodo.",
+            "Impasta farina e acqua fino a ottenere un panetto liscio. Stendi una sfoglia sottile, quasi trasparente. Arrotola e taglia a tagliatelle. La pasta fresca senza uova è setosa e assorbe il sugo come una spugna.",
+            "Il sugo finto cuoce 50 minuti con brodo: soffriggi sedano carota cipolla, aggiungi pomodoro e brodo caldo. Lascia andare piano piano. Deve restringersi e diventare vellutato. Il profumo ti dirà quando è pronto.",
+            "Cuoci la pasta in acqua salata, saltala nel sugo e finisci con pecorino toscano grattugiato abbondante. Il trucco: un mestolo di acqua di cottura per legare tutto. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Oggi pasta vedova con sugo finto, seguitemi!",
+        "Farina e acqua, impasto la sfoglia senza uova.",
+        "Stendo sottile e taglio la pasta fresca.",
+        "Sugo con sedano, carota, cipolla e pomodoro.",
+        "Pecorino toscano abbondante e si mangia!"
+      ],
+      "thread_text": [
+        "La pasta vedova non ha uova. E non ha carne. Eppure è uno dei piatti più antichi e spiritosi della tradizione: pasta fresca, sugo finto, pecorino. Sembra povera, è ricchissima. Ti spiego come farla.",
+        "Ingredienti: farina e acqua per la pasta. Per il sugo finto: sedano, carota, cipolla e pomodoro. Niente uova nell'impasto, niente carne nel sugo. La magia è tutta nella pazienza e nel brodo.",
+        "Impasta farina e acqua fino a ottenere un panetto liscio. Stendi una sfoglia sottile, quasi trasparente. Arrotola e taglia a tagliatelle. La pasta fresca senza uova è setosa e assorbe il sugo come una spugna.",
+        "Il sugo finto cuoce 50 minuti con brodo: soffriggi sedano carota cipolla, aggiungi pomodoro e brodo caldo. Lascia andare piano piano. Deve restringersi e diventare vellutato. Il profumo ti dirà quando è pronto.",
+        "Cuoci la pasta in acqua salata, saltala nel sugo e finisci con pecorino toscano grattugiato abbondante. Il trucco: un mestolo di acqua di cottura per legare tutto. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Pasta vedova al sugo finto",
+          "description": "Un piatto povero della tradizione toscana: pasta fresca senza uova e un sugo ricco di verdure.",
+          "visual_hint": "pasta con sugo rosso",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory pasta dish"
+        },
+        {
+          "hook": "Farina, acqua, sedano, carota, cipolla, pomodoro",
+          "description": "Ingredienti semplici e genuini: la pasta senza uova e un sugo finto a base di verdure e pomodoro.",
+          "visual_hint": "ingredienti sul tavolo",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory pasta ingredients",
+          "image": "https://images.pexels.com/photos/4038950/pexels-photo-4038950.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Impasta e stendi una sfoglia sottile",
+          "description": "Lavora farina e acqua fino a ottenere un impasto liscio, poi stendi una sfoglia sottile per la pasta fresca.",
+          "visual_hint": "mani che stendono sfoglia",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory pasta dough",
+          "image": "https://images.pexels.com/photos/39853244/pexels-photo-39853244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Cuoci 50 minuti il sugo con brodo",
+          "description": "Lascia sobbollire il sugo con le verdure e il brodo per 50 minuti, finché non diventa ricco e saporito.",
+          "visual_hint": "pentola su fuoco",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory tomato sauce",
+          "image": "https://images.pexels.com/photos/4871238/pexels-photo-4871238.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Grattugiata di pecorino toscano abbondante",
+          "description": "Servi la pasta con una generosa grattugiata di pecorino toscano: il tocco finale che esalta ogni sapore.",
+          "visual_hint": "pasta con formaggio grattugiato",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory pasta pecorino",
+          "image": "https://images.pexels.com/photos/38973011/pexels-photo-38973011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "pasta",
+      "signature_ingredients": [
+        "farina",
+        "pomodoro",
+        "pecorino toscano"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36929/Pasta-vedova-al-sugo-finto_1200x800_wm.jpg",
+      "savedAt": "2026-12-09T14:04:18.916Z",
+      "sourceId": "bbe4c89657edc7094e974efccea78223"
+    },
+    {
+      "schema_version": 2,
+      "agent": "food",
       "slug": "torta-alla-ricotta-senza-uova",
       "prompt_version": "1.0.0",
       "status": "published",
