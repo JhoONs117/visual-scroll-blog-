@@ -2,6 +2,339 @@ window.FOOD_ARTICLES = [
   {
     "schema_version": 2,
     "agent": "food",
+    "slug": "pasta-con-crema-di-carote-e-alici",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Pasta con crema di carote e alici",
+    "link": "https://ricette.giallozafferano.it/Pasta-con-crema-di-carote-e-alici.html",
+    "pubDate": "Thu, 10 Dec 2026 15:04:00 +0100",
+    "content": "Pasta con crema di carote e alici: ricetta cremosa e saporita Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X SPECIALE Alici e sgombro in collaborazione con Primi piatti Pasta Contenuto Sponsorizzato Pasta con crema di carote e alici /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti Difficoltà: Facile Preparazione: 15 min Cottura: 20 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta con crema di carote e alici è una ricetta sfiziosa che valorizza ingredienti semplici, trasformandoli in un primo piatto dal gusto raffinato. La dolcezza naturale delle carote incontra la nota sapida delle alici del Mar Cantabrico, dando vita a un condimento ricco e avvolgente, perfetto per accompagnare gli spaghettoni. La crema di carote, liscia e vellutata, avvolge ogni forchettata di pasta, mentre le mandorle tostate regalano un tocco croccante per un piacevole contrasto di consistenze. Il profumo delle erbe aromatiche completa il piatto, aggiungendo freschezza e vivacità. Ideale per le occasioni più varie, la pasta con crema di carote e alici è una proposta originale per servire le verdure in modo diverso, esaltandole il sapore grazie ad abbinamenti genuini ed equilibrati. Provate anche queste ricette di pasta con le carote : Pasta fredda con crema di carote arrosto Farfalle con pesto di carote Pasta di legumi con crema di carote e broccoli saltati INGREDIENTI Spaghettoni 320 g Carote 400 g Acciughe (alici) del Mar Cantabrico 60 g Parmigiano Reggiano DOP 50 g Mandorle in scaglie 30 g Aglio 1 spicchio Salvia q.b. Maggiorana q.b. Acqua 300 g Olio extravergine d'oliva 20 g Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta con crema di carote e alici Per preparare la pasta con crema di carote e alici, per prima cosa pelate le carote e tagliatele a tocchetti irregolari 1 . Versate l’olio in un pentolino insieme alle erbe aromatiche e allo spicchio d’aglio 2 . Lasciate insaporire a fuoco medio-basso per 1-2 minuti, poi aggiungete le alici 3 , avendo cura di tenere 4 filetti da parte per l’impiattamento. Unite anche le carote 4 e rosolate per un paio di minuti, poi versate l’acqua 5 e cuocete con il coperchio per una decina di minuti 6 . Nel frattempo portate a bollore una pentola con l’acqua per cuocere la pasta. Tostate le mandorle a lamelle in una padella fino a doratura 7 e tenete da parte. Una volta a bollore, salate l’acqua e cuocete gli spaghettoni al dente 8 . Intanto le carote saranno cotte, quindi spegnete il fuoco ed eliminate l'aglio 9 . Frullate con un mixer a immersione 10 per ottenere una crema liscia e omogenea 11 . Assaggiate e regolate di sale e pepe, poi trasferite la crema di carote in una padella capiente 12 . Scolate gli spaghettoni nella padella con il condimento 13 e portateli a cottura, aiutandovi con un mestolo della loro acqua 14 . Una volta che la pasta sarà cotta, spegnete il fuoco e mantecate con un filo d’olio 15 . Aggiungete anche il Parmigiano Reggiano grattugiato 16 e amalgamate bene il tutto 17 . Impiattate la pasta con la sua cremina 18 . Guarnite con le mandorle tostate 19 e qualche fogliolina di maggiorana 20 , poi completate ogni piatto con un filetto di alici. La vostra pasta con crema di carote e alici è pronta per essere servita 21 ! Conservazione Si consiglia di consumare subito la pasta con crema di carote e alici. Consiglio Al posto della maggiorana potete utilizzare il timo. Se preferite, sostituite il Parmigiano Reggiano con il pecorino. 20 anni di gusto, due specialità da scoprire Da 120 anni Rizzoli porta in tavola il sapore del mare. Scopri Le Dolci del Mar Cantabrico, con il 25% di sale in meno e in olio bio, e Le Marinate, con olio agli agrumi e ricche di Omega 3. Due specialità per dare un Riz in più alle tue ricette. Scopri di più Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salvia Spaghetti Aglio Pasta Olio di oliva Maggiorana Parmigiano Reggiano Mandorle Scopri tutto sugli ingredienti Presente in: Primi piatti veloci , Primi piatti sfiziosi , Primi piatti di pesce , Ricette sfiziose , Ricette veloci STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Spaghetti con crema di broccoli e alici 3.6 Gli spaghetti con crema di broccoli e alici sono un gustoso primo piatto con le verdure arricchito con una panure ai pomodori secchi. Ecco la ricetta! Vai alla ricetta Primi piatti Pasta con crema di acciughe 7 4.3 La pasta con crema di acciughe è un primo piatto fatto di pochi ingredienti, facile e veloce, un salvacena. Scopri dosi e consigli per farlo a casa! Vai alla ricetta Primi piatti Fusilloni con crema di lattuga e alici marinate 5.0 I fusilloni con crema di lattuga e alici marinate sono un primo piatto sfizioso e saporito: nessuno saprà resistere a questa cremosa pasta con&hellip; Vai alla ricetta Primi piatti Casarecce con crema di ricotta, olive e acciughe 8 4.3 La ricetta delle casarecce con crema di ricotta, olive e acciughe è un primo molto facile e veloce, l'idea perfetta per il pranzo! Leggi la ricetta! Vai alla ricetta Primi piatti Spaghetti con crema di zucchine, pomodorini gialli e alici marinate 4.2 Gli spaghetti con crema di zucchine, pomodorini gialli e alici marinate sono un primo piatto primaverile gustoso e genuino. Scopri qui dosi e ricetta! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Pasta cremosa con carote e alici",
+      "Spaghettoni, carote, alici, mandorle, Parmigiano",
+      "Rosola carote con aglio, erbe e alici",
+      "Frulla tutto e manteca con Parmigiano",
+      "Guarnisci con mandorle tostate e alici"
+    ],
+    "instagram_caption": "La pasta che sa di coccola e di sorpresa. 🥕\nCarote rosolate con aglio ed erbe, alici che si sciolgono e mandorle tostate: frullo tutto in una crema vellutata e manteco con Parmigiano per una favola di sapori.\nGli spaghettoni si avvolgono in quel cremoso, il tocco croccante delle mandorle fa il resto.\nSalva questa ricetta e provala questo weekend 🌿✨🐟",
+    "formats": {
+      "instagram": {
+        "caption": "La pasta che sa di coccola e di sorpresa. 🥕\nCarote rosolate con aglio ed erbe, alici che si sciolgono e mandorle tostate: frullo tutto in una crema vellutata e manteco con Parmigiano per una favola di sapori.\nGli spaghettoni si avvolgono in quel cremoso, il tocco croccante delle mandorle fa il resto.\nSalva questa ricetta e provala questo weekend 🌿✨🐟"
+      },
+      "tiktok": {
+        "script": [
+          "Pasta cremosa con carote e alici, seguitemi!",
+          "Spaghettoni, carote, alici, mandorle e Parmigiano.",
+          "Rosolo le carote con aglio, erbe e alici.",
+          "Frullo tutto e manteco con tanto Parmigiano.",
+          "Guarnisco con mandorle tostate e alici. Che bomba!"
+        ]
+      },
+      "x": {
+        "thread": [
+          "Le carote non sono solo per il minestrone. Falle diventare una crema vellutata e aggiungi le alici: piatto pronto in 20 minuti, sembra gourmet. 🍝",
+          "Spaghettoni, carote, alici, mandorle e Parmigiano. Cinque ingredienti, zero complicazioni. Il segreto? Rosolare le carote con aglio, erbe e alici per farle sprigionare tutto il loro sapore dolce.",
+          "Rosola le carote a pezzi con olio, aglio, un rametto di rosmarino e le alici. Lascia che si ammorbidiscano e che le alici si sciolgano. Poi frulla tutto con un goccio d'acqua di cottura fino a ottenere una crema liscia.",
+          "Manteca la pasta con la crema di carote e una bella grattugiata di Parmigiano. Il calore della pasta farà legare tutto: cremosa al punto giusto, senza panna.",
+          "Trucco finale: tosta le mandorle e aggiungile a scaglie con un'alica croccante. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Pasta cremosa con carote e alici, seguitemi!",
+      "Spaghettoni, carote, alici, mandorle e Parmigiano.",
+      "Rosolo le carote con aglio, erbe e alici.",
+      "Frullo tutto e manteco con tanto Parmigiano.",
+      "Guarnisco con mandorle tostate e alici. Che bomba!"
+    ],
+    "thread_text": [
+      "Le carote non sono solo per il minestrone. Falle diventare una crema vellutata e aggiungi le alici: piatto pronto in 20 minuti, sembra gourmet. 🍝",
+      "Spaghettoni, carote, alici, mandorle e Parmigiano. Cinque ingredienti, zero complicazioni. Il segreto? Rosolare le carote con aglio, erbe e alici per farle sprigionare tutto il loro sapore dolce.",
+      "Rosola le carote a pezzi con olio, aglio, un rametto di rosmarino e le alici. Lascia che si ammorbidiscano e che le alici si sciolgano. Poi frulla tutto con un goccio d'acqua di cottura fino a ottenere una crema liscia.",
+      "Manteca la pasta con la crema di carote e una bella grattugiata di Parmigiano. Il calore della pasta farà legare tutto: cremosa al punto giusto, senza panna.",
+      "Trucco finale: tosta le mandorle e aggiungile a scaglie con un'alica croccante. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Pasta cremosa carote e alici",
+        "description": "Una crema vellutata e avvolgente che trasforma ingredienti semplici in un primo piatto sorprendente.",
+        "visual_hint": "piatto pasta cremosa arancio",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory carrot pasta"
+      },
+      {
+        "hook": "Tre ingredienti, un equilibrio perfetto",
+        "description": "Carote dolci, alici sapide e mandorle croccanti: la combinazione che rende speciale ogni forchettata.",
+        "visual_hint": "ingredienti freschi sul tavolo",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory carrot anchovy ingredients",
+        "image": "https://images.pexels.com/photos/5602601/pexels-photo-5602601.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Rosola e profuma la base",
+        "description": "Carote con aglio, erbe aromatiche e alici: il soffritto che libera tutto l'aroma del mare e dell'orto.",
+        "visual_hint": "padella soffritto carote",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory sauteed carrots pan",
+        "image": "https://images.pexels.com/photos/6659690/pexels-photo-6659690.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Frulla e manteca con Parmigiano",
+        "description": "Una crema liscia e setosa, mantecata con Parmigiano per una consistenza che avvolge la pasta.",
+        "visual_hint": "crema mantecata nella pentola",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory carrot cream parmesan",
+        "image": "https://images.pexels.com/photos/19062758/pexels-photo-19062758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Guarnisci e servi con carattere",
+        "description": "Mandorle tostate e alici a filo: il tocco finale che dà croccantezza e personalità al piatto.",
+        "visual_hint": "piatto impiattato guarnizione",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory carrot pasta plated",
+        "image": "https://images.pexels.com/photos/34599534/pexels-photo-34599534.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "pasta",
+    "signature_ingredients": [
+      "carote",
+      "alici",
+      "mandorle"
+    ],
+    "image": "https://www.giallozafferano.it/images/368-36866/Pasta-con-crema-di-carote-e-alici_1200x800_wm.jpg",
+    "savedAt": "2026-12-10T21:46:53.263Z",
+    "sourceId": "8531e8df228003cf847a2852e25fca86"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
+    "slug": "pasta-ai-funghi-con-burro-al-miso",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Pasta ai funghi con burro al miso",
+    "link": "https://ricette.giallozafferano.it/Pasta-ai-funghi-con-burro-al-miso.html",
+    "pubDate": "Thu, 10 Dec 2026 17:10:00 +0100",
+    "content": "Pasta ai funghi con burro al miso: ricetta cremosa e saporita Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Primi piatti Pasta Pasta ai funghi con burro al miso /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti Difficoltà: Facile Preparazione: 30 min Cottura: 20 min Dosi per: 4 persone Nota + 2 h di riposo del burro Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta ai funghi con burro al miso è un primo piatto originale e ricco di sapore, perfetto per chi ama sperimentare nuovi abbinamenti senza rinunciare ai profumi della cucina autunnale. In questa ricetta i paccheri vengono conditi con tre varietà di funghi, shiitake, finferli e pleurotus, saltati in padella per esaltarne il gusto e la consistenza. A rendere speciale il condimento è il burro al miso che dona una piacevole nota sapida e una cremosità avvolgente. La mantecatura a fuoco spento permette di ottenere un condimento vellutato, mentre il timo fresco aggiunge un tocco aromatico. Provate questa variante della classica pasta con i funghi per portare in tavola un primo piatto raffinato e sorprendente. Sperimentate anche queste varianti di pasta ai funghi: Pasta al forno cremosa Pappardelle ai funghi porcini Fettuccine ai funghi e burrata Tagliatelle ai funghi porcini Pasta con crema di fagioli e funghi Scopri anche Lasagne ai funghi Gnocchi gratinati ai funghi Pasta con vongole, zucca e funghi Sfoglia tutte INGREDIENTI Paccheri 320 g Funghi shiitake 130 g Funghi finferli (gallinacci) 130 g Funghi orecchioni o ostrica (Pleurotus) 130 g Aglio 1 spicchio Sale 1 g Timo q.b. Olio extravergine d'oliva q.b. per il burro al miso Burro morbido 50 g Miso 35 g Aceto di riso 5 g Succo di limone 4 g AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta ai funghi con burro al miso Per preparare i paccheri ai funghi con burro al miso, iniziate proprio dal burro aromatizzato. In una ciotola versate il burro ammorbidito e aggiungete il miso 1 . Mescolate con un cucchiaio per amalgamare bene gli ingredienti 2 , poi unite l'aceto di riso 3 . Versate anche il succo di limone 4 . Continuate a mescolare fino a ottenere un composto liscio e omogeneo 5 . Stendete un foglio di pellicola trasparente sul piano di lavoro e adagiate al centro il burro al miso 6 . Richiudete la pellicola attorno al composto, modellandolo in modo da ottenere un piccolo cilindro, poi sigillate le estremità come una caramella 7 . Trasferite il burro in congelatore e lasciatelo rassodare per 2 ore. Nel frattempo dedicatevi alla pulizia dei funghi. Eliminate eventuali residui di terra con un panno umido 8 , poi dividete i pleurotus e i finferli in falde, seguendo la loro forma naturale 9 . Tagliate gli shiitake a fettine 10 . In una padella capiente versate un filo d'olio extravergine d'oliva e aggiungete uno spicchio d'aglio 11 . Lasciate insaporire l'olio, poi unite i funghi 12 e fateli saltare a fuoco medio-alto, muovendoli spesso per favorire una tostatura uniforme. Regolate di sale 13 e proseguite la cottura per circa 5 minuti, finché i funghi saranno ben rosolati 14 . Nel frattempo portate a bollore abbondante acqua salata e cuocete i paccheri per il tempo riportato sulla confezione 15 . Mentre la pasta cuoce, riprendete il burro al miso dal congelatore, eliminate la pellicola e tagliatelo a cubetti 16 . Teneteli da parte fino al momento della mantecatura 17 . Scolate i paccheri al dente direttamente nella padella con i funghi e aggiungete un mestolino di acqua di cottura della pasta 18 . Saltate brevemente il tutto per amalgamare gli ingredienti, poi togliete dal fuoco e unite un paio di cubetti di burro al miso 19 . Mescolate delicatamente fino a quando il burro si sarà sciolto, formando un condimento cremoso che avvolgerà la pasta. Completate con le foglioline di timo fresco 20 . Distribuite la pasta ai funghi con burro al miso nei piatti e servite subito 21 . Conservazione La pasta con i funghi e burro al miso si può conservare in frigorifero per un giorno. Il burro di miso avanzato si conserva in frigo per un paio di giorni oppure si può congelare. Consiglio Potete variare le tipologie di funghi in base alla stagione e alla disponibilità: provate a sostituire gli shiitake, i finferli o i pleurotus con porcini, champignon o pioppini. Vi consigliamo di utilizzare almeno due varietà diverse per ottenere un condimento più ricco di sapori e consistenze. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Miso Timo Funghi Aglio Paccheri Pasta Olio di oliva Limone Burro Scopri tutto sugli ingredienti STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Lasagne ai funghi 16 4.6 Gnocchi gratinati ai funghi 9 4.7 Pasta con vongole, zucca e funghi 3.2 Conchiglioni ripieni di funghi, prosciutto e besciamella 371 4.4 Pasta con pollo e funghi 4.0 Torta salata funghi e patate 10 4.3 Benessere Funghi gratinati al forno 4.8 Polpette ai funghi 4 4.9 ULTIME RICETTE Pasta con castagne e scampi 5.0 Calzone ripieno di scamorza e salame piccante 5.0 Pasta ai funghi con burro al miso 5.0 SCOPRI Pasta brise senza burro Pasta salsiccia e funghi Pasta burro e salvia Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Lasagne ai funghi 16 4.6 Le lasagne ai funghi sono un gustoso primo piatto autunnale arricchito con pancetta, besciamella e una cremosa salsa al formaggio: scopri la ricetta! Vai alla ricetta Primi piatti Gnocchi gratinati ai funghi 9 4.7 Gli gnocchi gratinati ai funghi sono arricchiti con prosciutto crudo e formaggio stagionato: una pietanza gustosa e filante per i vostri menù rustici! Vai alla ricetta Primi piatti Pasta con vongole, zucca e funghi 3.2 La pasta con vongole, zucca e funghi è un'aromatica variante dei classici spaghetti alle vongole arricchita con verdure di stagione! Scopri la ricetta Vai alla ricetta Primi piatti Conchiglioni ripieni di funghi, prosciutto e besciamella 371 4.4 I conchiglioni ripieni di funghi, prosciutto e besciamella un classico primo piatto delle feste, un piatto che si può preparare in anticipo. Vai alla ricetta Primi piatti Pasta con pollo e funghi 4.0 La pasta con pollo e funghi è un primo ricco, con una salsa cremosa che lega tutti gli ingredienti esaltandone i sapori. Scoprite dosi e procedimento. Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Paccheri cremosi con tre varietà di funghi",
+      "Paccheri, funghi, miso, burro e limone",
+      "Rosola i funghi in padella con aglio",
+      "Manteca a fuoco spento con burro al miso",
+      "Completa con timo fresco prima di servire"
+    ],
+    "instagram_caption": "La pasta che ti fa dimenticare che è lunedì 🍝\nPaccheri cremosi con tre varietà di funghi, rosolati con aglio finché non diventano dorati e profumati. Poi il colpo di scena: fuoco spento e mantecatura con burro al miso, per quella cremosità salata che avvolge tutto. Una grattata di limone e timo fresco a chiudere il cerchio 🌿\nSemplice, ma con quel twist che cambia tutto.\nSalva la ricetta e provala questo weekend 🍄",
+    "formats": {
+      "instagram": {
+        "caption": "La pasta che ti fa dimenticare che è lunedì 🍝\nPaccheri cremosi con tre varietà di funghi, rosolati con aglio finché non diventano dorati e profumati. Poi il colpo di scena: fuoco spento e mantecatura con burro al miso, per quella cremosità salata che avvolge tutto. Una grattata di limone e timo fresco a chiudere il cerchio 🌿\nSemplice, ma con quel twist che cambia tutto.\nSalva la ricetta e provala questo weekend 🍄"
+      },
+      "tiktok": {
+        "script": [
+          "Paccheri cremosi con tre tipi di funghi!",
+          "Funghi, miso, burro e limone: senti che profumo!",
+          "Rosolo i funghi in padella con l'aglio.",
+          "Fuoco spento: manteco con burro al miso.",
+          "Timoo fresco e servo subito, che cremosità!"
+        ]
+      },
+      "x": {
+        "thread": [
+          "La pasta che ti farà dimenticare il ragù. Paccheri, tre funghi e un burro al miso che cambia tutto. Non è la solita pasta ai funghi. 🍄",
+          "Ti servono: paccheri, funghi (champignon, pleurotus, shiitake), miso bianco, burro, limone, aglio e timo fresco. Sembra semplice, ma il segreto è nel mantecare.",
+          "Rosola i funghi a fuoco vivo con aglio schiacciato. Devono essere ben dorati, non stufati. Sfuma con un goccio di limone e poi butta i paccheri al dente.",
+          "Fuoco spento. Aggiungi burro morbido lavorato con miso bianco e un cucchiaio di acqua di cottura. Manteca energicamente: la crema si forma lì, non prima.",
+          "Completa con timo fresco e una grattata di limone. Provala e dimmi se il miso ti ha conquistato 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Paccheri cremosi con tre tipi di funghi!",
+      "Funghi, miso, burro e limone: senti che profumo!",
+      "Rosolo i funghi in padella con l'aglio.",
+      "Fuoco spento: manteco con burro al miso.",
+      "Timoo fresco e servo subito, che cremosità!"
+    ],
+    "thread_text": [
+      "La pasta che ti farà dimenticare il ragù. Paccheri, tre funghi e un burro al miso che cambia tutto. Non è la solita pasta ai funghi. 🍄",
+      "Ti servono: paccheri, funghi (champignon, pleurotus, shiitake), miso bianco, burro, limone, aglio e timo fresco. Sembra semplice, ma il segreto è nel mantecare.",
+      "Rosola i funghi a fuoco vivo con aglio schiacciato. Devono essere ben dorati, non stufati. Sfuma con un goccio di limone e poi butta i paccheri al dente.",
+      "Fuoco spento. Aggiungi burro morbido lavorato con miso bianco e un cucchiaio di acqua di cottura. Manteca energicamente: la crema si forma lì, non prima.",
+      "Completa con timo fresco e una grattata di limone. Provala e dimmi se il miso ti ha conquistato 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Paccheri ai funghi con burro al miso",
+        "description": "Una pasta cremosa e umami che trasforma i funghi in un piatto da ristorante.",
+        "visual_hint": "paccheri cremosi funghi",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory mushroom pasta"
+      },
+      {
+        "hook": "Tre funghi, miso e limone",
+        "description": "La combo perfetta: funghi assortiti, burro al miso e una grattata di limone.",
+        "visual_hint": "ingredienti funghi miso limone",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory mushroom ingredients",
+        "image": "https://images.pexels.com/photos/5950439/pexels-photo-5950439.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Rosola i funghi con l'aglio",
+        "description": "Fuoco vivo e padella calda: qui nasce il sapore dorato dei funghi.",
+        "visual_hint": "funghi rosolati in padella",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory sauteed mushrooms",
+        "image": "https://images.pexels.com/photos/33023618/pexels-photo-33023618.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Manteca a fuoco spento",
+        "description": "Il burro al miso si scioglie nella pasta creando una crema setosa.",
+        "visual_hint": "mantecatura pasta cremosa",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory creamy pasta toss",
+        "image": "https://images.pexels.com/photos/30217392/pexels-photo-30217392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Timo fresco e servi",
+        "description": "Un tocco di timo fresco esalta l'umami e chiude il piatto con profumo.",
+        "visual_hint": "pasta impiattata timo fresco",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory mushroom pasta plate",
+        "image": "https://images.pexels.com/photos/31235407/pexels-photo-31235407.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "pasta",
+    "signature_ingredients": [
+      "funghi",
+      "miso",
+      "burro"
+    ],
+    "image": "https://www.giallozafferano.it/images/367-36753/Pasta-ai-funghi-con-burro-al-miso_1200x800_wm.jpg",
+    "savedAt": "2026-12-10T21:46:43.780Z",
+    "sourceId": "ec45285aec2a94680cd11a610f4b0b0b"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
+    "slug": "pasta-con-castagne-e-scampi",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Pasta con castagne e scampi",
+    "link": "https://ricette.giallozafferano.it/Pasta-con-castagne-e-scampi.html",
+    "pubDate": "Thu, 10 Dec 2026 17:31:00 +0100",
+    "content": "Pasta con castagne e scampi: ricetta cremosa con burrata Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Primi piatti Pasta Pasta con castagne e scampi /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti 807,7 Calorie per porzione Energia Kcal 807,7 Carboidrati g 83,7 &nbsp;&nbsp;di cui zuccheri g 2,2 Proteine g 41,8 Grassi g 33,1 &nbsp;&nbsp;di cui saturi g 18,4 Fibre g 2,7 Colesterolo mg 214 Sodio mg 734,7 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Difficoltà: Facile Preparazione: 15 min Cottura: 20 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta con castagne e scampi è un primo piatto originale e sfizioso, perfetto per portare in tavola un abbinamento insolito ma davvero squisito. Le castagne, protagoniste della cucina autunnale, incontrano il gusto delicato degli scampi in una ricetta che gioca sul contrasto tra terra e mare. A rendere il tutto ancora più speciale ci pensa una cremosa base di burrata, che completa il piatto senza coprirne i sapori. Ideale per un pranzo della domenica o un'occasione importante, questa pasta è la scelta giusta se volete sorprendere i vostri ospiti con qualcosa di diverso dal solito. Scoprite come prepararla! E se cercate altri primi con le castagne , eccone altri da non perdere: Pasta con castagne e fonduta di parmigiano Pasta porcini, salsiccia e castagne sbriciolate Pasta con cavolo nero e castagne Pasta con zucca, castagne e tomino Pasta con ragù di agnello e castagne Pasta con castagne e funghi Scopri anche Gnocchi di castagne Gnocchi di castagne senza glutine Pasta con zucca, castagne e tomino Sfoglia tutte INGREDIENTI 807,7 Calorie per porzione Tagliatelle di semola 320 g Scampi 400 g Castagne precotte 200 g per il burro alle erbe Burro 70 g Timo q.b. Prezzemolo q.b. Salvia q.b. per la crema di burrata Burrata 250 g Olio extravergine d'oliva 10 g Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta con castagne e scampi Per preparare la pasta con castagne e scampi, iniziate dalle erbe aromatiche: tritate finemente il timo, il prezzemolo e la salvia 1 . Mettete il burro in una padella ampia 2 e, quando sarà sciolto, aggiungete le erbe aromatiche tritate 3 . Lasciate insaporire il burro a fuoco medio per qualche istante 4 . Nel frattempo occupatevi della pulizia degli scampi: incidete il carapace con delle forbici 5 , poi allargatelo delicatamente per facilitarne la rimozione 6 . Eliminate il carapace, mantenendo intatti la testa e la coda 7 . Adagiate gli scampi nella padella con il burro aromatizzato 8 e scottateli per circa 2 minuti, girandoli da entrambi i lati 9 . Una volta pronti, trasferite gli scampi su un piatto e teneteli da parte 10 . Nella stessa padella versate le castagne precotte 11 , quindi aggiungete un mestolino di acqua di cottura della pasta 12 . Lasciate cuocere le castagne per circa 7-8 minuti, mescolando di tanto in tanto 13 . Nel frattempo cuocete le tagliatelle in abbondante acqua bollente salata seguendo i tempi indicati sulla confezione 14 . Intanto preparate la crema di burrata: mettete la burrata in un boccale e aggiungete l'olio extravergine d'oliva 15 . Insaporite con il sale 16 e il pepe, poi frullate con un mixer a immersione fino a ottenere una crema liscia e omogenea 17 . Scolate le tagliatelle al dente e trasferitele direttamente nella padella con le castagne 18 . Aggiungete un po' di acqua di cottura della pasta 19 e mescolate delicatamente, ultimando la cottura in padella fino a ottenere un condimento ben amalgamato 20 . A questo punto distribuite un cucchiaio di crema di burrata sul fondo di ciascun piatto 21 . Adagiate sopra una porzione di tagliatelle con le castagne 22 e completate con uno scampo per porzione 23 . Guarnite con qualche fogliolina di timo e servite subito la vostra pasta con castagne e scampi 24 . Conservazione Si consiglia di consumare la pasta con castagne e scampi appena pronta, per apprezzarne al meglio la consistenza e la cremosità. Consiglio Se preferite una versione senza burrata, potete omettere la crema e mantecare direttamente le tagliatelle in padella con del Parmigiano Reggiano grattugiato. Otterrete un condimento cremoso e saporito, che si lega alle castagne e valorizza il gusto degli scampi. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Timo Salvia Scampi Tagliatelle Castagne Pasta Olio di oliva Crostacei Burrata Burro Prezzemolo Scopri tutto sugli ingredienti Presente in: Primi piatti di pesce STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Gnocchi di castagne 28 4.4 Gnocchi di castagne senza glutine 4.5 Pasta con zucca, castagne e tomino 4.8 Ravioli di castagne e salsiccia 16 4.4 Pasta con castagne e funghi 5.0 Pasta con castagne e fonduta di Parmigiano 5.0 Lasagne con radicchio, crema di castagne e speck 26 4.4 Pasta con ragù di agnello e castagne 1 3.9 ULTIME RICETTE Pasta con castagne e scampi 5.0 Calzone ripieno di scamorza e salame piccante 5.0 Pasta ai funghi con burro al miso 5.0 SCOPRI Pasta agli scampi Pasta con castagne Pasta alla crema di scampi Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Gnocchi di castagne 28 4.4 Gli gnocchi di castagne sono un formato di pasta fresca, realizzato con farina di castagne e patate. Sono morbidi e gustosi, scopri come prepararli! Vai alla ricetta Primi piatti Gnocchi di castagne senza glutine 4.5 Gli gnocchi di castagne senza glutine sono una variante a base di ricotta perfetta per primi piatti rustici dal sapore genuino. Scopri dosi e ricetta! Vai alla ricetta Primi piatti Pasta con zucca, castagne e tomino 4.8 La pasta con zucca, castagne e tomino è un primo piatto vegetariano dai sapori autunnali, molto facile da preparare. Scopri come preparare la ricetta! Vai alla ricetta Primi piatti Ravioli di castagne e salsiccia 16 4.4 I ravioli di castagne e salsiccia sono un primo piatto di pasta fresca ripiena con castagne e salsiccia, conditi con un'aromatica salsa al vino. Vai alla ricetta Primi piatti Pasta con castagne e funghi 5.0 La pasta con castagne e funghi è fatta con fettuccine fresche, crema di castagne, funghi misti e burro acido. Un primo piatto autunnale avvolgente! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Pasta cremosa con castagne e scampi",
+      "Tagliatelle, scampi, castagne, burrata",
+      "Burro aromatico con timo, salvia, prezzemolo",
+      "Scottare scampi, cuocere castagne, mantecare",
+      "Crema di burrata sul fondo del piatto"
+    ],
+    "instagram_caption": "Quando le castagne incontrano gli scampi, succede la magia 🍂✨\nTagliatelle avvolte in una crema vellutata di burrata, poi scampi scottati al punto giusto e castagne morbide, il tutto mantecato in un burro aromatico con timo, salvia e prezzemolo 🌿\nUn piatto che profuma d'autunno ma sa di mare, equilibrato e avvolgente al primo morso 🍝\nSalva la ricetta e provala questo weekend! 🦐",
+    "formats": {
+      "instagram": {
+        "caption": "Quando le castagne incontrano gli scampi, succede la magia 🍂✨\nTagliatelle avvolte in una crema vellutata di burrata, poi scampi scottati al punto giusto e castagne morbide, il tutto mantecato in un burro aromatico con timo, salvia e prezzemolo 🌿\nUn piatto che profuma d'autunno ma sa di mare, equilibrato e avvolgente al primo morso 🍝\nSalva la ricetta e provala questo weekend! 🦐"
+      },
+      "tiktok": {
+        "script": [
+          "Pasta cremosa con castagne e scampi, che bomba!",
+          "Prendo le tagliatelle, scampi, castagne e burrata.",
+          "Faccio un burro aromatico con timo, salvia e prezzemolo.",
+          "Scotto gli scampi, cuocio le castagne e manteco tutto.",
+          "Crema di burrata sul fondo del piatto, tuffo la pasta!"
+        ]
+      },
+      "x": {
+        "thread": [
+          "Castagne e scampi: sembra un azzardo, è una bomba. Pasta cremosa che sa di mare e di bosco, burrata che lega tutto. Fidati, non torni indietro 🍝",
+          "Tagliatelle, scampi, castagne, burrata. Fine. Bastano quattro ingredienti per un piatto che sembra da ristorante ma lo fai in casa tua.",
+          "Il segreto è il burro aromatico: timo, salvia, prezzemolo. Sciolto piano, profuma la cucina prima ancora di condire. Qui si vince la partita.",
+          "Scotchi gli scampi un attimo, cuoci le castagne, manteca con il burro aromatico. Fuoco vivo, niente pause: la cremosità nasce dal gesto, non dalla panna.",
+          "Ultimo trucco: crema di burrata sul fondo del piatto, pasta sopra. Ogni forchettata pesca cremoso. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Pasta cremosa con castagne e scampi, che bomba!",
+      "Prendo le tagliatelle, scampi, castagne e burrata.",
+      "Faccio un burro aromatico con timo, salvia e prezzemolo.",
+      "Scotto gli scampi, cuocio le castagne e manteco tutto.",
+      "Crema di burrata sul fondo del piatto, tuffo la pasta!"
+    ],
+    "thread_text": [
+      "Castagne e scampi: sembra un azzardo, è una bomba. Pasta cremosa che sa di mare e di bosco, burrata che lega tutto. Fidati, non torni indietro 🍝",
+      "Tagliatelle, scampi, castagne, burrata. Fine. Bastano quattro ingredienti per un piatto che sembra da ristorante ma lo fai in casa tua.",
+      "Il segreto è il burro aromatico: timo, salvia, prezzemolo. Sciolto piano, profuma la cucina prima ancora di condire. Qui si vince la partita.",
+      "Scotchi gli scampi un attimo, cuoci le castagne, manteca con il burro aromatico. Fuoco vivo, niente pause: la cremosità nasce dal gesto, non dalla panna.",
+      "Ultimo trucco: crema di burrata sul fondo del piatto, pasta sopra. Ogni forchettata pesca cremoso. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Pasta cremosa con castagne e scampi",
+        "description": "Un primo piatto autunnale che unisce la dolcezza delle castagne alla delicatezza degli scampi in una crema avvolgente.",
+        "visual_hint": "piatto finito con scampi",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory pasta scampi"
+      },
+      {
+        "hook": "Tagliatelle, scampi e castagne",
+        "description": "Ingredienti semplici e di qualità: tagliatelle fresche, scampi succosi e castagne per un equilibrio perfetto.",
+        "visual_hint": "ingredienti sul tagliere",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory tagliatelle ingredients",
+        "image": "https://images.pexels.com/photos/5966151/pexels-photo-5966151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Burro aromatico con erbe fresche",
+        "description": "Un gesto che sprigiona profumi: burro fuso con timo, salvia e prezzemolo per avvolgere ogni ingrediente.",
+        "visual_hint": "burro fuso con erbe",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory herb butter",
+        "image": "https://images.pexels.com/photos/37225240/pexels-photo-37225240.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Scottare scampi e mantecare",
+        "description": "La cottura veloce degli scampi e la mantecatura con le castagne creano la cremosità perfetta.",
+        "visual_hint": "scampi in padella",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory scampi pan",
+        "image": "https://images.pexels.com/photos/37648025/pexels-photo-37648025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Crema di burrata sul fondo",
+        "description": "Il trucco finale: una base cremosa di burrata che accoglie la pasta e rende ogni boccone indimenticabile.",
+        "visual_hint": "crema di burrata nel piatto",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory burrata pasta",
+        "image": "https://images.pexels.com/photos/30651480/pexels-photo-30651480.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "pasta",
+    "signature_ingredients": [
+      "castagne",
+      "scampi",
+      "burrata"
+    ],
+    "image": "https://www.giallozafferano.it/images/368-36839/Pasta-con-castagne-e-scampi_1200x800_wm.jpg",
+    "savedAt": "2026-12-10T21:46:35.168Z",
+    "sourceId": "a76ae53957319621af0de690f54af11a"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
     "slug": "pasta-vedova-al-sugo-finto",
     "prompt_version": "1.0.0",
     "status": "published",

@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-s-new-gemini-transcription-models-are-built",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google’s new Gemini transcription models are built right into the app",
+  "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "pubDate": "2026-12-10T19:29:32.000Z",
+  "slides": [
+    "Can Google's Gemini transcribe better than you type?",
+    "Two new models now live inside the Gemini app",
+    "But one only works on specific audio lengths",
+    "Check your plan before uploading long meetings",
+    "Test one real recording today and compare"
+  ],
+  "thread_text": [
+    "1. Gemini vs your typing speed\n\nGoogle's newest AI can turn a voice recording into text. The question is whether it saves you time or creates more work.",
+    "2. Two models, one app\n\nThe Gemini app now offers two transcription options. Each has different strengths depending on what you're recording.",
+    "3. One model has a limit\n\nThe faster model only handles short audio clips. Long meetings need the other model, which may be slower.",
+    "4. Check before you upload\n\nIf you're on a free plan, long recordings might hit a cap. Know your limit before you rely on it for work.",
+    "5. Test it on one real file\n\nTake a recent voice memo and run it through Gemini. Compare the transcript to what you'd have typed. Is it worth switching?"
+  ],
+  "video_script": [
+    "Can Gemini transcribe better than you type?",
+    "Two new models are now inside the Gemini app",
+    "But one only works on short audio clips",
+    "Check your plan before uploading long meetings",
+    "Test one real recording today and compare results"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Gemini vs your typing speed\n\nGoogle's newest AI can turn a voice recording into text. The question is whether it saves you time or creates more work.",
+        "2. Two models, one app\n\nThe Gemini app now offers two transcription options. Each has different strengths depending on what you're recording.",
+        "3. One model has a limit\n\nThe faster model only handles short audio clips. Long meetings need the other model, which may be slower.",
+        "4. Check before you upload\n\nIf you're on a free plan, long recordings might hit a cap. Know your limit before you rely on it for work.",
+        "5. Test it on one real file\n\nTake a recent voice memo and run it through Gemini. Compare the transcript to what you'd have typed. Is it worth switching?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Can Gemini transcribe better than you type?",
+        "Two new models are now inside the Gemini app",
+        "But one only works on short audio clips",
+        "Check your plan before uploading long meetings",
+        "Test one real recording today and compare results"
+      ]
+    },
+    "instagram": {
+      "caption": "Two new transcription models just landed inside the Gemini app — no separate tool needed.\n\nOne handles short clips, the other takes on longer audio but may run slower. ⏱️\n\nFree plans can hit a cap on long recordings, so check your limit before uploading a full meeting.\n\nIf you record interviews or voice memos for work, transcription just moved into the same app you already use. 🎙️\n\nGrab one recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed. 📝\n\nIs it faster than doing it yourself? 🤔"
+    }
+  },
+  "instagram_caption": "Two new transcription models just landed inside the Gemini app — no separate tool needed.\n\nOne handles short clips, the other takes on longer audio but may run slower. ⏱️\n\nFree plans can hit a cap on long recordings, so check your limit before uploading a full meeting.\n\nIf you record interviews or voice memos for work, transcription just moved into the same app you already use. 🎙️\n\nGrab one recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed. 📝\n\nIs it faster than doing it yourself? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Can Gemini transcribe better than you type?",
+      "description": "Two new models inside the Gemini app turn voice recordings into text. Does it save time or create more work?",
+      "visual_hint": "Person typing on laptop vs voice recording",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "voice recording"
+    },
+    {
+      "hook": "Two new models now live in Gemini",
+      "description": "The Gemini app offers two transcription options, each with different strengths for different recording types.",
+      "visual_hint": "Split screen showing two AI models",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "artificial intelligence",
+      "image": "https://images.pexels.com/photos/7688592/pexels-photo-7688592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "One model only handles short audio",
+      "description": "The faster model is limited to short clips. Long meetings require the other model, which may be slower.",
+      "visual_hint": "Audio waveform with a length limit marker",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "audio waveform",
+      "image": "https://images.pexels.com/photos/6892721/pexels-photo-6892721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check your plan before uploading long meetings",
+      "description": "Free plan users might hit a cap on long recordings. Know your limit before relying on it for work.",
+      "visual_hint": "Person checking app plan on phone",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "subscription plan",
+      "image": "https://images.pexels.com/photos/27200468/pexels-photo-27200468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test one real recording today and compare",
+      "description": "Take a recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed.",
+      "visual_hint": "Person comparing transcript on screen",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "voice memo",
+      "image": "https://images.pexels.com/photos/14195566/pexels-photo-14195566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+  "savedAt": "2026-12-10T21:40:00.621Z",
+  "sourceId": "41d8f16c1ccf4bdefa8bca10ab08022e"
+}

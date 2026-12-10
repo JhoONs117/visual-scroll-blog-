@@ -2,6 +2,318 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "google-is-rolling-out-its-gemini-ai-agent-for-work",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "pubDate": "2026-12-09T14:30:00.000Z",
+    "slides": [
+      "Will Gemini's work agent replace your daily tools?",
+      "Google is rolling it out to Workspace users now.",
+      "It acts across apps, not just answering questions.",
+      "Your workflows may need restructuring, not just adoption.",
+      "Pick one recurring task and test it this week."
+    ],
+    "thread_text": [
+      "1. Your tools are on notice\n\nGoogle is rolling out Gemini's work agent to Workspace users right now. That means the apps you open every day may soon be one agent that acts across all of them.",
+      "2. It doesn't just answer\n\nIt operates across apps—moving between tasks, not waiting for a prompt. That shift from Q&A to execution is what changes the game.",
+      "3. Adoption isn't enough\n\nYour workflows were built around separate tools. An agent that spans them will expose every redundant step you've automated around.",
+      "4. Restructure, don't just add\n\nYou may need to redesign how work flows, not just plug Gemini in. The agent will test whether your process makes sense as a whole.",
+      "5. Pick one task this week\n\nTake a recurring task and run it through Gemini's agent. If it saves time but needs double-checking, is it worth it?"
+    ],
+    "video_script": [
+      "Gemini's work agent is rolling out to Workspace users now.",
+      "It acts across your apps, not just answering questions.",
+      "Your workflows may need restructuring, not just adoption.",
+      "Pick one recurring task and test it this week.",
+      "Ask yourself: does it really save time or just shift it?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Your tools are on notice\n\nGoogle is rolling out Gemini's work agent to Workspace users right now. That means the apps you open every day may soon be one agent that acts across all of them.",
+          "2. It doesn't just answer\n\nIt operates across apps—moving between tasks, not waiting for a prompt. That shift from Q&A to execution is what changes the game.",
+          "3. Adoption isn't enough\n\nYour workflows were built around separate tools. An agent that spans them will expose every redundant step you've automated around.",
+          "4. Restructure, don't just add\n\nYou may need to redesign how work flows, not just plug Gemini in. The agent will test whether your process makes sense as a whole.",
+          "5. Pick one task this week\n\nTake a recurring task and run it through Gemini's agent. If it saves time but needs double-checking, is it worth it?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Gemini's work agent is rolling out to Workspace users now.",
+          "It acts across your apps, not just answering questions.",
+          "Your workflows may need restructuring, not just adoption.",
+          "Pick one recurring task and test it this week.",
+          "Ask yourself: does it really save time or just shift it?"
+        ]
+      },
+      "instagram": {
+        "caption": "The apps you open every day are about to become one agent that moves across all of them. 👀\n\nGoogle is rolling out Gemini's work agent to Workspace users now. It doesn't just answer questions — it acts across apps, shifting between tasks on its own.\n\nThat means automation built around separate tools 🧩 may expose every redundant step you've worked around.\n\nIf you publish or create for a living, expect fewer tabs — but also a hard look at whether your process makes sense as a whole. ⚙️\n\nPick one recurring task and run it through the agent this week. If it saves time but needs double-checking, is it actually worth it? 🤔"
+      }
+    },
+    "instagram_caption": "The apps you open every day are about to become one agent that moves across all of them. 👀\n\nGoogle is rolling out Gemini's work agent to Workspace users now. It doesn't just answer questions — it acts across apps, shifting between tasks on its own.\n\nThat means automation built around separate tools 🧩 may expose every redundant step you've worked around.\n\nIf you publish or create for a living, expect fewer tabs — but also a hard look at whether your process makes sense as a whole. ⚙️\n\nPick one recurring task and run it through the agent this week. If it saves time but needs double-checking, is it actually worth it? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Your daily tools are on notice",
+        "description": "Google is rolling out Gemini's work agent to Workspace users now, potentially replacing the apps you open every day.",
+        "visual_hint": "Google Workspace icons fading into single agent",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "Google Workspace"
+      },
+      {
+        "hook": "It doesn't just answer questions",
+        "description": "Gemini's agent operates across apps, moving between tasks without waiting for prompts—a shift from Q&A to execution.",
+        "visual_hint": "Agent moving between app windows seamlessly",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "app interface",
+        "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Adoption alone won't cut it",
+        "description": "Your workflows were built around separate tools; an agent spanning them will expose every redundant step you've automated around.",
+        "visual_hint": "Redundant steps highlighted in workflow diagram",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "workflow diagram",
+        "image": "https://images.pexels.com/photos/9034716/pexels-photo-9034716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Restructure, don't just add",
+        "description": "You may need to redesign how work flows, not just plug Gemini in—the agent will test if your process makes sense as a whole.",
+        "visual_hint": "Person redesigning flowchart on whiteboard",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "whiteboard flowchart",
+        "image": "https://images.pexels.com/photos/7430327/pexels-photo-7430327.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before you plug in",
+        "description": "Pick one recurring task and run it through Gemini's agent this week. If it saves time but needs double-checking, is it worth it?",
+        "visual_hint": "Hand testing task on laptop with timer",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop task",
+        "image": "https://images.pexels.com/photos/6991874/pexels-photo-6991874.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-10T21:40:14.956Z",
+    "sourceId": "6d6b79feb0c6515181c3424f727c7aef"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "google-s-new-gemini-transcription-models-are-built",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "pubDate": "2026-12-10T19:29:32.000Z",
+    "slides": [
+      "Can Google's Gemini transcribe better than you type?",
+      "Two new models now live inside the Gemini app",
+      "But one only works on specific audio lengths",
+      "Check your plan before uploading long meetings",
+      "Test one real recording today and compare"
+    ],
+    "thread_text": [
+      "1. Gemini vs your typing speed\n\nGoogle's newest AI can turn a voice recording into text. The question is whether it saves you time or creates more work.",
+      "2. Two models, one app\n\nThe Gemini app now offers two transcription options. Each has different strengths depending on what you're recording.",
+      "3. One model has a limit\n\nThe faster model only handles short audio clips. Long meetings need the other model, which may be slower.",
+      "4. Check before you upload\n\nIf you're on a free plan, long recordings might hit a cap. Know your limit before you rely on it for work.",
+      "5. Test it on one real file\n\nTake a recent voice memo and run it through Gemini. Compare the transcript to what you'd have typed. Is it worth switching?"
+    ],
+    "video_script": [
+      "Can Gemini transcribe better than you type?",
+      "Two new models are now inside the Gemini app",
+      "But one only works on short audio clips",
+      "Check your plan before uploading long meetings",
+      "Test one real recording today and compare results"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Gemini vs your typing speed\n\nGoogle's newest AI can turn a voice recording into text. The question is whether it saves you time or creates more work.",
+          "2. Two models, one app\n\nThe Gemini app now offers two transcription options. Each has different strengths depending on what you're recording.",
+          "3. One model has a limit\n\nThe faster model only handles short audio clips. Long meetings need the other model, which may be slower.",
+          "4. Check before you upload\n\nIf you're on a free plan, long recordings might hit a cap. Know your limit before you rely on it for work.",
+          "5. Test it on one real file\n\nTake a recent voice memo and run it through Gemini. Compare the transcript to what you'd have typed. Is it worth switching?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Can Gemini transcribe better than you type?",
+          "Two new models are now inside the Gemini app",
+          "But one only works on short audio clips",
+          "Check your plan before uploading long meetings",
+          "Test one real recording today and compare results"
+        ]
+      },
+      "instagram": {
+        "caption": "Two new transcription models just landed inside the Gemini app — no separate tool needed.\n\nOne handles short clips, the other takes on longer audio but may run slower. ⏱️\n\nFree plans can hit a cap on long recordings, so check your limit before uploading a full meeting.\n\nIf you record interviews or voice memos for work, transcription just moved into the same app you already use. 🎙️\n\nGrab one recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed. 📝\n\nIs it faster than doing it yourself? 🤔"
+      }
+    },
+    "instagram_caption": "Two new transcription models just landed inside the Gemini app — no separate tool needed.\n\nOne handles short clips, the other takes on longer audio but may run slower. ⏱️\n\nFree plans can hit a cap on long recordings, so check your limit before uploading a full meeting.\n\nIf you record interviews or voice memos for work, transcription just moved into the same app you already use. 🎙️\n\nGrab one recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed. 📝\n\nIs it faster than doing it yourself? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Can Gemini transcribe better than you type?",
+        "description": "Two new models inside the Gemini app turn voice recordings into text. Does it save time or create more work?",
+        "visual_hint": "Person typing on laptop vs voice recording",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "voice recording"
+      },
+      {
+        "hook": "Two new models now live in Gemini",
+        "description": "The Gemini app offers two transcription options, each with different strengths for different recording types.",
+        "visual_hint": "Split screen showing two AI models",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "artificial intelligence",
+        "image": "https://images.pexels.com/photos/7688592/pexels-photo-7688592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "One model only handles short audio",
+        "description": "The faster model is limited to short clips. Long meetings require the other model, which may be slower.",
+        "visual_hint": "Audio waveform with a length limit marker",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "audio waveform",
+        "image": "https://images.pexels.com/photos/6892721/pexels-photo-6892721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check your plan before uploading long meetings",
+        "description": "Free plan users might hit a cap on long recordings. Know your limit before relying on it for work.",
+        "visual_hint": "Person checking app plan on phone",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "subscription plan",
+        "image": "https://images.pexels.com/photos/27200468/pexels-photo-27200468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test one real recording today and compare",
+        "description": "Take a recent voice memo, run it through Gemini, and compare the transcript to what you'd have typed.",
+        "visual_hint": "Person comparing transcript on screen",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "voice memo",
+        "image": "https://images.pexels.com/photos/14195566/pexels-photo-14195566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+    "savedAt": "2026-12-10T21:40:00.621Z",
+    "sourceId": "41d8f16c1ccf4bdefa8bca10ab08022e"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "jensen-huang-says-nvidia-will-retain-ownership-of-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "pubDate": "2026-12-10T21:28:16.000Z",
+    "slides": [
+      "Why is Jensen Huang claiming ownership of AI cloud systems?",
+      "Nvidia will retain ownership to curb chip smuggling",
+      "The twist: ownership isn't about hardware, it's leverage",
+      "Buyers now face stricter monitoring of where chips run",
+      "Ask your supplier who really controls your AI stack"
+    ],
+    "thread_text": [
+      "1. Jensen Huang's Ownership Claim\n\nNvidia will keep ownership of AI cloud systems, meaning buyers get compute access but not control over where chips run.",
+      "2. Curbing Chip Smuggling\n\nThe goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+      "3. Leverage, Not Hardware\n\nOwnership here is about contractual control: Nvidia can monitor usage and enforce compliance remotely.",
+      "4. Stricter Monitoring for Buyers\n\nCustomers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+      "5. Who Controls Your Stack?\n\nAsk your supplier: do you own the hardware or just rent access? The answer changes your risk. Check your contract today."
+    ],
+    "video_script": [
+      "Jensen Huang says Nvidia will own AI cloud systems.",
+      "This isn't about hardware—it's about control and leverage.",
+      "Buyers get access, but Nvidia tracks where chips run.",
+      "Stricter monitoring means audits and location checks.",
+      "Ask your supplier: who really controls your AI stack?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Jensen Huang's Ownership Claim\n\nNvidia will keep ownership of AI cloud systems, meaning buyers get compute access but not control over where chips run.",
+          "2. Curbing Chip Smuggling\n\nThe goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+          "3. Leverage, Not Hardware\n\nOwnership here is about contractual control: Nvidia can monitor usage and enforce compliance remotely.",
+          "4. Stricter Monitoring for Buyers\n\nCustomers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+          "5. Who Controls Your Stack?\n\nAsk your supplier: do you own the hardware or just rent access? The answer changes your risk. Check your contract today."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Jensen Huang says Nvidia will own AI cloud systems.",
+          "This isn't about hardware—it's about control and leverage.",
+          "Buyers get access, but Nvidia tracks where chips run.",
+          "Stricter monitoring means audits and location checks.",
+          "Ask your supplier: who really controls your AI stack?"
+        ]
+      },
+      "instagram": {
+        "caption": "Nvidia keeps ownership of the AI cloud systems it sells — buyers get compute access, not control over where the chips actually run.\n\nJensen Huang says the goal is tracking every chip's location to stop illegal exports to restricted regions. 🔍\n\nThe ownership isn't about hardware. It's contractual leverage: Nvidia can monitor usage and enforce compliance remotely, and customers now face audits and real-time location checks.\n\nIf you build on rented compute, this changes your risk. ⚠️\n\nCheck your contract: do you own the hardware, or just access to it? 📄"
+      }
+    },
+    "instagram_caption": "Nvidia keeps ownership of the AI cloud systems it sells — buyers get compute access, not control over where the chips actually run.\n\nJensen Huang says the goal is tracking every chip's location to stop illegal exports to restricted regions. 🔍\n\nThe ownership isn't about hardware. It's contractual leverage: Nvidia can monitor usage and enforce compliance remotely, and customers now face audits and real-time location checks.\n\nIf you build on rented compute, this changes your risk. ⚠️\n\nCheck your contract: do you own the hardware, or just access to it? 📄",
+    "carousel_slides": [
+      {
+        "hook": "Who really controls your AI chips?",
+        "description": "Nvidia retains ownership of AI cloud systems, so buyers get compute access but not control over where chips run.",
+        "visual_hint": "Jensen Huang holding a chip on stage",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "Jensen Huang"
+      },
+      {
+        "hook": "Nvidia's ownership play to stop smuggling",
+        "description": "The goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+        "visual_hint": "World map with highlighted restricted zones",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "world map",
+        "image": "https://images.pexels.com/photos/4406813/pexels-photo-4406813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "It's leverage, not hardware",
+        "description": "Ownership means contractual control: Nvidia can monitor usage and enforce compliance remotely, changing the power dynamic.",
+        "visual_hint": "Handshake over a contract with a chip",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "contract signing",
+        "image": "https://images.pexels.com/photos/8441783/pexels-photo-8441783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Buyers face stricter monitoring and audits",
+        "description": "Customers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+        "visual_hint": "Server room with security cameras",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "server room",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before your next AI deal",
+        "description": "Ask your supplier: do you own the hardware or just rent access? Check your contract today.",
+        "visual_hint": "Person reviewing a contract with a magnifying glass",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "contract review",
+        "image": "https://images.pexels.com/photos/8297657/pexels-photo-8297657.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.738933841028%2C100%2C78.522132317944&amp;w=1200",
+    "savedAt": "2026-12-10T21:39:54.459Z",
+    "sourceId": "a6a7cf0b69cc48ec8dffa8d74a9fc9b6"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "google-s-nano-banana-3-ai-image-generator-can-matc",
     "prompt_version": "1.0.0",
     "status": "published",

@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-is-rolling-out-its-gemini-ai-agent-for-work",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google is rolling out its Gemini AI agent for work",
+  "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "pubDate": "2026-12-09T14:30:00.000Z",
+  "slides": [
+    "Will Gemini's work agent replace your daily tools?",
+    "Google is rolling it out to Workspace users now.",
+    "It acts across apps, not just answering questions.",
+    "Your workflows may need restructuring, not just adoption.",
+    "Pick one recurring task and test it this week."
+  ],
+  "thread_text": [
+    "1. Your tools are on notice\n\nGoogle is rolling out Gemini's work agent to Workspace users right now. That means the apps you open every day may soon be one agent that acts across all of them.",
+    "2. It doesn't just answer\n\nIt operates across apps—moving between tasks, not waiting for a prompt. That shift from Q&A to execution is what changes the game.",
+    "3. Adoption isn't enough\n\nYour workflows were built around separate tools. An agent that spans them will expose every redundant step you've automated around.",
+    "4. Restructure, don't just add\n\nYou may need to redesign how work flows, not just plug Gemini in. The agent will test whether your process makes sense as a whole.",
+    "5. Pick one task this week\n\nTake a recurring task and run it through Gemini's agent. If it saves time but needs double-checking, is it worth it?"
+  ],
+  "video_script": [
+    "Gemini's work agent is rolling out to Workspace users now.",
+    "It acts across your apps, not just answering questions.",
+    "Your workflows may need restructuring, not just adoption.",
+    "Pick one recurring task and test it this week.",
+    "Ask yourself: does it really save time or just shift it?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Your tools are on notice\n\nGoogle is rolling out Gemini's work agent to Workspace users right now. That means the apps you open every day may soon be one agent that acts across all of them.",
+        "2. It doesn't just answer\n\nIt operates across apps—moving between tasks, not waiting for a prompt. That shift from Q&A to execution is what changes the game.",
+        "3. Adoption isn't enough\n\nYour workflows were built around separate tools. An agent that spans them will expose every redundant step you've automated around.",
+        "4. Restructure, don't just add\n\nYou may need to redesign how work flows, not just plug Gemini in. The agent will test whether your process makes sense as a whole.",
+        "5. Pick one task this week\n\nTake a recurring task and run it through Gemini's agent. If it saves time but needs double-checking, is it worth it?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Gemini's work agent is rolling out to Workspace users now.",
+        "It acts across your apps, not just answering questions.",
+        "Your workflows may need restructuring, not just adoption.",
+        "Pick one recurring task and test it this week.",
+        "Ask yourself: does it really save time or just shift it?"
+      ]
+    },
+    "instagram": {
+      "caption": "The apps you open every day are about to become one agent that moves across all of them. 👀\n\nGoogle is rolling out Gemini's work agent to Workspace users now. It doesn't just answer questions — it acts across apps, shifting between tasks on its own.\n\nThat means automation built around separate tools 🧩 may expose every redundant step you've worked around.\n\nIf you publish or create for a living, expect fewer tabs — but also a hard look at whether your process makes sense as a whole. ⚙️\n\nPick one recurring task and run it through the agent this week. If it saves time but needs double-checking, is it actually worth it? 🤔"
+    }
+  },
+  "instagram_caption": "The apps you open every day are about to become one agent that moves across all of them. 👀\n\nGoogle is rolling out Gemini's work agent to Workspace users now. It doesn't just answer questions — it acts across apps, shifting between tasks on its own.\n\nThat means automation built around separate tools 🧩 may expose every redundant step you've worked around.\n\nIf you publish or create for a living, expect fewer tabs — but also a hard look at whether your process makes sense as a whole. ⚙️\n\nPick one recurring task and run it through the agent this week. If it saves time but needs double-checking, is it actually worth it? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Your daily tools are on notice",
+      "description": "Google is rolling out Gemini's work agent to Workspace users now, potentially replacing the apps you open every day.",
+      "visual_hint": "Google Workspace icons fading into single agent",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "Google Workspace"
+    },
+    {
+      "hook": "It doesn't just answer questions",
+      "description": "Gemini's agent operates across apps, moving between tasks without waiting for prompts—a shift from Q&A to execution.",
+      "visual_hint": "Agent moving between app windows seamlessly",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "app interface",
+      "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Adoption alone won't cut it",
+      "description": "Your workflows were built around separate tools; an agent spanning them will expose every redundant step you've automated around.",
+      "visual_hint": "Redundant steps highlighted in workflow diagram",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "workflow diagram",
+      "image": "https://images.pexels.com/photos/9034716/pexels-photo-9034716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Restructure, don't just add",
+      "description": "You may need to redesign how work flows, not just plug Gemini in—the agent will test if your process makes sense as a whole.",
+      "visual_hint": "Person redesigning flowchart on whiteboard",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "whiteboard flowchart",
+      "image": "https://images.pexels.com/photos/7430327/pexels-photo-7430327.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this before you plug in",
+      "description": "Pick one recurring task and run it through Gemini's agent this week. If it saves time but needs double-checking, is it worth it?",
+      "visual_hint": "Hand testing task on laptop with timer",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "laptop task",
+      "image": "https://images.pexels.com/photos/6991874/pexels-photo-6991874.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-10T21:40:14.956Z",
+  "sourceId": "6d6b79feb0c6515181c3424f727c7aef"
+}

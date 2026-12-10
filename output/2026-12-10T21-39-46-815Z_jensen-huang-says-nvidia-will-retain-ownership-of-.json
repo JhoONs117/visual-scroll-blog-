@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "jensen-huang-says-nvidia-will-retain-ownership-of-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "pubDate": "2026-12-10T21:28:16.000Z",
+  "slides": [
+    "Why is Jensen Huang claiming ownership of AI cloud systems?",
+    "Nvidia will retain ownership to curb chip smuggling",
+    "The twist: ownership isn't about hardware, it's leverage",
+    "Buyers now face stricter monitoring of where chips run",
+    "Ask your supplier who really controls your AI stack"
+  ],
+  "thread_text": [
+    "1. Jensen Huang's Ownership Claim\n\nNvidia will keep ownership of AI cloud systems, meaning buyers get compute access but not control over where chips run.",
+    "2. Curbing Chip Smuggling\n\nThe goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+    "3. Leverage, Not Hardware\n\nOwnership here is about contractual control: Nvidia can monitor usage and enforce compliance remotely.",
+    "4. Stricter Monitoring for Buyers\n\nCustomers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+    "5. Who Controls Your Stack?\n\nAsk your supplier: do you own the hardware or just rent access? The answer changes your risk. Check your contract today."
+  ],
+  "video_script": [
+    "Jensen Huang says Nvidia will own AI cloud systems.",
+    "This isn't about hardware—it's about control and leverage.",
+    "Buyers get access, but Nvidia tracks where chips run.",
+    "Stricter monitoring means audits and location checks.",
+    "Ask your supplier: who really controls your AI stack?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Jensen Huang's Ownership Claim\n\nNvidia will keep ownership of AI cloud systems, meaning buyers get compute access but not control over where chips run.",
+        "2. Curbing Chip Smuggling\n\nThe goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+        "3. Leverage, Not Hardware\n\nOwnership here is about contractual control: Nvidia can monitor usage and enforce compliance remotely.",
+        "4. Stricter Monitoring for Buyers\n\nCustomers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+        "5. Who Controls Your Stack?\n\nAsk your supplier: do you own the hardware or just rent access? The answer changes your risk. Check your contract today."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Jensen Huang says Nvidia will own AI cloud systems.",
+        "This isn't about hardware—it's about control and leverage.",
+        "Buyers get access, but Nvidia tracks where chips run.",
+        "Stricter monitoring means audits and location checks.",
+        "Ask your supplier: who really controls your AI stack?"
+      ]
+    },
+    "instagram": {
+      "caption": "Nvidia keeps ownership of the AI cloud systems it sells — buyers get compute access, not control over where the chips actually run.\n\nJensen Huang says the goal is tracking every chip's location to stop illegal exports to restricted regions. 🔍\n\nThe ownership isn't about hardware. It's contractual leverage: Nvidia can monitor usage and enforce compliance remotely, and customers now face audits and real-time location checks.\n\nIf you build on rented compute, this changes your risk. ⚠️\n\nCheck your contract: do you own the hardware, or just access to it? 📄"
+    }
+  },
+  "instagram_caption": "Nvidia keeps ownership of the AI cloud systems it sells — buyers get compute access, not control over where the chips actually run.\n\nJensen Huang says the goal is tracking every chip's location to stop illegal exports to restricted regions. 🔍\n\nThe ownership isn't about hardware. It's contractual leverage: Nvidia can monitor usage and enforce compliance remotely, and customers now face audits and real-time location checks.\n\nIf you build on rented compute, this changes your risk. ⚠️\n\nCheck your contract: do you own the hardware, or just access to it? 📄",
+  "carousel_slides": [
+    {
+      "hook": "Who really controls your AI chips?",
+      "description": "Nvidia retains ownership of AI cloud systems, so buyers get compute access but not control over where chips run.",
+      "visual_hint": "Jensen Huang holding a chip on stage",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "Jensen Huang"
+    },
+    {
+      "hook": "Nvidia's ownership play to stop smuggling",
+      "description": "The goal is to track every chip's location and prevent illegal exports, especially to restricted regions.",
+      "visual_hint": "World map with highlighted restricted zones",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "world map",
+      "image": "https://images.pexels.com/photos/4406813/pexels-photo-4406813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It's leverage, not hardware",
+      "description": "Ownership means contractual control: Nvidia can monitor usage and enforce compliance remotely, changing the power dynamic.",
+      "visual_hint": "Handshake over a contract with a chip",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "contract signing",
+      "image": "https://images.pexels.com/photos/8441783/pexels-photo-8441783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Buyers face stricter monitoring and audits",
+      "description": "Customers now face audits and real-time location checks, adding compliance layers to AI infrastructure deals.",
+      "visual_hint": "Server room with security cameras",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "server room",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this before your next AI deal",
+      "description": "Ask your supplier: do you own the hardware or just rent access? Check your contract today.",
+      "visual_hint": "Person reviewing a contract with a magnifying glass",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "contract review",
+      "image": "https://images.pexels.com/photos/8297657/pexels-photo-8297657.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.738933841028%2C100%2C78.522132317944&amp;w=1200",
+  "savedAt": "2026-12-10T21:39:54.459Z",
+  "sourceId": "a6a7cf0b69cc48ec8dffa8d74a9fc9b6"
+}
