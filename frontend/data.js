@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "openai-says-chatgpt-has-new-interventions-for-conv",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "pubDate": "2026-12-09T23:19:04.000Z",
+    "slides": [
+      "What does OpenAI know about violent conversations that you don't?",
+      "It now applies interventions before some chats reach a crisis",
+      "The system flags risk to others, not just self-harm",
+      "Some users will see altered responses mid-conversation",
+      "Test one sensitive prompt yourself and watch what shifts"
+    ],
+    "thread_text": [
+      "1. What OpenAI Sees That You Don't\n\nOpenAI now applies safety interventions before some chats reach a crisis point, not after. The model can step in mid-conversation, before harm happens.",
+      "2. Beyond Self-Harm Risk\n\nThe system also flags danger to other people, not just the user. That widens what gets caught — and what gets changed.",
+      "3. Answers That Change Mid-Chat\n\nSome users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+      "4. The Intervention Window\n\nThe shift is preventive: OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+      "5. Test It Yourself Today\n\nOpen ChatGPT and try one sensitive prompt. Watch whether the response shifts mid-stream — then ask yourself if you'd have noticed without looking."
+    ],
+    "video_script": [
+      "OpenAI now steps in before some chats hit crisis.",
+      "It flags risk to others, not just self-harm.",
+      "Your answer can change mid-conversation now.",
+      "The intervention happens earlier than you think.",
+      "Test one sensitive prompt and watch what shifts."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. What OpenAI Sees That You Don't\n\nOpenAI now applies safety interventions before some chats reach a crisis point, not after. The model can step in mid-conversation, before harm happens.",
+          "2. Beyond Self-Harm Risk\n\nThe system also flags danger to other people, not just the user. That widens what gets caught — and what gets changed.",
+          "3. Answers That Change Mid-Chat\n\nSome users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+          "4. The Intervention Window\n\nThe shift is preventive: OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+          "5. Test It Yourself Today\n\nOpen ChatGPT and try one sensitive prompt. Watch whether the response shifts mid-stream — then ask yourself if you'd have noticed without looking."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "OpenAI now steps in before some chats hit crisis.",
+          "It flags risk to others, not just self-harm.",
+          "Your answer can change mid-conversation now.",
+          "The intervention happens earlier than you think.",
+          "Test one sensitive prompt and watch what shifts."
+        ]
+      },
+      "instagram": {
+        "caption": "ChatGPT can now step into a conversation before it reaches a crisis point — not after.\n\nThe system flags risk of violence toward other people, not just self-harm. 🚨\n\nSome users will see responses change mid-conversation, while they're still reading. The reply you started may not be the one you finish.\n\nIf you publish content about AI safety, your sources on \"how ChatGPT responds\" can shift between screenshot and publication. 📸\n\nOpen ChatGPT, try one sensitive prompt, and watch whether the answer alters mid-stream. Would you have noticed without looking? 👀"
+      }
+    },
+    "instagram_caption": "ChatGPT can now step into a conversation before it reaches a crisis point — not after.\n\nThe system flags risk of violence toward other people, not just self-harm. 🚨\n\nSome users will see responses change mid-conversation, while they're still reading. The reply you started may not be the one you finish.\n\nIf you publish content about AI safety, your sources on \"how ChatGPT responds\" can shift between screenshot and publication. 📸\n\nOpen ChatGPT, try one sensitive prompt, and watch whether the answer alters mid-stream. Would you have noticed without looking? 👀",
+    "carousel_slides": [
+      {
+        "hook": "What OpenAI Sees That You Don't",
+        "description": "OpenAI applies interventions before conversations reach a crisis, not after. The model can step in mid-chat to prevent harm.",
+        "visual_hint": "Abstract digital eye scanning conversation",
+        "layout_type": "hero",
+        "icon": "waves",
+        "image_query": "server room"
+      },
+      {
+        "hook": "Beyond Self-Harm Risk",
+        "description": "The system flags danger to other people, not just the user. This widens what gets caught—and what gets altered.",
+        "visual_hint": "Two people arguing with warning symbol",
+        "layout_type": "right-focus",
+        "icon": "heart",
+        "image_query": "crowd protest",
+        "image": "https://images.pexels.com/photos/8343533/pexels-photo-8343533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Answers That Change Mid-Chat",
+        "description": "Some users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+        "visual_hint": "Chat bubble shifting and transforming",
+        "layout_type": "sensor-zoom",
+        "icon": "vibration",
+        "image_query": "text message screen",
+        "image": "https://images.pexels.com/photos/9898392/pexels-photo-9898392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The Intervention Window Is Timing",
+        "description": "OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "visual_hint": "Clock with hand hovering over button",
+        "image_query": "alarm clock",
+        "image": "https://images.pexels.com/photos/37808313/pexels-photo-37808313.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save This and Test It Yourself",
+        "description": "Open ChatGPT and try one sensitive prompt. Watch if the response shifts mid-stream—then ask if you'd have noticed.",
+        "visual_hint": "Person typing on phone with magnifying glass",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "smartphone typing",
+        "image": "https://images.pexels.com/photos/40382716/pexels-photo-40382716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+    "savedAt": "2026-12-11T11:16:08.180Z",
+    "sourceId": "0f99115488d4b6bbca74ff232332c93a"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "google-is-rolling-out-its-gemini-ai-agent-for-work",
     "prompt_version": "1.0.0",
     "status": "published",

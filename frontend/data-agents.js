@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "openai-says-chatgpt-has-new-interventions-for-conv",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "pubDate": "2026-12-09T23:19:04.000Z",
+      "slides": [
+        "What does OpenAI know about violent conversations that you don't?",
+        "It now applies interventions before some chats reach a crisis",
+        "The system flags risk to others, not just self-harm",
+        "Some users will see altered responses mid-conversation",
+        "Test one sensitive prompt yourself and watch what shifts"
+      ],
+      "thread_text": [
+        "1. What OpenAI Sees That You Don't\n\nOpenAI now applies safety interventions before some chats reach a crisis point, not after. The model can step in mid-conversation, before harm happens.",
+        "2. Beyond Self-Harm Risk\n\nThe system also flags danger to other people, not just the user. That widens what gets caught — and what gets changed.",
+        "3. Answers That Change Mid-Chat\n\nSome users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+        "4. The Intervention Window\n\nThe shift is preventive: OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+        "5. Test It Yourself Today\n\nOpen ChatGPT and try one sensitive prompt. Watch whether the response shifts mid-stream — then ask yourself if you'd have noticed without looking."
+      ],
+      "video_script": [
+        "OpenAI now steps in before some chats hit crisis.",
+        "It flags risk to others, not just self-harm.",
+        "Your answer can change mid-conversation now.",
+        "The intervention happens earlier than you think.",
+        "Test one sensitive prompt and watch what shifts."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. What OpenAI Sees That You Don't\n\nOpenAI now applies safety interventions before some chats reach a crisis point, not after. The model can step in mid-conversation, before harm happens.",
+            "2. Beyond Self-Harm Risk\n\nThe system also flags danger to other people, not just the user. That widens what gets caught — and what gets changed.",
+            "3. Answers That Change Mid-Chat\n\nSome users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+            "4. The Intervention Window\n\nThe shift is preventive: OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+            "5. Test It Yourself Today\n\nOpen ChatGPT and try one sensitive prompt. Watch whether the response shifts mid-stream — then ask yourself if you'd have noticed without looking."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "OpenAI now steps in before some chats hit crisis.",
+            "It flags risk to others, not just self-harm.",
+            "Your answer can change mid-conversation now.",
+            "The intervention happens earlier than you think.",
+            "Test one sensitive prompt and watch what shifts."
+          ]
+        },
+        "instagram": {
+          "caption": "ChatGPT can now step into a conversation before it reaches a crisis point — not after.\n\nThe system flags risk of violence toward other people, not just self-harm. 🚨\n\nSome users will see responses change mid-conversation, while they're still reading. The reply you started may not be the one you finish.\n\nIf you publish content about AI safety, your sources on \"how ChatGPT responds\" can shift between screenshot and publication. 📸\n\nOpen ChatGPT, try one sensitive prompt, and watch whether the answer alters mid-stream. Would you have noticed without looking? 👀"
+        }
+      },
+      "instagram_caption": "ChatGPT can now step into a conversation before it reaches a crisis point — not after.\n\nThe system flags risk of violence toward other people, not just self-harm. 🚨\n\nSome users will see responses change mid-conversation, while they're still reading. The reply you started may not be the one you finish.\n\nIf you publish content about AI safety, your sources on \"how ChatGPT responds\" can shift between screenshot and publication. 📸\n\nOpen ChatGPT, try one sensitive prompt, and watch whether the answer alters mid-stream. Would you have noticed without looking? 👀",
+      "carousel_slides": [
+        {
+          "hook": "What OpenAI Sees That You Don't",
+          "description": "OpenAI applies interventions before conversations reach a crisis, not after. The model can step in mid-chat to prevent harm.",
+          "visual_hint": "Abstract digital eye scanning conversation",
+          "layout_type": "hero",
+          "icon": "waves",
+          "image_query": "server room"
+        },
+        {
+          "hook": "Beyond Self-Harm Risk",
+          "description": "The system flags danger to other people, not just the user. This widens what gets caught—and what gets altered.",
+          "visual_hint": "Two people arguing with warning symbol",
+          "layout_type": "right-focus",
+          "icon": "heart",
+          "image_query": "crowd protest",
+          "image": "https://images.pexels.com/photos/8343533/pexels-photo-8343533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Answers That Change Mid-Chat",
+          "description": "Some users will see altered responses while the conversation is still going. The reply you started reading may not be the one you finish.",
+          "visual_hint": "Chat bubble shifting and transforming",
+          "layout_type": "sensor-zoom",
+          "icon": "vibration",
+          "image_query": "text message screen",
+          "image": "https://images.pexels.com/photos/9898392/pexels-photo-9898392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The Intervention Window Is Timing",
+          "description": "OpenAI acts earlier, when signals appear, rather than waiting for a documented emergency. Timing is the whole point.",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "visual_hint": "Clock with hand hovering over button",
+          "image_query": "alarm clock",
+          "image": "https://images.pexels.com/photos/37808313/pexels-photo-37808313.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save This and Test It Yourself",
+          "description": "Open ChatGPT and try one sensitive prompt. Watch if the response shifts mid-stream—then ask if you'd have noticed.",
+          "visual_hint": "Person typing on phone with magnifying glass",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "smartphone typing",
+          "image": "https://images.pexels.com/photos/40382716/pexels-photo-40382716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "savedAt": "2026-12-11T11:16:08.180Z",
+      "sourceId": "0f99115488d4b6bbca74ff232332c93a"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "google-is-rolling-out-its-gemini-ai-agent-for-work",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -224756,6 +224860,339 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "pasta-con-aglio-nero-calamaretti-e-patate",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Pasta con aglio nero, calamaretti e patate",
+      "link": "https://ricette.giallozafferano.it/Pasta-con-aglio-nero-calamaretti-e-patate.html",
+      "pubDate": "Thu, 10 Dec 2026 10:51:00 +0100",
+      "content": "Pasta con aglio nero, calamaretti e patate Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X SPECIALE Pasta italiana: sapore unico in collaborazione con BENESSERE Primi piatti Pasta Contenuto Sponsorizzato Pasta con aglio nero, calamaretti e patate /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 462 Calorie per porzione Energia Kcal 462 Carboidrati g 76 &nbsp;&nbsp;di cui zuccheri g 2,7 Proteine g 22,2 Grassi g 7,2 &nbsp;&nbsp;di cui saturi g 1,2 Fibre g 4,1 Colesterolo mg 145,6 Sodio mg 135,4 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Senza lattosio Dieta Mediterranea Difficoltà: Facile Preparazione: 30 min Cottura: 45 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta con aglio nero, calamaretti e patate è un primo piatto di mare originale, ideale per chi desidera uscire dai soliti schemi e sperimentare nuovi abbinamenti in cucina. Gli spaghetti quadrati, corposi e dalla consistenza tenace, accolgono un condimento stuzzicante e aromatico a base di aglio nero . Ma di cosa si tratta? L'aglio nero si ottiene da un particolare processo di maturazione dell'aglio tradizionale, a temperatura e umidità controllate, che conferisce agli spicchi il caratteristico colore scuro, una consistenza morbida e un sapore delicato. A bilanciare il gusto intenso del condimento ci pensano i calamaretti spillo, saltati velocemente in padella per preservarne la tenerezza e il delicato sapore di mare. Completa il piatto una vellutata crema di patate che fa da fondo, regalando all'assaggio una consistenza cremosa e avvolgente . Raffinata nella presentazione ma semplice da realizzare , la pasta con aglio nero, calamaretti e patate è la ricetta perfetta per sorprendere gli ospiti con un primo piatto di pesce diverso dal solito! Se amate le ricette di pasta con il pesce provate anche: Gnocchetti al nero di seppia con ragù di seppie Pasta e patate di mare Pasta con calamaretti e pesto di spinacino Tagliatelle con calamari e pomodorini Pasta with Black Garlic, Baby Squid and Potatoes INGREDIENTI 462 Calorie per porzione Spaghetti Quadrati 320 g Aglio nero 50 g Calamaretti spillo da pulire 250 g Patate 230 g Prezzemolo q.b. Olio extravergine d'oliva 20 g Pepe nero q.b. Sale fino q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta con aglio nero, calamaretti e patate Per preparare la pasta con aglio nero, calamaretti e patate, per prima cosa sbucciate le patate 1 e tagliatele a cubetti piccoli 2 . In un pentolino scaldate un giro d’olio extravergine d’oliva 3 . Aggiungete le patate 4 , regolate di sale e pepe 5 e lasciate insaporire per qualche istante, poi versate 2-3 mestoli di acqua calda 6 . Lasciate cuocere per circa 20-25 minuti a fuoco medio, fino a quando le patate saranno morbide 7 . Nel frattempo occupatevi della pulizia dei calamaretti: eliminate le interiora e il becco 8 , sciacquateli accuratamente sotto l’acqua corrente e trasferiteli in un colino per eliminare l’acqua in eccesso. Sfogliate il prezzemolo, tritate finemente le foglie e mettete i gambi in una padella con un giro d’olio extravergine d’oliva 9 . Scaldate bene la padella, unite i calamaretti 10 e regolate di sale e pepe 11 . Cuocete a fuoco vivace per circa 2-3 minuti 12 . Prelevate i calamaretti con una schiumarola, eliminate i gambi del prezzemolo e teneteli da parte 13 . Nella stessa padella, senza eliminare il fondo di cottura, aggiungete gli spicchi di aglio nero 14 e un mestolo di acqua calda 15 . Lasciate cuocere a fuoco medio per circa 8-10 minuti. Trasferite l’aglio nero insieme al suo fondo di cottura in un boccale e frullate con un mixer a immersione fino a ottenere una crema liscia e omogenea 16 . Intanto cuocete gli spaghetti in abbondante acqua bollente salata 17 . Riprendete le patate ormai cotte e frullatele con un mixer a immersione fino a ottenere una crema vellutata 18 , quindi tenetela da parte. Versate la crema di aglio nero nella padella 19 , scolate gli spaghetti 2-3 minuti prima del termine della cottura 20 e trasferiteli direttamente nel condimento 21 . Aggiungete un mestolo di acqua di cottura 22 e mantecate fino a quando gli spaghetti saranno cotti e ben avvolti dalla crema. Unite i calamaretti tenuti da parte e mescolate delicatamente 23 , quindi profumate con il prezzemolo tritato 24 . Passate all’impiattamento: distribuite la crema di patate sul fondo del piatto 25 , adagiatevi sopra un nido di spaghetti e completate con i calamaretti e il loro condimento 26 . La vostra pasta con aglio nero, calamaretti e patate è pronta per essere servita 27 ! Conservazione Consigliamo di consumare subito la pasta con aglio nero, calamaretti e patate. Conservazione Se desiderate ottenere una crema di patate ancora più vellutata, aggiungete poca acqua calda mentre frullate, fino a raggiungere la consistenza desiderata. Evitate di prolungare la cottura dei calamaretti per mantenerli teneri. Per questa ricetta, ti consigliamo di provare gli Spaghetti grossi QUADRATI n° 221 Rummo Pasta Rummo, eccezionale tenuta alla cottura. Grazie alla qualità delle semole utilizzate, alla cura dei maestri pastai e al Metodo Lenta Lavorazione®, la pasta Rummo è la prima certificata per la tenuta alla cottura. Gli oltre 175 anni di esperienza e la trafilatura al bronzo rendono Pasta Rummo eccezionale. Scopri di più Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Patate Pasta Olio di oliva Prezzemolo Aglio nero Scopri tutto sugli ingredienti Presente in: Primi piatti di pesce STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Pasta con calamaretti e pesto di spinacino 5.0 La pasta con calamaretti e pesto di spinacino è un primo piatto semplice e gustoso, pronto in 30 minuti. Un'idea fresca e saporita con pinoli&hellip; Vai alla ricetta Primi piatti Spaghetti all'aglio fermentato e bottarga 2 4.4 Spaghetti all'aglio fermentato e bottarga: un primo piatto che vi conquisterà col gusto insolito dell'aglio nero, arricchito con limone e peperoncino! Vai alla ricetta Primi piatti Pasta e patate di mare 3 4.9 Scopri la ricetta della pasta e patate di mare, un primo piatto cremoso e saporito che unisce la tradizione napoletana al gusto dei frutti di mare. Vai alla ricetta Secondi piatti Seppie in nero 31 4.3 Le seppie in nero sono un secondo piatto di pesce molto saporito tipico della cucina veneziana. Vai alla ricetta Primi piatti Pasta con triglie, capperi e aglio nero 5.0 La pasta con triglie, capperi e aglio nero è un primo piatto di pesce sfizioso e saporito, per un menù mediterraneo diverso dal solito! Qui la ricetta Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizza",
+      "slides": [
+        "Pasta cremosa con aglio nero e calamaretti",
+        "Spaghetti quadrati, aglio nero, calamaretti spillo, patate",
+        "Calamaretti saltati veloci in padella con olio",
+        "Manteca spaghetti nella crema di aglio nero",
+        "Crema di patate sul fondo, nido sopra"
+      ],
+      "instagram_caption": "L'aglio nero trasforma un piatto semplice in pura alchimia. 🖤\nHo saltato i calamaretti in padella con olio bollente, giusto il tempo di farli rimanere teneri, poi ho mantecato gli spaghetti quadrati nella crema di aglio nero e li ho adagiati sul letto di patate vellutate.\nOgni forchettata è dolce, intensa, marina.\nSalva questo post per la prossima cena speciale ✨",
+      "formats": {
+        "instagram": {
+          "caption": "L'aglio nero trasforma un piatto semplice in pura alchimia. 🖤\nHo saltato i calamaretti in padella con olio bollente, giusto il tempo di farli rimanere teneri, poi ho mantecato gli spaghetti quadrati nella crema di aglio nero e li ho adagiati sul letto di patate vellutate.\nOgni forchettata è dolce, intensa, marina.\nSalva questo post per la prossima cena speciale ✨"
+        },
+        "tiktok": {
+          "script": [
+            "Prendo l'aglio nero e lo schiaccio per la crema",
+            "Spaghetti quadrati, calamaretti spillo e patate a tocchetti",
+            "Salto i calamaretti veloci in padella con olio",
+            "Manteco gli spaghetti nella crema di aglio nero",
+            "Crema di patate sul fondo, nido sopra e via"
+          ]
+        },
+        "x": {
+          "thread": [
+            "L'aglio nero cambia tutto: dolce, morbido, quasi caramellato. Con i calamaretti e le patate? Un piatto che ti resta in testa 🍝",
+            "Spaghetti quadrati, aglio nero, calamaretti spillo e patate. Ingredienti semplici, ma il risultato è da ristorante.",
+            "I calamaretti saltati veloci in padella con olio: pochi minuti, fuoco vivo. Devono restare teneri, non gommosi.",
+            "Manteca gli spaghetti nella crema di aglio nero: qui nasce la magia. Cremoso, avvolgente, senza panna.",
+            "Crema di patate sul fondo, nido di spaghetti sopra. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Prendo l'aglio nero e lo schiaccio per la crema",
+        "Spaghetti quadrati, calamaretti spillo e patate a tocchetti",
+        "Salto i calamaretti veloci in padella con olio",
+        "Manteco gli spaghetti nella crema di aglio nero",
+        "Crema di patate sul fondo, nido sopra e via"
+      ],
+      "thread_text": [
+        "L'aglio nero cambia tutto: dolce, morbido, quasi caramellato. Con i calamaretti e le patate? Un piatto che ti resta in testa 🍝",
+        "Spaghetti quadrati, aglio nero, calamaretti spillo e patate. Ingredienti semplici, ma il risultato è da ristorante.",
+        "I calamaretti saltati veloci in padella con olio: pochi minuti, fuoco vivo. Devono restare teneri, non gommosi.",
+        "Manteca gli spaghetti nella crema di aglio nero: qui nasce la magia. Cremoso, avvolgente, senza panna.",
+        "Crema di patate sul fondo, nido di spaghetti sopra. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Pasta cremosa con aglio nero e calamaretti",
+          "description": "Un primo piatto dai sapori intensi e avvolgenti, dove la cremosità incontra il mare.",
+          "visual_hint": "pasta cremosa con calamaretti",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory seafood pasta"
+        },
+        {
+          "hook": "Spaghetti quadrati, aglio nero, calamaretti spillo, patate",
+          "description": "Ingredienti semplici e ricercati: aglio nero dal gusto dolce, calamaretti spillo e patate per una crema vellutata.",
+          "visual_hint": "ingredienti freschi sul tavolo",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory pasta ingredients",
+          "image": "https://images.pexels.com/photos/4038950/pexels-photo-4038950.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Calamaretti saltati veloci in padella con olio",
+          "description": "La chiave è la velocità: un salto veloce in padella con olio per mantenere la tenerezza dei calamaretti.",
+          "visual_hint": "calamaretti in padella",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory sauteed calamari",
+          "image": "https://images.pexels.com/photos/17321123/pexels-photo-17321123.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Manteca spaghetti nella crema di aglio nero",
+          "description": "Mantecare gli spaghetti nella crema di aglio nero per un legame perfetto e un sapore avvolgente.",
+          "visual_hint": "spaghetti mantecati in padella",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory pasta tossing",
+          "image": "https://images.pexels.com/photos/37406904/pexels-photo-37406904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Crema di patate sul fondo, nido sopra",
+          "description": "Impiattare con la crema di patate sul fondo e il nido di spaghetti sopra: un tocco da chef per un effetto scenografico.",
+          "visual_hint": "piatto impiattato con crema",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory pasta nest",
+          "image": "https://images.pexels.com/photos/7047763/pexels-photo-7047763.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "pasta",
+      "signature_ingredients": [
+        "aglio nero",
+        "calamaretti",
+        "patate"
+      ],
+      "image": "https://www.giallozafferano.it/images/368-36891/Pasta-con-aglio-nero-calamaretti-e-patate_1200x800_wm.jpg",
+      "savedAt": "2026-12-11T11:23:03.106Z",
+      "sourceId": "9bdcd8bce92887d7cad8fe2b133f5c27"
+    },
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "risotto-alla-zucca-con-caciocavallo",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Risotto alla zucca con caciocavallo",
+      "link": "https://ricette.giallozafferano.it/Risotto-alla-zucca-con-caciocavallo.html",
+      "pubDate": "Thu, 10 Dec 2026 12:34:00 +0100",
+      "content": "Risotto cremoso alla zucca con caciocavallo Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X SPECIALE Mozzarella e burrata: la tradizione pugliese in tavola in collaborazione con Primi piatti Riso e Cereali Contenuto Sponsorizzato Risotto alla zucca con caciocavallo /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 494,8 Calorie per porzione Energia Kcal 494,8 Carboidrati g 74,3 &nbsp;&nbsp;di cui zuccheri g 3,5 Proteine g 13,7 Grassi g 15,8 &nbsp;&nbsp;di cui saturi g 6,1 Fibre g 4 Colesterolo mg 19 Sodio mg 342,4 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Light Senza glutine Vegetariano Dieta Mediterranea Difficoltà: Facile Preparazione: 20 min Cottura: 30 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La zucca , dolce e delicata, in questa ricetta incontra il gusto intenso del caciocavallo di Grotta per dare vita a un risotto cremoso e vellutato. Il risotto alla zucca con caciocavallo è arricchito con porri, salvia e rosmarino e viene mantecato con questo tipico formaggio stagionato grattugiato e olio extravergine d’oliva, che dona una consistenza avvolgente senza bisogno di aggiungere burro. Le scaglie di caciocavallo in superficie rendono ogni boccone ancora più saporito, per un primo piatto autunnale dal carattere deciso. Un’ottima alternativa al classico risotto di zucca realizzata con pochi ingredienti di qualità che si abbinano alla perfezione, valorizzandosi a vicenda. Scoprite come preparare passo passo il risotto alla zucca con caciocavallo e non perdetevi altre sfiziose varianti: Risotto con zucca e salsiccia Risotto con crema di zucca e pecorino Risotto cremoso alla zucca e quartirolo Risotto zucca e gorgonzola Pumpkin Risotto with Caciocavallo INGREDIENTI 494,8 Calorie per porzione Riso Carnaroli 320 g Caciocavallo di Grotta 110 g Zucca delica (da pulire) 320 g Porri (da pulire) 100 g Brodo vegetale 1 l Salvia 2 foglie Rosmarino 2 rametti Olio extravergine d'oliva q.b. Sale fino q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare il Risotto alla zucca con caciocavallo Per preparare il risotto alla zucca con caciocavallo, per prima cosa realizzate il brodo vegetale e tenetelo in caldo. Pulite la zucca e tagliate 250 g di polpa a cubetti 1 , poi affettate il porro a rondelle sottili 2 e tritate le erbe aromatiche 3 . Versate la zucca 4 e il porro in una padella con un filo d’olio 5 , poi salate 6 . Aggiungete il trito di erbe aromatiche, avendo cura di tenerne un po’ da parte per l’impiattamento 7 , e cuocete a fuoco medio-alto per una decina di minuti, bagnando con un mestolo di brodo quando necessario, per evitare che il porro si bruci 8 . Una volta cotta, tenete la zucca da parte 9 . Ora versate il riso in una casseruola 10 e tostatelo mescolando spesso fino a quando i chicchi saranno caldi al tatto 11 . Portate il riso a cottura bagnandolo con un mestolo di brodo caldo alla volta, aspettando sempre che venga assorbito prima di aggiungerne ancora 12 ; ci vorranno circa 15-18 minuti. Nel frattempo dividete il caciocavallo a metà 13 e rimuovete la buccia con un pelapatate 14 , poi grattugiatene 100 g 15 . Infine ricavate delle scaglie dal caciocavallo rimanente, sempre con l’aiuto del pelapatate 16 . Un paio di minuti prima che il riso sia a cottura, unite la zucca 17 e mescolate bene 18 . Una volta che il risotto è pronto, spegnete il fuoco e mantecate con il caciocavallo grattugiato 19 e un cucchiaio di olio 20 . Amalgamate bene il tutto 21 , poi impiattate. Completate i piatti con le scaglie di caciocavallo 22 e le erbe aromatiche tenute da parte 23 . Il vostro risotto alla zucca con caciocavallo è pronto per essere servito 24 ! Conservazione Si consiglia di consumare subito il risotto alla zucca con caciocavallo. Assaggiate la burrata migliore del mondo. È Deliziosa. Le burrate e le mozzarelle Deliziosa sono realizzata a mano da mastri casari esperti che, ogni giorno, selezionano e utilizzano esclusivamente il migliore latte del territorio. Chi sceglie le eccellenze Deliziosa sceglie di portare in tavola tutto il gusto della tradizione pugliese. Scopri di più Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salvia Zucca Caciocavallo Olio di oliva Rosmarino Scopri tutto sugli ingredienti Presente in: Primi piatti sfiziosi , Ricette sfiziose STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Risotto alla zucca 471 4.2 Il risotto alla zucca è uno dei piatti tradizionali, tipico del Nord Italia. È una ricetta semplice da preparare a casa: cremoso e molto gustoso! Vai alla ricetta Primi piatti Risotto speck, radicchio e caciocavallo 55 4.4 Il risotto speck, radicchio e caciocavallo è un ottimo primo piatto che vede l'abbinamento di ingredienti saporiti: carne, verdura e formaggio. Vai alla ricetta Primi piatti Risotto con zucca e salsiccia 26 4.5 Il risotto con zucca e salsiccia è un primo piatto saporito, ricco e sostanzioso, perfetto per i menù della stagione autunnale. Vai alla ricetta Primi piatti Risotto cremoso alla zucca e quartirolo 4.4 Il risotto cremoso alla zucca e quartirolo è un primo piatto dal sapore avvolgente arricchito con burro acido e croccanti semi di zucca! Qui&hellip; Vai alla ricetta Primi piatti Risotto zucca e speck 10 4.3 Il risotto zucca e speck è un primo piatto semplice e cremoso, che conquisterà tutti con il suo gusto ben bilanciato: scopri dosi, ricetta e consigli! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Risotto cremoso alla zucca con caciocavallo",
+        "Riso, zucca, caciocavallo, porri e salvia",
+        "Tosta il riso e aggiungi brodo poco alla volta",
+        "Manteca con caciocavallo grattugiato e olio",
+        "Completa con scaglie di caciocavallo ed erbe"
+      ],
+      "instagram_caption": "La zucca incontra il caciocavallo e nasce un abbraccio cremoso che sa di autunno. 🍂\nTosto il riso con i porri, sfumo con il brodo poco alla volta e lascio che la zucca si sciolga in un risotto avvolgente. A fine cottura manteco con caciocavallo grattugiato e un filo d'olio: la cremosità è assicurata.\nChiudo con scaglie di caciocavallo e salvia croccante per un contrasto che conquista al primo assaggio. 🧀\nSalva la ricetta e provala questo weekend! 🎃",
+      "formats": {
+        "instagram": {
+          "caption": "La zucca incontra il caciocavallo e nasce un abbraccio cremoso che sa di autunno. 🍂\nTosto il riso con i porri, sfumo con il brodo poco alla volta e lascio che la zucca si sciolga in un risotto avvolgente. A fine cottura manteco con caciocavallo grattugiato e un filo d'olio: la cremosità è assicurata.\nChiudo con scaglie di caciocavallo e salvia croccante per un contrasto che conquista al primo assaggio. 🧀\nSalva la ricetta e provala questo weekend! 🎃"
+        },
+        "tiktok": {
+          "script": [
+            "Risotto alla zucca cremoso, ci metto il caciocavallo!",
+            "Prendo riso, zucca, porri e salvia fresca.",
+            "Tosto il riso e verso brodo poco alla volta.",
+            "Manteco con caciocavallo grattugiato e un filo d'olio.",
+            "Completo con scaglie di caciocavallo ed erbe fresche."
+          ]
+        },
+        "x": {
+          "thread": [
+            "La zucca non è solo vellutata. Con il caciocavallo diventa un risotto che sa di autunno ma profuma di festa. Cremoso, filante, con croste di sapore. Fidati, dopo il primo cucchiaio non torni indietro.",
+            "Ti servono: riso carnaroli, zucca dolce, caciocavallo stagionato, porri e salvia. Niente burro? L'olio buono farà il suo lavoro. E il caciocavallo farà il resto: mantecatura da urlo.",
+            "Tosta il riso a secco finché i chicchi scricchiolano. Poi brodo caldo, poco alla volta, mescolando. La zucca? Aggiungila a cubetti metà cottura: si sfalda e diventa crema. Il porro trifolato prima, per dolcezza.",
+            "A fine cottura, fuoco spento: manteca con caciocavallo grattugiato e un filo d'olio crudo. Mescola energico, copri un minuto. Il riso deve essere all'onda: cremoso, non liquido. Sentirai il profumo della salvia fritta per guarnire.",
+            "Trucco: scaglie di caciocavallo a crudo e salvia croccante sopra. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Risotto alla zucca cremoso, ci metto il caciocavallo!",
+        "Prendo riso, zucca, porri e salvia fresca.",
+        "Tosto il riso e verso brodo poco alla volta.",
+        "Manteco con caciocavallo grattugiato e un filo d'olio.",
+        "Completo con scaglie di caciocavallo ed erbe fresche."
+      ],
+      "thread_text": [
+        "La zucca non è solo vellutata. Con il caciocavallo diventa un risotto che sa di autunno ma profuma di festa. Cremoso, filante, con croste di sapore. Fidati, dopo il primo cucchiaio non torni indietro.",
+        "Ti servono: riso carnaroli, zucca dolce, caciocavallo stagionato, porri e salvia. Niente burro? L'olio buono farà il suo lavoro. E il caciocavallo farà il resto: mantecatura da urlo.",
+        "Tosta il riso a secco finché i chicchi scricchiolano. Poi brodo caldo, poco alla volta, mescolando. La zucca? Aggiungila a cubetti metà cottura: si sfalda e diventa crema. Il porro trifolato prima, per dolcezza.",
+        "A fine cottura, fuoco spento: manteca con caciocavallo grattugiato e un filo d'olio crudo. Mescola energico, copri un minuto. Il riso deve essere all'onda: cremoso, non liquido. Sentirai il profumo della salvia fritta per guarnire.",
+        "Trucco: scaglie di caciocavallo a crudo e salvia croccante sopra. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Risotto alla zucca con caciocavallo",
+          "description": "Un risotto cremoso e avvolgente, dove la dolcezza della zucca incontra il sapore deciso del caciocavallo.",
+          "visual_hint": "risotto cremoso alla zucca",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory pumpkin risotto"
+        },
+        {
+          "hook": "Ingredienti: riso, zucca, caciocavallo",
+          "description": "La semplicità di pochi ingredienti scelti con cura: riso, zucca, caciocavallo, porri e salvia.",
+          "visual_hint": "ingredienti freschi sul tavolo",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory risotto ingredients",
+          "image": "https://images.pexels.com/photos/34110276/pexels-photo-34110276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Tosta il riso e sfuma con brodo",
+          "description": "Il segreto è tostare il riso e aggiungere brodo poco alla volta per una cremosità perfetta.",
+          "visual_hint": "riso tostato in pentola",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory risotto toasting",
+          "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Manteca con caciocavallo e olio",
+          "description": "La mantecatura finale con caciocavallo grattugiato e un filo d'olio rende il risotto vellutato.",
+          "visual_hint": "mantecatura risotto cremoso",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory risotto mantecatura",
+          "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Completa con scaglie e erbe",
+          "description": "Servi con scaglie di caciocavallo ed erbe fresche per un piatto elegante e profumato.",
+          "visual_hint": "risotto impiattato con scaglie",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory pumpkin risotto plated",
+          "image": "https://images.pexels.com/photos/37121084/pexels-photo-37121084.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "vegetable",
+      "signature_ingredients": [
+        "zucca",
+        "caciocavallo",
+        "riso"
+      ],
+      "image": "https://www.giallozafferano.it/images/368-36844/Risotto-alla-zucca-con-caciocavallo_1200x800_wm.jpg",
+      "savedAt": "2026-12-11T11:22:53.587Z",
+      "sourceId": "c29ccd4e008557a34ce2bf868d0608f3"
+    },
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "pasta-al-forno-di-natale",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Pasta al forno di Natale",
+      "link": "https://ricette.giallozafferano.it/Pasta-al-forno-di-Natale.html",
+      "pubDate": "Thu, 10 Dec 2026 14:53:00 +0100",
+      "content": "Pasta al forno di Natale con salmone affumicato Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Primi piatti Pasta Pasta al forno di Natale /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti 1076,5 Calorie per porzione Energia Kcal 1076,5 Carboidrati g 92 &nbsp;&nbsp;di cui zuccheri g 15,4 Proteine g 51,6 Grassi g 55,1 &nbsp;&nbsp;di cui saturi g 31,9 Fibre g 3,3 Colesterolo mg 139,8 Sodio mg 1140 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Difficoltà: Facile Preparazione: 20 min Cottura: 40 min Dosi per: 4 persone Costo: Medio Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il salmone affumicato , ingrediente immancabile sulla tavola delle feste, diventa protagonista della pasta al forno di Natale , un primo piatto cremoso e filante, ideale da servire per il cenone della Vigilia . Una variante della classica pasta al forno bianca , arricchita con una gustosa besciamella al caprino dalla consistenza avvolgente e vellutata. I rigatoni, grazie alla loro forma e alla superficie rigata, raccolgono bene il condimento, mentre la scamorza assicura un cuore morbido e filante, nascosto sotto alla crosticina dorata che si forma durante la gratinatura finale. Portate la pasta al forno di Natale in tavola ancora calda e fumante: un'alternativa alle tradizionali l asagne al salmone per condividere con i vostri ospiti tutto il piacere di un primo piatto irresistibile, perfetto per i momenti speciali. Scoprite altre appetitose ricette di pasta con il salmone affumicato: Farfalle al salmone affumicato Pennette con salmone e vodka Penne con salmone affumicato e cicoria scottata Scopri anche Farfalle al salmone affumicato Pasta al forno Pasta al salmone Sfoglia tutte INGREDIENTI 1076,5 Calorie per porzione Rigatoni 320 g Salmone affumicato 250 g Scamorza (provola) 70 g Parmigiano Reggiano DOP 30 g Prezzemolo q.b. Olio extravergine d'oliva q.b. Per la besciamella al caprino Latte intero 1 l Caprino 250 g Farina 00 100 g Burro 100 g Noce moscata q.b. Sale fino q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta al forno di Natale Per preparare la pasta al forno di Natale, iniziate dalla besciamella: sciogliete il burro in un pentolino 1 e scaldate il latte a parte, senza arrivare a bollore. Quando il burro sarà sciolto, aggiungete la farina 2 e mescolate con un cucchiaio di legno per un paio di minuti 3 , così da formare il roux. A questo punto versate il latte caldo in più volte 4 amalgamando il composto con la frusta, poi insaporite con sale 5 e noce moscata 6 . Lasciate addensare la besciamella a fuoco medio per circa 5 minuti, mescolando costantemente 7 . Una volta raggiunta la consistenza desiderata, spegnete il fuoco e lasciate intiepidire, poi unite il caprino 8 e mescolate per incorporarlo 9 . Trasferite la besciamella in una ciotola capiente e mettete sul fuoco una pentola con l’acqua per cuocere la pasta. Intanto tagliate a pezzettini il salmone affumicato 10 e la scamorza 11 , poi tritate il prezzemolo 12 . Cuocete i rigatoni nell’acqua bollente salata 13 . Scolate la pasta 4-5 minuti prima rispetto al tempo indicato sulla confezione e trasferitela nella ciotola con la besciamella 14 , poi aggiungete il salmone affumicato 15 . Unite anche il prezzemolo 16 e quasi tutta la scamorza 17 , quindi amalgamate bene il tutto 18 . Trasferite la pasta in una pirofila 19 , poi cospargete la superficie con la scamorza rimasta 20 e il Parmigiano Reggiano grattugiato 21 . Condite con un filo d’olio 22 e cuocete in forno statico preriscaldato a 180° per 15 minuti 23 . Trascorso questo tempo, azionate il grill e proseguite la cottura a 200° per altri 5-7 minuti. Una volta bella dorata e gratinata, la vostra pasta al forno di Natale è pronta per essere servita 24 ! Conservazione La pasta al forno di Natale si può conservare in frigorifero per 2 giorni. Si può congelare. Consiglio Se non amate il caprino, potete ometterlo e realizzare una besciamella classica. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salmone Rigatoni Pasta Latte Olio di oliva Burro Salmone affumicato Prezzemolo Parmigiano Reggiano Scopri tutto sugli ingredienti Presente in: Primi piatti sfiziosi , Primi piatti di pesce , Primi piatti al forno , Ricette sfiziose , Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Farfalle al salmone affumicato 8 4.6 Pasta al forno 184 4.3 Pasta al salmone 22 4.3 Pasta al forno cremosa 7 4.3 Pasta al forno con salsiccia e piselli 5 4.5 Pasta con crema di burrata e salmone affumicato 11 4.4 Benessere Penne con salmone affumicato e cicoria scottata 5 4.2 Paccheri al forno 8 4.4 ULTIME RICETTE Pasta con salsa allo zafferano e tartare di gamberi Pasta con castagne e scampi 5.0 Calzone ripieno di scamorza e salame piccante 5.0 SCOPRI Pasta al forno con melanzane Pasta al forno vegetariana Pasta e patate al forno Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Farfalle al salmone affumicato 8 4.6 Le farfalle al salmone affumicato sono un primo piatto facile e veloce dal condimento cremoso e delicato, arricchito con panna. Scopri dosi e ricetta! Vai alla ricetta Primi piatti Pasta al forno 184 4.3 Pasta al forno: il classico primo piatto italiano, ricco, filante e gratinato. Perfetto per pranzi in famiglia e occasioni speciali. Scopri la&hellip; Vai alla ricetta Primi piatti Pasta al salmone 22 4.3 La pasta al salmone è fatta con salmone affumicato: un primo piatto facile e veloce, super cremoso, con aggiunta di panna! Scopri dosi e ricetta! Vai alla ricetta Primi piatti Pasta al forno cremosa 7 4.3 Pasta al forno cremosa con funghi, besciamella e provola: un primo piatto ricco, filante e gratinato, perfetto per il pranzo della domenica. Vai alla ricetta Primi piatti Pasta al forno con salsiccia e piselli 5 4.5 La pasta al forno con salsiccia e piselli, arricchita con prosciutto e mozzarella, è una ricetta filante e saporita, perfetta per i pranzi in&hellip; Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Pasta al forno cremosa e filante con salmone",
+        "Rigatoni, salmone, scamorza, caprino, parmigiano",
+        "Besciamella al caprino, poi salmone e scamorza",
+        "Scola al dente, inforna a 180° per 15 minuti",
+        "Gratina con grill a 200° per crosticina dorata"
+      ],
+      "instagram_caption": "La pasta al forno che porta il Natale in tavola 🎄\nImmagina rigatoni cremosi avvolti da una besciamella al caprino, poi salmone e scamorza che filano a ogni forchettata. Una gratinatura dorata sotto il grill e il gioco è fatto: comfort food con un tocco di festa.\nPronta in 15 minuti di forno, perfetta per riunire tutti intorno al tavolo.\nSalva la ricetta per la vigilia 🥂✨",
+      "formats": {
+        "instagram": {
+          "caption": "La pasta al forno che porta il Natale in tavola 🎄\nImmagina rigatoni cremosi avvolti da una besciamella al caprino, poi salmone e scamorza che filano a ogni forchettata. Una gratinatura dorata sotto il grill e il gioco è fatto: comfort food con un tocco di festa.\nPronta in 15 minuti di forno, perfetta per riunire tutti intorno al tavolo.\nSalva la ricetta per la vigilia 🥂✨"
+        },
+        "tiktok": {
+          "script": [
+            "Oggi pasta al forno di Natale, cremosa e filante!",
+            "Rigatoni, salmone, scamorza, caprino e parmigiano.",
+            "Faccio besciamella al caprino, poi salmone e scamorza.",
+            "Scolo al dente, inforno a 180 gradi per 15 minuti.",
+            "Gratino con grill a 200 gradi per crosticina dorata!"
+          ]
+        },
+        "x": {
+          "thread": [
+            "La pasta al forno di Natale che spacca: cremosa, filante, con salmone e un tocco di caprino. Non è la solita lasagna, fidati. 🎄",
+            "Rigatoni, salmone, scamorza, caprino e parmigiano: la combo che fa esplodere il sapore. Ingredienti semplici, risultato da chef.",
+            "Besciamella al caprino? Sì, svolta epica. Stendi, aggiungi salmone e scamorza, poi strato su strato. Il profumo ti conquista.",
+            "Scola la pasta al dente, condisci e inforna a 180° per 15 minuti. La casa profuma di Natale.",
+            "Ultimo tocco: grill a 200° per una crosticina dorata pazzesca. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Oggi pasta al forno di Natale, cremosa e filante!",
+        "Rigatoni, salmone, scamorza, caprino e parmigiano.",
+        "Faccio besciamella al caprino, poi salmone e scamorza.",
+        "Scolo al dente, inforno a 180 gradi per 15 minuti.",
+        "Gratino con grill a 200 gradi per crosticina dorata!"
+      ],
+      "thread_text": [
+        "La pasta al forno di Natale che spacca: cremosa, filante, con salmone e un tocco di caprino. Non è la solita lasagna, fidati. 🎄",
+        "Rigatoni, salmone, scamorza, caprino e parmigiano: la combo che fa esplodere il sapore. Ingredienti semplici, risultato da chef.",
+        "Besciamella al caprino? Sì, svolta epica. Stendi, aggiungi salmone e scamorza, poi strato su strato. Il profumo ti conquista.",
+        "Scola la pasta al dente, condisci e inforna a 180° per 15 minuti. La casa profuma di Natale.",
+        "Ultimo tocco: grill a 200° per una crosticina dorata pazzesca. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Pasta al forno di Natale, filante e cremosa",
+          "description": "Un primo piatto che conquista: cremoso, filante e profumato, perfetto per le feste.",
+          "visual_hint": "pasta filante dorata",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory baked pasta"
+        },
+        {
+          "hook": "Rigatoni, salmone e triplo formaggio",
+          "description": "La combo vincente: salmone, scamorza e caprino per un sapore ricco e avvolgente.",
+          "visual_hint": "ingredienti freschi",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory salmon pasta",
+          "image": "https://images.pexels.com/photos/29653136/pexels-photo-29653136.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Besciamella al caprino, strato dopo strato",
+          "description": "Il segreto della cremosità: besciamella al caprino, poi salmone e scamorza.",
+          "visual_hint": "strati di besciamella",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory creamy sauce",
+          "image": "https://images.pexels.com/photos/18976994/pexels-photo-18976994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Al dente e in forno a 180°",
+          "description": "Scola la pasta al dente e inforna a 180° per 15 minuti: la magia è fatta.",
+          "visual_hint": "teglia in forno",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory pasta baking",
+          "image": "https://images.pexels.com/photos/25524076/pexels-photo-25524076.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Grill a 200° per la crosticina",
+          "description": "Gratina con grill a 200° fino a doratura: croccante fuori, cremosa dentro.",
+          "visual_hint": "crosticina dorata",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory golden pasta",
+          "image": "https://images.pexels.com/photos/39572196/pexels-photo-39572196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "pasta",
+      "signature_ingredients": [
+        "salmone",
+        "scamorza",
+        "caprino"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36956/Pasta-al-forno-di-Natale_1200x800_wm.jpg",
+      "savedAt": "2026-12-11T11:22:43.543Z",
+      "sourceId": "b9dcb84ed0916537e9f1467be4823e02"
+    },
     {
       "schema_version": 2,
       "agent": "food",
