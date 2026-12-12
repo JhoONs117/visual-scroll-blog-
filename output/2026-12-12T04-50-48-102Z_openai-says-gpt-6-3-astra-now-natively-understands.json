@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "openai-says-gpt-6-3-astra-now-natively-understands",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "pubDate": "2026-12-11T19:00:00.000Z",
+  "slides": [
+    "Why OpenAI's newest model wants to watch and hear you",
+    "Astra processes video and audio natively now",
+    "It doesn't just transcribe — it comprehends what it hears",
+    "If your product logs recordings, redesign them for this",
+    "Test Astra on one raw audio file this week"
+  ],
+  "thread_text": [
+    "1. Your product's next user\n\nOpenAI's newest model, Astra, is being built to watch and hear, not just read. If your app captures audio or video, it can now understand what's inside.",
+    "2. Native multimodal processing\n\nAstra doesn't bolt audio and video on after the fact — it processes both natively. That means lip-sync, background noise, and overlapping speech become part of the signal, not noise to discard.",
+    "3. Beyond transcription\n\nIt comprehends what it hears: tone, intent, who said what to whom. A recording stops being an archive and becomes queryable context your users can actually act on.",
+    "4. Redesign your recordings\n\nIf your product logs recordings today, assume a competitor will let users ask questions of them tomorrow. The UX shift is the real threat here.",
+    "5. One raw file, this week\n\nTake a single messy audio file from your product and run it through a comprehension-style prompt. Does it surface anything your current pipeline misses?"
+  ],
+  "video_script": [
+    "OpenAI's new model wants to watch and listen.",
+    "It processes video and audio natively, no add-ons.",
+    "It doesn't just transcribe, it understands tone and intent.",
+    "If you log recordings, your users will expect answers.",
+    "Run one raw audio file through it this week."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Your product's next user\n\nOpenAI's newest model, Astra, is being built to watch and hear, not just read. If your app captures audio or video, it can now understand what's inside.",
+        "2. Native multimodal processing\n\nAstra doesn't bolt audio and video on after the fact — it processes both natively. That means lip-sync, background noise, and overlapping speech become part of the signal, not noise to discard.",
+        "3. Beyond transcription\n\nIt comprehends what it hears: tone, intent, who said what to whom. A recording stops being an archive and becomes queryable context your users can actually act on.",
+        "4. Redesign your recordings\n\nIf your product logs recordings today, assume a competitor will let users ask questions of them tomorrow. The UX shift is the real threat here.",
+        "5. One raw file, this week\n\nTake a single messy audio file from your product and run it through a comprehension-style prompt. Does it surface anything your current pipeline misses?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "OpenAI's new model wants to watch and listen.",
+        "It processes video and audio natively, no add-ons.",
+        "It doesn't just transcribe, it understands tone and intent.",
+        "If you log recordings, your users will expect answers.",
+        "Run one raw audio file through it this week."
+      ]
+    },
+    "instagram": {
+      "caption": "If your app records audio or video, OpenAI's new GPT-6.3 Astra can now natively watch and hear it. 👀\n\nOpenAI says Astra processes video and audio natively, not as an add-on — so lip-sync, background noise, and overlapping speech become signal instead of noise.\n\nIt doesn't just transcribe — it comprehends tone, intent, and who said what to whom. 🎙️ A recording stops being an archive and becomes queryable context.\n\nIf your product logs recordings today, assume a competitor will let users question them tomorrow. 🚨\n\nTake one messy audio file from your product and run it through a comprehension-style prompt this week. What does it catch that your current pipeline misses? 👇"
+    }
+  },
+  "instagram_caption": "If your app records audio or video, OpenAI's new GPT-6.3 Astra can now natively watch and hear it. 👀\n\nOpenAI says Astra processes video and audio natively, not as an add-on — so lip-sync, background noise, and overlapping speech become signal instead of noise.\n\nIt doesn't just transcribe — it comprehends tone, intent, and who said what to whom. 🎙️ A recording stops being an archive and becomes queryable context.\n\nIf your product logs recordings today, assume a competitor will let users question them tomorrow. 🚨\n\nTake one messy audio file from your product and run it through a comprehension-style prompt this week. What does it catch that your current pipeline misses? 👇",
+  "carousel_slides": [
+    {
+      "hook": "Can your product hear what users really mean?",
+      "description": "Astra natively processes video and audio, so recordings become queryable context—not just archives your users ignore.",
+      "visual_hint": "Close-up of a smiling person speaking into a microphone",
+      "layout_type": "hero",
+      "icon": "waves",
+      "image_query": "microphone recording studio"
+    },
+    {
+      "hook": "Astra processes video and audio natively",
+      "description": "No bolt-on transcription—lip-sync, background noise, and overlapping speech are signal, not garbage to discard.",
+      "visual_hint": "Split screen showing audio waveform and video frames",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "audio waveform monitor",
+      "image": "https://images.pexels.com/photos/6892721/pexels-photo-6892721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It doesn't just transcribe—it comprehends",
+      "description": "Tone, intent, who said what to whom: your recordings stop being archives and become actionable context.",
+      "visual_hint": "Abstract visualization of sound waves transforming into data",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "sound wave visualization",
+      "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Redesign your recordings before competitors do",
+      "description": "If your product logs audio or video today, assume users will soon ask questions of it. UX is the real threat.",
+      "visual_hint": "Hand holding a smartphone with a recording app open",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "smartphone recording app",
+      "image": "https://images.pexels.com/photos/8360447/pexels-photo-8360447.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test Astra on one raw file this week",
+      "description": "Take a messy audio file from your product and run a comprehension prompt. Does it surface what your pipeline misses?",
+      "visual_hint": "Laptop screen showing audio file with analysis overlay",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "laptop audio analysis",
+      "image": "https://images.pexels.com/photos/7285290/pexels-photo-7285290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200",
+  "savedAt": "2026-12-12T04:50:57.785Z",
+  "sourceId": "cb6f5cba8658c36e643cf2cca087c2b9"
+}

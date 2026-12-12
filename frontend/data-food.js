@@ -2,6 +2,339 @@ window.FOOD_ARTICLES = [
   {
     "schema_version": 2,
     "agent": "food",
+    "slug": "pasta-con-salsa-allo-zafferano-e-tartare-di-gamber",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Pasta con salsa allo zafferano e tartare di gamberi",
+    "link": "https://ricette.giallozafferano.it/Pasta-con-salsa-allo-zafferano-e-tartare-di-gamberi.html",
+    "pubDate": "Fri, 11 Dec 2026 10:34:00 +0100",
+    "content": "Pasta allo zafferano con tartare di gamberi, cremosa e raffinata Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X SPECIALE Zafferano in collaborazione con Primi piatti Pasta Contenuto Sponsorizzato Pasta con salsa allo zafferano e tartare di gamberi /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti 631,3 Calorie per porzione Energia Kcal 631,3 Carboidrati g 62,1 &nbsp;&nbsp;di cui zuccheri g 2,2 Proteine g 31,1 Grassi g 28 &nbsp;&nbsp;di cui saturi g 10,8 Fibre g 2,8 Colesterolo mg 112,4 Sodio mg 593,1 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Light Dieta Mediterranea Difficoltà: Facile Preparazione: 20 min Cottura: 10 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta con salsa allo zafferano e tartare di gamberi è un primo piatto raffinato, ideale per chi ama provare nuovi abbinamenti e sperimentare in cucina. Le linguine incontrano il gusto inconfondibile dello zafferano, che arricchisce il piatto con il suo sapore caratteristico, il profumo intenso e il colore dorato, mentre la crema di mozzarella di bufala aggiunge una nota delicata. La tartare di gamberi completa il piatto con la sua freschezza, creando un piacevole contrasto di sapori e consistenze. Una ricetta perfetta da portare in tavola per una cena speciale o quando si vuole preparare un piatto di pesce diverso dal solito, senza rinunciare alla semplicità. Se l'incontro di zafferano e pesce vi ha incuriositi, provate anche: Ravioli di pesce con salsa allo zafferano Linguine, gamberetti, zucchine e zafferano Risotto allo zafferano con capesante e agretti Pasta cozze e zafferano Pasta tonno e zafferano INGREDIENTI 631,3 Calorie per porzione Linguine 320 g Olio extravergine d'oliva q.b. Sale fino q.b. Zafferano (2 bustine da 0,15 g cad) 0,3 g Per la salsa di mozzarella Mozzarella di bufala 250 g Olio extravergine d'oliva q.b. Acqua 100 g Sale fino q.b. Pepe nero q.b. Timo q.b. Prezzemolo q.b. Per la tartare di gambero Gamberi (120 g puliti) 200 g Scorza di limone q.b. Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. Timo q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta con salsa allo zafferano e tartare di gamberi Per preparare la pasta con salsa allo zafferano e tartare di gamberi iniziate dalla pulizia dei gamberi . Rimuovete il carapace e il filo intestinale dei gamberi 1 , quindi tritate finemente la polpa al coltello 2 e trasferitela in una ciotola. Condite con dell'olio 3 . Aromatizzate con sale, pepe 4 , timo e scorza di limone 5 . Mescolate, coprite con pellicola e tenete da parte in frigorifero 6 . Intanto preparate la crema di mozzarella, tagliatela a pezzetti e versatela nel boccale del mixer 7 assieme all'olio 8 , foglioline di timo e prezzemolo 9 . Aggiungete del sale e del pepe 10 , l'acqua 11 e frullate ottenendo una salsa fluida 12 . A questo punto potete cuocere le linguine in acqua bollente e salata 13 . Nel frattempo prelevate un mestolo di acqua di cottura e trasferitela in una ciotola; lasciatela intiepidire e aggiungete lo zafferano. Mescolate fino a scioglierlo completamente. Scolate le linguine molto al dente e trasferitele in padella insieme ad un mestolo d'acqua di cottura della pasta 16 e terminate la cottura 17 . A fiamma spenta unite l'acqua in cui avete sciolto lo zafferano 18 . Aggiungete ancora un po' d'olio 19 e mescolate bene 20 . Impiattate: sistemate sul fondo del piatto un po' di crema di mozzarella 21 . Formate un nido con le linguine 22 e in superficie adagiate la tartare di gambero 23 . Guarnite con un po' di salsa e delle foglie di prezzemolo ed ecco pronta la vostra pasta con salsa allo zafferano e tartare di gamberi, buon appetito 24 . Conservazione Si consiglia di consumare subito la pasta con salsa allo zafferano e tartare di gamberi. Consiglio Al posto della mozzarella potete utilizzare lo stracchino per ottenere una salsa ancora più cremosa, dal gusto delicato e leggermente acidulo. SCELTO IN ESCLUSIVA DA GIALLOZAFFERANO Zafferano 3 Cuochi è scelto in esclusiva da GialloZafferano proprio perché grazie alla sua altissima qualità, facilità di utilizzo e versatilità è un alleato prezioso nelle cucine degli italiani sin dal 1935 ed è apprezzato anche dagli chef per la sua raffinatezza. Un prodotto puro, naturale e attentamente selezionato, che viene preparato con tecnologie esclusive di lavorazione per garantire un aroma , un profumo e un colore inconfondibili. Prova subito le ricette 3 Cuochi, scarica gratis il ricettario cliccando qui Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Timo Pasta Zafferano Olio di oliva Limone Crostacei Prezzemolo Gamberi Scopri tutto sugli ingredienti Presente in: Primi piatti veloci , Primi piatti di pesce , Ricette veloci STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Linguine gamberetti, zucchine e zafferano 270 4.3 Le linguine con gamberetti, zucchine e zafferano sono un primo di pesce dal condimento cremoso e profumato, senza aggiunta di panna! Scopri la&hellip; Vai alla ricetta Primi piatti Pasta cremosa ricotta e zafferano 2 3.6 Scopri la pasta cremosa ricotta e zafferano: un primo piatto veloce, leggero, delicato e pronto in 15 minuti. Ricetta facile con pochi ingredienti. Vai alla ricetta Primi piatti Pasta allo zafferano 5 4.2 La pasta allo zafferano è un primo piatto facile e veloce da preparare, ideale per i menù di tutti i giorni. Scopri dosi e procedimento della ricetta! Vai alla ricetta Primi piatti Linguine aglio olio e peperoncino con gamberi 4 3.1 Linguine aglio olio e peperoncino con gamberi: un primo piatto di mare cremoso e saporito, arricchito con crostacei cotti e crudi. Scopri la ricetta! Vai alla ricetta Primi piatti Pasta tonno e zafferano 2 4.6 La pasta tonno e zafferano è un primo piatto semplice e appetitoso: scopri come ottenere un condimento cremoso seguendo i passaggi di questa ricetta! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Pasta dorata con gamberi freschi e crema",
+      "Linguine, zafferano, mozzarella di bufala, gamberi",
+      "Trita i gamberi al coltello e condisci",
+      "Scola al dente e manteca con zafferano",
+      "Nido di pasta, tartare cruda sopra"
+    ],
+    "instagram_caption": "Zafferano e gamberi crudi: l'equilibrio perfetto tra eleganza e gusto. Ho mantecato le linguine con una crema allo zafferano e mozzarella di bufala, poi ci ho adagiato sopra una tartare di gamberi freschi tritati al coltello. Un nido di pasta dorata che avvolge la delicatezza del mare in un contrasto caldo e fresco. La semplicità degli ingredienti fa tutta la differenza, fidati. Salvala per la prossima cena speciale 🍤✨🌿",
+    "formats": {
+      "instagram": {
+        "caption": "Zafferano e gamberi crudi: l'equilibrio perfetto tra eleganza e gusto. Ho mantecato le linguine con una crema allo zafferano e mozzarella di bufala, poi ci ho adagiato sopra una tartare di gamberi freschi tritati al coltello. Un nido di pasta dorata che avvolge la delicatezza del mare in un contrasto caldo e fresco. La semplicità degli ingredienti fa tutta la differenza, fidati. Salvala per la prossima cena speciale 🍤✨🌿"
+      },
+      "tiktok": {
+        "script": [
+          "Prendo i gamberi freschi e li trito al coltello",
+          "Linguine in acqua, zafferano e mozzarella di bufala",
+          "Condisco la tartare con olio e limone",
+          "Scolo al dente e manteco con lo zafferano",
+          "Nido di pasta, tartare cruda sopra e via"
+        ]
+      },
+      "x": {
+        "thread": [
+          "Zafferano, mozzarella di bufala e gamberi crudi. Sembra un lusso da ristorante, invece te la fai in 20 minuti a casa. E il profumo ti riempie la cucina prima ancora di sederti a tavola.",
+          "Linguine, zafferano sciolto in un filo d'acqua di cottura, mozzarella di bufala a pezzetti e gamberi freschi. La base è questa: pochi ingredienti, zero scuse.",
+          "Il gesto chiave? Triti i gamberi al coltello, non nel mixer. Li condisci con olio, limone e sale: la tartare deve restare a pezzi, non diventare una poltiglia.",
+          "Scola la pasta bella al dente e mantecala nella crema di zafferano e bufala. Fuoco spento, un giro di padella e diventa velluto. Se asciuga, acqua di cottura.",
+          "Componi il nido di pasta, la tartare cruda sopra e un filo d'olio a crudo. Fallo e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Prendo i gamberi freschi e li trito al coltello",
+      "Linguine in acqua, zafferano e mozzarella di bufala",
+      "Condisco la tartare con olio e limone",
+      "Scolo al dente e manteco con lo zafferano",
+      "Nido di pasta, tartare cruda sopra e via"
+    ],
+    "thread_text": [
+      "Zafferano, mozzarella di bufala e gamberi crudi. Sembra un lusso da ristorante, invece te la fai in 20 minuti a casa. E il profumo ti riempie la cucina prima ancora di sederti a tavola.",
+      "Linguine, zafferano sciolto in un filo d'acqua di cottura, mozzarella di bufala a pezzetti e gamberi freschi. La base è questa: pochi ingredienti, zero scuse.",
+      "Il gesto chiave? Triti i gamberi al coltello, non nel mixer. Li condisci con olio, limone e sale: la tartare deve restare a pezzi, non diventare una poltiglia.",
+      "Scola la pasta bella al dente e mantecala nella crema di zafferano e bufala. Fuoco spento, un giro di padella e diventa velluto. Se asciuga, acqua di cottura.",
+      "Componi il nido di pasta, la tartare cruda sopra e un filo d'olio a crudo. Fallo e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Pasta dorata con tartare di gamberi",
+        "description": "Un primo elegante dal contrasto perfetto: cremosità allo zafferano e freschezza cruda di gamberi.",
+        "visual_hint": "pasta dorata gamberi",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory saffron pasta"
+      },
+      {
+        "hook": "Linguine, zafferano, bufala e gamberi",
+        "description": "Solo quattro ingredienti per un piatto che profuma di mare e di sole.",
+        "visual_hint": "ingredienti freschi sul tavolo",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory shrimp linguine",
+        "image": "https://images.pexels.com/photos/18285313/pexels-photo-18285313.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Trita i gamberi al coltello",
+        "description": "Il gesto chiave: la tartare fatta a coltello mantiene la texture e il sapore del mare.",
+        "visual_hint": "coltello su gamberi crudi",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory shrimp tartare",
+        "image": "https://images.pexels.com/photos/17628581/pexels-photo-17628581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Scola al dente e manteca con zafferano",
+        "description": "La mantecatura avvolge la pasta in una crema dorata e setosa.",
+        "visual_hint": "pasta mantecata in padella",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory creamy pasta pan",
+        "image": "https://images.pexels.com/photos/37726962/pexels-photo-37726962.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Nido di pasta, tartare cruda sopra",
+        "description": "Impiatta a nido e corona con la tartare: un tocco finale di eleganza.",
+        "visual_hint": "nido di pasta con tartare",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory pasta nest",
+        "image": "https://images.pexels.com/photos/7047763/pexels-photo-7047763.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "pasta",
+    "signature_ingredients": [
+      "zafferano",
+      "gamberi",
+      "mozzarella di bufala"
+    ],
+    "image": "https://www.giallozafferano.it/images/367-36797/Pasta-con-salsa-allo-zafferano-e-tartare-di-gamberi_1200x800_wm.jpg",
+    "savedAt": "2026-12-12T04:58:03.926Z",
+    "sourceId": "3b5add2f8ae6518b85f395be24e76f82"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
+    "slug": "torta-di-nocciole-senza-burro-e-senza-glutine",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Torta di nocciole senza burro e senza glutine",
+    "link": "https://ricette.giallozafferano.it/Torta-di-nocciole-senza-burro-e-senza-glutine.html",
+    "pubDate": "Fri, 11 Dec 2026 14:54:00 +0100",
+    "content": "Torta di nocciole senza burro e senza glutine Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Dolci Torte Torta di nocciole senza burro e senza glutine /5 CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti 516 Calorie per porzione Energia Kcal 516 Carboidrati g 35 &nbsp;&nbsp;di cui zuccheri g 27,6 Proteine g 13,4 Grassi g 39 &nbsp;&nbsp;di cui saturi g 3,7 Fibre g 5,7 Colesterolo mg 136,4 Sodio mg 117 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Senza glutine Senza lattosio Vegetariano Difficoltà: Facile Preparazione: 15 min Cottura: 40 min Dosi per: 6 persone Costo: Medio Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Nella torta di nocciole senza burro e senza glutine , le nocciole hanno una doppia funzione! Ridotte in farina, danno corpo e sapore all’impasto. Tritate grossolanamente, formano una copertura croccante. Il segreto di questa torta senza lievito è tutto nelle uova, che devono essere montate accuratamente con lo zucchero: è in questa fase che l’impasto incorpora aria, prima di aggiungere poco alla volta la farina di nocciole, così da diventare alto e soffice. Realizzata con pochissimi ingredienti e molto facile da preparare, la torta di nocciole senza burro e senza glutine è ottima da gustare per merenda o a colazione, insieme a una tazza di tè o caffè. La totale assenza di burro, olio, lievito e farina di grano, inoltre, la rende non solo leggera, ma anche adatta a chi cerca alternative genuine per diverse esigenze alimentari. Scoprite altre golose varianti di torta alle nocciole : Torta nocciole e cioccolato Ciambella alle nocciole Plumcake all'avena e nocciole Plumcake alle nocciole e zenzero Scopri anche Crostata nocciola, cioccolato e caramello salato Torta nocciole e cioccolato Dolce albero di Natale Sfoglia tutte INGREDIENTI 516 Calorie per porzione Per uno stampo di 20 cm Farina di nocciole 250 g Zucchero 150 g Uova 4 Estratto di vaniglia &frac12; cucchiaino Sale fino 1 pizzico Per guarnire Nocciole intere spellate 100 g AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Torta di nocciole senza burro e senza glutine Per preparare la torta di nocciole senza burro e senza glutine, versate in una ciotola le uova, l’estratto di vaniglia 1 e lo zucchero 2 , poi iniziate a mescolare con le fruste elettriche 3 . Aggiungete un pizzico di sale 4 e continuate a lavorare fino ad ottenere un composto chiaro e spumoso. A questo punto unite la farina di nocciole poco alla volta, tenendo sempre le fruste in funzione 5 per amalgamare bene il tutto 6 . Versate l’impasto in una tortiera del diametro di 20 cm foderata con carta forno 7 . Tritate grossolanamente le nocciole 8 e distribuitele sulla superficie della torta 9 . Cuocete in forno statico preriscaldato a 180° per circa 40 minuti 10 . Fate la prova dello stecchino per verificare la cottura, poi sfornate e lasciate intiepidire la torta nello stampo prima di sformarla 11 . La vostra torta di nocciole senza burro e senza glutine è pronta per essere gustata 12 ! Conservazione La torta di nocciole senza burro e senza glutine si può conservare a temperatura ambiente per 2-3 giorni. Si può congelare. Consiglio Se desiderate, potete spolverizzare la vostra torta di nocciole con lo zucchero a velo. Per questo e tutti gli altri ingredienti, verificate sempre che la confezione riporti la dicitura “senza glutine”. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Zucchero Uovo Scopri tutto sugli ingredienti Presente in: Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Crostata nocciola, cioccolato e caramello salato 9 4.8 Torta nocciole e cioccolato 20 4.4 Dolce albero di Natale 114 4.2 Torta di nocciole 106 4.1 Torta nocciole e cioccolato farcita 3 4.8 Torta con crema ai wafer alla nocciola 311 4.6 Ciambella alle nocciole 3 2.8 Centrotavola di stelline 29 4.3 ULTIME RICETTE Rotolo di pollo ripieno al forno 5.0 Brioche della nonna 5.0 Torta di nocciole senza burro e senza glutine 4.4 SCOPRI Torta di mele senza burro Torta senza burro Torta di mele senza glutine Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Dolci Crostata nocciola, cioccolato e caramello salato 9 4.8 La crostata nocciola, cioccolato e caramello salato è una crostata moderna realizzata con due creme: namelaka alle nocciole e ganache al cioccolato! Vai alla ricetta Dolci Torta nocciole e cioccolato 20 4.4 La torta nocciole e cioccolato è un dolce goloso preparato con la farina di nocciole e cioccolato fondente. Scopri come realizzare a casa la ricetta! Vai alla ricetta Dolci Dolce albero di Natale 114 4.2 Il dolce albero di Natale, è una splendida torta delle feste il cui impasto contiene mandorle, nocciole e nessuna farina, ma pangrattato. Vai alla ricetta Dolci Torta di nocciole 106 4.1 La torta di nocciole è un dolce profumato e gustoso, grazie a questo frutto, le cui note di burro e cacao, ne fanno una specialità irresistibile! Vai alla ricetta Dolci Torta nocciole e cioccolato farcita 3 4.8 La torta nocciole e cioccolato farcita è un dolce con una base morbida, una golosa crema di farcitura alle nocciole e una gustosa glassa al&hellip; Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Torta alta e soffice, copertura croccante di nocciole",
+      "Farina di nocciole, zucchero, uova e vaniglia",
+      "Monta a lungo uova e zucchero con le fruste",
+      "180° per 40 minuti, nocciole tritate sopra",
+      "Prova stecchino: lascia intiepidire nello stampo"
+    ],
+    "instagram_caption": "Alta, soffice e con quella croccantezza di nocciole in superficie che conquista al primo morso 🍰\nNiente burro e niente glutine, solo farina di nocciole, zucchero, uova e un tocco di vaniglia: pochi ingredienti, tanto profumo. Monta a lungo uova e zucchero con le fruste, è il segreto per una torta che resta morbida e gonfia. In forno a 180° per 40 minuti, poi le nocciole tritate sopra per la copertura perfetta.\nFai la prova stecchino e lasciala intiepidire nello stampo prima di tagliarla. Provala questo weekend 🌰✨",
+    "formats": {
+      "instagram": {
+        "caption": "Alta, soffice e con quella croccantezza di nocciole in superficie che conquista al primo morso 🍰\nNiente burro e niente glutine, solo farina di nocciole, zucchero, uova e un tocco di vaniglia: pochi ingredienti, tanto profumo. Monta a lungo uova e zucchero con le fruste, è il segreto per una torta che resta morbida e gonfia. In forno a 180° per 40 minuti, poi le nocciole tritate sopra per la copertura perfetta.\nFai la prova stecchino e lasciala intiepidire nello stampo prima di tagliarla. Provala questo weekend 🌰✨"
+      },
+      "tiktok": {
+        "script": [
+          "Torta alta e soffice, copertura croccante di nocciole!",
+          "Prendo farina di nocciole, zucchero, uova e vaniglia.",
+          "Monto a lungo uova e zucchero con le fruste.",
+          "Inforno a 180 gradi per 40 minuti, nocciole tritate sopra.",
+          "Provo lo stecchino e lascio intiepidire nello stampo."
+        ]
+      },
+      "x": {
+        "thread": [
+          "Torta alta e soffice, copertura croccante di nocciole. Senza burro, senza glutine. Se non l'hai mai provata, ti stai perdendo una delle torte più buone che puoi fare in casa. 🍰",
+          "Ingredienti: farina di nocciole, zucchero, uova e vaniglia. Nient'altro. La magia sta nella semplicità: pochi ingredienti, ma buoni e dosati bene.",
+          "Il gesto chiave: monta a lungo uova e zucchero con le fruste. Devono diventare chiari e spumosi, incorporare aria. È quello che rende la torta alta e morbida.",
+          "Inforna a 180° per 40 minuti. Prima di infornare, cospargi la superficie con nocciole tritate: diventeranno croccanti e profumate.",
+          "Prova stecchino: se esce asciutto, è pronta. Lascia intiepidire nello stampo prima di toglierla. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Torta alta e soffice, copertura croccante di nocciole!",
+      "Prendo farina di nocciole, zucchero, uova e vaniglia.",
+      "Monto a lungo uova e zucchero con le fruste.",
+      "Inforno a 180 gradi per 40 minuti, nocciole tritate sopra.",
+      "Provo lo stecchino e lascio intiepidire nello stampo."
+    ],
+    "thread_text": [
+      "Torta alta e soffice, copertura croccante di nocciole. Senza burro, senza glutine. Se non l'hai mai provata, ti stai perdendo una delle torte più buone che puoi fare in casa. 🍰",
+      "Ingredienti: farina di nocciole, zucchero, uova e vaniglia. Nient'altro. La magia sta nella semplicità: pochi ingredienti, ma buoni e dosati bene.",
+      "Il gesto chiave: monta a lungo uova e zucchero con le fruste. Devono diventare chiari e spumosi, incorporare aria. È quello che rende la torta alta e morbida.",
+      "Inforna a 180° per 40 minuti. Prima di infornare, cospargi la superficie con nocciole tritate: diventeranno croccanti e profumate.",
+      "Prova stecchino: se esce asciutto, è pronta. Lascia intiepidire nello stampo prima di toglierla. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Torta di nocciole alta e soffice",
+        "description": "Senza burro e senza glutine, con una copertura croccante che conquista al primo morso.",
+        "visual_hint": "torta alta soffice nocciole",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "hazelnut cake slice"
+      },
+      {
+        "hook": "Solo 4 ingredienti naturali",
+        "description": "Farina di nocciole, uova fresche, zucchero e vaniglia: semplicità che si sente.",
+        "visual_hint": "ingredienti nocciole uova",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "hazelnut flour ingredients",
+        "image": "https://images.pexels.com/photos/6159264/pexels-photo-6159264.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Monta a lungo per una nuvola",
+        "description": "Uova e zucchero con le fruste fino a ottenere un composto chiaro e spumoso.",
+        "visual_hint": "fruste montano uova zucchero",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "whipping eggs sugar",
+        "image": "https://images.pexels.com/photos/19526666/pexels-photo-19526666.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "180 gradi per 40 minuti",
+        "description": "Nocciole tritate in superficie e forno caldo: croccantezza che si crea da sola.",
+        "visual_hint": "nocciole tritate sopra torta",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "hazelnut cake baking",
+        "image": "https://images.pexels.com/photos/34073604/pexels-photo-34073604.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Prova stecchino e lascia intiepidire",
+        "description": "Cuore umido ma non bagnato: riposa nello stampo e servila tiepida.",
+        "visual_hint": "stecchino torta stampo",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "hazelnut cake cooling",
+        "image": "https://images.pexels.com/photos/6159264/pexels-photo-6159264.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "dessert",
+    "signature_ingredients": [
+      "farina di nocciole",
+      "uova",
+      "zucchero"
+    ],
+    "image": "https://www.giallozafferano.it/images/369-36967/Torta-di-nocciole-senza-burro-e-senza-glutine_1200x800_wm.jpg",
+    "savedAt": "2026-12-12T04:57:50.578Z",
+    "sourceId": "72474a6bc060d24345eac64e64de4771"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
+    "slug": "rotolo-di-pollo-ripieno-al-forno",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Rotolo di pollo ripieno al forno",
+    "link": "https://ricette.giallozafferano.it/Rotolo-di-pollo-ripieno-al-forno.html",
+    "pubDate": "Fri, 11 Dec 2026 17:10:00 +0100",
+    "content": "Rotolo di pollo ripieno al forno Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Secondi piatti Rotolo di pollo ripieno al forno /5 Ricetta proposta da Lulù Gargari CONDIVIDI INVIA FOTO COMMENTA de es fr nl br SALVA Seguici Preferiti 686,7 Calorie per porzione Energia Kcal 686,7 Carboidrati g 18,4 &nbsp;&nbsp;di cui zuccheri g 1,7 Proteine g 54,9 Grassi g 42,2 &nbsp;&nbsp;di cui saturi g 11,7 Fibre g 3,1 Colesterolo mg 200,3 Sodio mg 982,6 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Senza glutine Senza lattosio Difficoltà: Media Preparazione: 40 min Cottura: 60 min Dosi per: 6 persone Costo: Medio Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il rotolo di pollo ripieno al forno è un secondo piatto di carne che, una volta tagliato a fette, rivela una ricca farcitura di prosciutto crudo e bietole. Una gustosa alternativa al classico pollo arrosto con patate , ideale per il pranzo della domenica, per una cena in compagnia o per arricchire il menu di Natale con un secondo scenografico. Per realizzarlo si parte da un pollo intero disossato, mantenendo la pelle che, grazie alla rosolatura in padella e alla successiva cottura in forno, diventerà ben dorata. Il prosciutto crudo conferisce sapidità al ripieno, mentre le bietole aggiungono una nota vegetale delicata. A completare il piatto ci pensano le patate novelle, cotte in forno insieme alla carne, così da raccoglierne i succhi e insaporirsi. Portatelo in tavola su un bel piatto da portata: un secondo con contorno che farà la sua figura anche sulla tavola delle feste . Scoprite anche questi secondi piatti al forno , ideali per i pranzi in famiglia e le occasioni speciali: Pollo arrosto Rollè di pollo Pollo ripieno al forno Arrosto di vitello al forno con patate Polpettone al forno Scopri anche Involtini di pollo Pollo e patate in padella Involtini di pollo in padella Sfoglia tutte INGREDIENTI 686,7 Calorie per porzione Pollo intero disossato e con la pelle 1,5 kg Patate novelle 500 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. Vino bianco 60 g per il ripieno Biete da pulire 500 g Prosciutto crudo 110 g Aglio 1 spicchio Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare l'Rotolo di pollo ripieno al forno Per preparare il rotolo di pollo ripieno al forno, per prima cosa sbollentate le patate novelle con la buccia 1 , poi scolatele 2 , tagliatele a spicchi e tenetele da parte 3 . Passate alle bietole: lavatele e separate le foglie dalle coste 4 , poi tagliate queste ultime a tocchetti 5 . In una padella scaldate un filo d’olio con uno spicchio d’aglio 6 . Aggiungete le foglie delle bietole 7 e saltatele in padella per un paio di minuti, giusto il tempo di farle appassire 8 . Trasferitele in un colapasta e pressatele leggermente con il dorso di un cucchiaio per eliminare l’acqua in eccesso 9 . Nella stessa padella versate le coste delle bietole precedentemente tagliate 10 e cuocetele per 5-6 minuti, mescolando di tanto in tanto 11 . Quando si saranno ammorbidite 12 , eliminate l’aglio e lasciatele scolare e intiepidire. Adagiate il pollo disossato su un foglio di carta forno, con la pelle rivolta verso il basso. Tagliate le parti più spesse del petto e distribuitele nelle zone in cui c’è meno carne, così da ottenere uno spessore uniforme 13 . Coprite con un altro foglio di carta forno e battete delicatamente la carne con un batticarne, facendo attenzione a non romperne le fibre 14 . Rimuovete il foglio superiore, rifilate eventuali eccessi di carne, salate e pepate, quindi distribuite le fette di prosciutto crudo su tutta la superficie 15 . Proseguite con le foglie e le coste delle bietole, distribuendole uniformemente e lasciando liberi i bordi 16 . Salate e pepate, quindi arrotolate il pollo partendo da uno dei lati e aiutandovi con la carta forno sottostante 17 . Ripiegate verso l’interno le estremità per racchiudere il ripieno e ottenere un rotolo compatto 18 . Legate il rotolo con lo spago da cucina e salate la superficie 19 . Scaldate un filo d’olio in una padella capiente, adagiatevi il rotolo 20 e rosolatelo su tutti i lati, fino a ottenere una doratura uniforme. Sfumate con il vino bianco e lasciate evaporare la parte alcolica 21 . Trasferite il rotolo in una teglia con la chiusura rivolta verso il basso e aggiungete le patate novelle precedentemente condite 22 . Distribuitele tutt’intorno alla carne 23 e cuocete in forno statico preriscaldato a 190° per 30 minuti, poi abbassate la temperatura a 175° e proseguite la cottura per altri 10 minuti. Una volta cotto e ben dorato, sfornate il rotolo e lasciatelo intiepidire prima di eliminare lo spago e tagliarlo a fette. Il vostro rotolo di pollo ripieno al forno è pronto per essere servito insieme alle patate 24 ! Conservazione Il rotolo di pollo ripieno si può conservare in frigorifero per 2-3 giorni, in un contenitore ermetico, sia intero che già tagliato a fette. Potete anche congelarlo, preferibilmente già porzionato, per un massimo di 2-3 mesi, se avete utilizzato ingredienti freschi. Consiglio In alternativa alle biete potete utilizzare gli spinaci, la cicoria o le cime di rapa, per un ripieno dal gusto più deciso. In ogni caso, saltate le verdure in padella e lasciatele scolare bene prima di farcire il pollo. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Aglio Prosciutto crudo Olio di oliva Scopri tutto sugli ingredienti Presente in: Secondi piatti sfiziosi , Ricette sfiziose , Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Involtini di pollo 113 4.3 Pollo e patate in padella 3 4.4 Involtini di pollo in padella 2 4.6 Cappone ripieno 12 3.7 Involtini di pollo e fagiolini 37 4.1 Polpettone di pollo 28 4.6 Pollo con prosciutto crudo al pomodoro 4.7 Cappone agli agrumi 4.2 ULTIME RICETTE Rotolo di pollo ripieno al forno 5.0 Brioche della nonna 5.0 Torta di nocciole senza burro e senza glutine 4.4 SCOPRI Rotolo di pollo ripieno Petto di pollo ripieno al forno Polpettone ripieno al forno Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Secondi piatti Involtini di pollo 113 4.3 Gli involtini di pollo, ripieni di prosciutto, spinaci e fontina, sono un semplice e saporito secondo piatto che piacerà a tutta la famiglia! Vai alla ricetta Secondi piatti Pollo e patate in padella 3 4.4 Il pollo e patate in padella è un secondo piatto completo di contorno che si cucina tutto in una padella, senza accendere il forno. Scopri la ricetta! Vai alla ricetta Secondi piatti Involtini di pollo in padella 2 4.6 Gli involtini di pollo in padella sono un secondo piatto facile e gustosissimo: la crosticina deliziosa e il cuore morbido e filante vi&hellip; Vai alla ricetta Secondi piatti Cappone ripieno 12 3.7 Il cappone ripieno è un secondo piatto tipico di Natale, gustoso, elegante e scenografico, protagonista della tavola delle feste! Scopri come si fa! Vai alla ricetta Secondi piatti Involtini di pollo e fagiolini 37 4.1 Per cena provate questi involtini di pollo e fagiolini! Sono un secondo piatto facile e delizioso con un freschissimo contorno di patate allo yogurt. Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiorn",
+    "slides": [
+      "Pollo dorato ripieno, fette scenografiche",
+      "Pollo, biete, prosciutto crudo, patate novelle",
+      "Batti la carne e farcisci con biete e prosciutto",
+      "Rosola, sfuma col vino, inforna a 190°",
+      "Lascia intiepidire prima di tagliare: fondamentale"
+    ],
+    "instagram_caption": "Un rotolo di pollo che in tavola fa il suo effetto scenico 🍗\nCarne battuta e farcita con biete e prosciutto crudo, poi rosolata, sfumata al vino e infornata a 190° con le patate novelle.\nIl trucco? Lasciarlo intiepidire prima di tagliarlo: le fette restano compatte e perfette.\nMorbito dentro, dorato fuori, con quel ripieno verde che conquista al primo morso 🌿\nSalva il post e provalo questo weekend 😋",
+    "formats": {
+      "instagram": {
+        "caption": "Un rotolo di pollo che in tavola fa il suo effetto scenico 🍗\nCarne battuta e farcita con biete e prosciutto crudo, poi rosolata, sfumata al vino e infornata a 190° con le patate novelle.\nIl trucco? Lasciarlo intiepidire prima di tagliarlo: le fette restano compatte e perfette.\nMorbito dentro, dorato fuori, con quel ripieno verde che conquista al primo morso 🌿\nSalva il post e provalo questo weekend 😋"
+      },
+      "tiktok": {
+        "script": [
+          "Guarda che fette, pollo dorato ripieno!",
+          "Mi servono pollo, biete, crudo e patate.",
+          "Batto la carne e farcisco con biete e crudo.",
+          "Rosolo, sfumo col vino e inforno a 190°.",
+          "Fondamentale: lascia intiepidire prima di tagliare!"
+        ]
+      },
+      "x": {
+        "thread": [
+          "Un rotolo di pollo ripieno che sembra uscito da una rivista. Fuori dorato, dentro verde e succulento. Tagliato a fette, fa la sua figura. E si prepara in modo semplice. Fil thread 👇",
+          "Ti servono: petto di pollo aperto a libro, biete, prosciutto crudo, patate novelle. Pochi ingredienti, tanto sapore. Il segreto? Batti bene la carne per arrotolarla senza fatica.",
+          "Stendi il pollo, farcisci con biete saltate e fette di crudo. Arrotola e lega. Rosola in padella fino a doratura, sfuma col vino bianco. Poi in forno a 190° con le patate.",
+          "Cuoci per circa 25-30 minuti, finché il pollo è tenero e le patate sono croccanti fuori. Il profumo ti dirà quando è pronto. Ma non tagliarlo subito!",
+          "Lascia intiepidire 5 minuti prima di affettare: il ripieno resta compatto e le fette vengono perfette. Provala e dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Guarda che fette, pollo dorato ripieno!",
+      "Mi servono pollo, biete, crudo e patate.",
+      "Batto la carne e farcisco con biete e crudo.",
+      "Rosolo, sfumo col vino e inforno a 190°.",
+      "Fondamentale: lascia intiepidire prima di tagliare!"
+    ],
+    "thread_text": [
+      "Un rotolo di pollo ripieno che sembra uscito da una rivista. Fuori dorato, dentro verde e succulento. Tagliato a fette, fa la sua figura. E si prepara in modo semplice. Fil thread 👇",
+      "Ti servono: petto di pollo aperto a libro, biete, prosciutto crudo, patate novelle. Pochi ingredienti, tanto sapore. Il segreto? Batti bene la carne per arrotolarla senza fatica.",
+      "Stendi il pollo, farcisci con biete saltate e fette di crudo. Arrotola e lega. Rosola in padella fino a doratura, sfuma col vino bianco. Poi in forno a 190° con le patate.",
+      "Cuoci per circa 25-30 minuti, finché il pollo è tenero e le patate sono croccanti fuori. Il profumo ti dirà quando è pronto. Ma non tagliarlo subito!",
+      "Lascia intiepidire 5 minuti prima di affettare: il ripieno resta compatto e le fette vengono perfette. Provala e dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Rotolo di pollo ripieno al forno",
+        "description": "Un rotolo dorato e succoso, con fette scenografiche che nascondono un cuore saporito.",
+        "visual_hint": "fette dorate su tagliere",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory stuffed chicken"
+      },
+      {
+        "hook": "Ingredienti semplici e genuini",
+        "description": "Pollo, biete e prosciutto crudo: la combinazione perfetta per un ripieno ricco.",
+        "visual_hint": "ingredienti freschi disposti",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory chicken ingredients",
+        "image": "https://images.pexels.com/photos/5769385/pexels-photo-5769385.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Batti e farcisci con cura",
+        "description": "Stendi la carne, adagia le biete e il prosciutto, poi arrotola con precisione.",
+        "visual_hint": "mani che arrotolano pollo",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory chicken stuffing",
+        "image": "https://images.pexels.com/photos/5718067/pexels-photo-5718067.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Rosola e inforna a 190°",
+        "description": "Sigilla la superficie, sfuma col vino e lascia cuocere fino a doratura.",
+        "visual_hint": "pollo rosolato in padella",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory roasted chicken",
+        "image": "https://images.pexels.com/photos/10821330/pexels-photo-10821330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Lascia intiepidire prima di tagliare",
+        "description": "Il riposo è fondamentale per fette nette e un ripieno che resta compatto.",
+        "visual_hint": "fette tagliate perfettamente",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory chicken slices",
+        "image": "https://images.pexels.com/photos/18265289/pexels-photo-18265289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "meat",
+    "signature_ingredients": [
+      "pollo",
+      "biete",
+      "prosciutto crudo"
+    ],
+    "image": "https://www.giallozafferano.it/images/369-36970/Rotolo-di-pollo-ripieno-al-forno_1200x800_wm.jpg",
+    "savedAt": "2026-12-12T04:57:39.040Z",
+    "sourceId": "558daed0276f87dcc3c8758182b43d27"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
     "slug": "pasta-con-aglio-nero-calamaretti-e-patate",
     "prompt_version": "1.0.0",
     "status": "published",

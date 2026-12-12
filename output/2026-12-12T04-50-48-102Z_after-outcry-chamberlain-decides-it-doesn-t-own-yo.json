@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "after-outcry-chamberlain-decides-it-doesn-t-own-yo",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "pubDate": "2026-12-11T09:07:13.000Z",
+  "slides": [
+    "Chamberlain says it doesn't own your data—why now?",
+    "The outcry started over garage door access",
+    "Its terms actually claimed rights to your usage data",
+    "Users can now opt out—but defaults still matter",
+    "Read the new terms; don't assume privacy is fixed"
+  ],
+  "thread_text": [
+    "1. Garage door triggered this\n\nChamberlain said it doesn't own your data, but the outcry began when users discovered garage door access was tied to data sharing. That's a very physical consequence.",
+    "2. Terms claimed usage rights\n\nBuried in the legal text, the company actually claimed rights to your usage data—how you open, when you open, and from where. Not just device logs.",
+    "3. Opt out, defaults remain\n\nUsers can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent in practice.",
+    "4. Read before you click\n\nThe new terms are live. Don't assume privacy is fixed just because there's an opt-out. Check what you're agreeing to now.",
+    "5. Check your settings today\n\nOpen the Chamberlain app and review your data sharing preferences. If you haven't changed the default, you're still sharing more than you think."
+  ],
+  "video_script": [
+    "Chamberlain says it doesn't own your data.",
+    "The outcry started over garage door access.",
+    "Its terms claimed rights to your usage data.",
+    "Users can opt out, but defaults still matter.",
+    "Read the new terms; don't assume privacy is fixed."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Garage door triggered this\n\nChamberlain said it doesn't own your data, but the outcry began when users discovered garage door access was tied to data sharing. That's a very physical consequence.",
+        "2. Terms claimed usage rights\n\nBuried in the legal text, the company actually claimed rights to your usage data—how you open, when you open, and from where. Not just device logs.",
+        "3. Opt out, defaults remain\n\nUsers can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent in practice.",
+        "4. Read before you click\n\nThe new terms are live. Don't assume privacy is fixed just because there's an opt-out. Check what you're agreeing to now.",
+        "5. Check your settings today\n\nOpen the Chamberlain app and review your data sharing preferences. If you haven't changed the default, you're still sharing more than you think."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Chamberlain says it doesn't own your data.",
+        "The outcry started over garage door access.",
+        "Its terms claimed rights to your usage data.",
+        "Users can opt out, but defaults still matter.",
+        "Read the new terms; don't assume privacy is fixed."
+      ]
+    },
+    "instagram": {
+      "caption": "If you use the Chamberlain app, your garage door activity was tied to data sharing.\n\nThe company now says it doesn't own your data after users pushed back over garage door access.\n\nIts terms had claimed rights to usage data—when you open, how, and from where. 🚪\n\nYou can opt out now, but the default still shares unless you change it.\n\nIf you haven't touched your settings, you're still sharing more than you think. ⚠️\n\nOpen the app today and check your data preferences—silence counts as consent here. 🔍\n\nHave you actually reviewed what you agreed to? 🤔"
+    }
+  },
+  "instagram_caption": "If you use the Chamberlain app, your garage door activity was tied to data sharing.\n\nThe company now says it doesn't own your data after users pushed back over garage door access.\n\nIts terms had claimed rights to usage data—when you open, how, and from where. 🚪\n\nYou can opt out now, but the default still shares unless you change it.\n\nIf you haven't touched your settings, you're still sharing more than you think. ⚠️\n\nOpen the app today and check your data preferences—silence counts as consent here. 🔍\n\nHave you actually reviewed what you agreed to? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Does Chamberlain really not own your data?",
+      "description": "After outcry, Chamberlain says it doesn't own your data—but the change came only after users pushed back hard.",
+      "visual_hint": "Garage door with digital lock interface",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "garage door"
+    },
+    {
+      "hook": "Your garage door opened a privacy fight",
+      "description": "The outcry started when users learned garage door access was tied to data sharing—a physical consequence, not just digital.",
+      "visual_hint": "Smartphone controlling garage door",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "smartphone app",
+      "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Buried terms claimed rights to your usage",
+      "description": "The legal text actually claimed rights to how you open, when you open, and from where—not just device logs.",
+      "visual_hint": "Fine print legal document close-up",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "legal document",
+      "image": "https://images.pexels.com/photos/7875991/pexels-photo-7875991.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Opt out exists—but defaults still share",
+      "description": "Users can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent.",
+      "visual_hint": "Hand tapping toggle switch on phone",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "toggle switch",
+      "image": "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check your settings before you assume",
+      "description": "Open the Chamberlain app and review your data sharing preferences now—don't assume privacy is fixed just because there's an opt-out.",
+      "visual_hint": "App settings screen with privacy options",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "app settings",
+      "image": "https://images.pexels.com/photos/33632621/pexels-photo-33632621.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,23.821989528796,100,52.356020942408",
+  "savedAt": "2026-12-12T04:51:06.234Z",
+  "sourceId": "62af4a72186f9c0fefe7ce3d7b3ba32b"
+}

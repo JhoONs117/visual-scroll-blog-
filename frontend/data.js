@@ -2,6 +2,318 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "the-homeview-8217-s-first-big-update-lets-you-chat",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "pubDate": "2026-12-10T21:59:56.000Z",
+    "slides": [
+      "Why does HomeView suddenly want you talking to AI?",
+      "Its first major update adds ChatGPT and Claude chat",
+      "But the assistants can act on your home devices, not just talk",
+      "Your routines become conversational — no app switching required",
+      "Try one daily command by voice this week"
+    ],
+    "thread_text": [
+      "1. HomeView flips the switch\n\nThe home app now has a direct chat line to ChatGPT and Claude, and it can act on what you say.",
+      "2. Chat is the new remote\n\nThis first big update isn't just talk — the assistants can command your devices, so a sentence replaces a tap.",
+      "3. Routines go conversational\n\nYou no longer bounce between apps to trigger a scene; you just say it and the routine follows.",
+      "4. Talk, and it happens\n\nOnce chat can act on your home, every spoken request becomes a potential trigger — not a suggestion.",
+      "5. Say one command this week\n\nPick a daily task and try it by voice once. Did it actually save time, or did you have to fix it after?"
+    ],
+    "video_script": [
+      "HomeView's first big update brings AI chat into your home.",
+      "ChatGPT and Claude can now control your devices, not just talk.",
+      "Your routines become conversational, so you stop switching apps.",
+      "Just say a command and the assistant acts on it.",
+      "Try one daily voice command this week and see if it helps."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. HomeView flips the switch\n\nThe home app now has a direct chat line to ChatGPT and Claude, and it can act on what you say.",
+          "2. Chat is the new remote\n\nThis first big update isn't just talk — the assistants can command your devices, so a sentence replaces a tap.",
+          "3. Routines go conversational\n\nYou no longer bounce between apps to trigger a scene; you just say it and the routine follows.",
+          "4. Talk, and it happens\n\nOnce chat can act on your home, every spoken request becomes a potential trigger — not a suggestion.",
+          "5. Say one command this week\n\nPick a daily task and try it by voice once. Did it actually save time, or did you have to fix it after?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "HomeView's first big update brings AI chat into your home.",
+          "ChatGPT and Claude can now control your devices, not just talk.",
+          "Your routines become conversational, so you stop switching apps.",
+          "Just say a command and the assistant acts on it.",
+          "Try one daily voice command this week and see if it helps."
+        ]
+      },
+      "instagram": {
+        "caption": "You can now open HomeView and type a message to ChatGPT or Claude — and the assistant will actually control your lights, thermostat, and scenes.\n\nThe app's first major update adds a direct chat line to both assistants. Until now, chat could only answer; this one acts on your devices.\n\nThat means routines stop being taps and menus. You say \"movie time,\" and the scene runs.\n\nLess app switching, more trust in a sentence. 🤖\n\nIf you build or publish smart-home content, your tutorials now have a new input to cover — voice commands that do things, not just suggest them.\n\nWhat's one daily task you'd hand to a chat assistant first? 💬"
+      }
+    },
+    "instagram_caption": "You can now open HomeView and type a message to ChatGPT or Claude — and the assistant will actually control your lights, thermostat, and scenes.\n\nThe app's first major update adds a direct chat line to both assistants. Until now, chat could only answer; this one acts on your devices.\n\nThat means routines stop being taps and menus. You say \"movie time,\" and the scene runs.\n\nLess app switching, more trust in a sentence. 🤖\n\nIf you build or publish smart-home content, your tutorials now have a new input to cover — voice commands that do things, not just suggest them.\n\nWhat's one daily task you'd hand to a chat assistant first? 💬",
+    "carousel_slides": [
+      {
+        "hook": "Your AI assistant can now control your home",
+        "description": "HomeView's first big update adds ChatGPT and Claude chat, letting assistants act on devices, not just talk.",
+        "visual_hint": "Smart speaker with AI chat bubble",
+        "layout_type": "hero",
+        "icon": "waves",
+        "image_query": "smart speaker"
+      },
+      {
+        "hook": "Chat is the new remote control",
+        "description": "The update lets assistants command your devices directly, so a sentence replaces a tap.",
+        "visual_hint": "Hand holding phone with chat interface",
+        "layout_type": "right-focus",
+        "icon": "tag",
+        "image_query": "smartphone app",
+        "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Assistants act on your home devices",
+        "description": "Chat isn't just talk—assistants can execute commands, turning spoken requests into real actions.",
+        "visual_hint": "Smart home devices connected by lines",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "smart home devices",
+        "image": "https://images.pexels.com/photos/28087045/pexels-photo-28087045.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your routines become conversational",
+        "description": "No more app switching: just say a scene and the routine follows, making triggers effortless.",
+        "visual_hint": "Person speaking to smart display",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "voice assistant",
+        "image": "https://images.pexels.com/photos/4790267/pexels-photo-4790267.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Try one daily command by voice this week",
+        "description": "Pick a daily task and try it by voice once. Save this post and share your result.",
+        "visual_hint": "Person using voice command on phone",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "voice command",
+        "image": "https://images.pexels.com/photos/7188823/pexels-photo-7188823.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&amp;strip=all&amp;crop=0%2C15.095986038394%2C100%2C69.808027923211&amp;w=1200",
+    "savedAt": "2026-12-12T04:51:15.702Z",
+    "sourceId": "15acf790334b9445c9ade79d0f667838"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "after-outcry-chamberlain-decides-it-doesn-t-own-yo",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "pubDate": "2026-12-11T09:07:13.000Z",
+    "slides": [
+      "Chamberlain says it doesn't own your data—why now?",
+      "The outcry started over garage door access",
+      "Its terms actually claimed rights to your usage data",
+      "Users can now opt out—but defaults still matter",
+      "Read the new terms; don't assume privacy is fixed"
+    ],
+    "thread_text": [
+      "1. Garage door triggered this\n\nChamberlain said it doesn't own your data, but the outcry began when users discovered garage door access was tied to data sharing. That's a very physical consequence.",
+      "2. Terms claimed usage rights\n\nBuried in the legal text, the company actually claimed rights to your usage data—how you open, when you open, and from where. Not just device logs.",
+      "3. Opt out, defaults remain\n\nUsers can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent in practice.",
+      "4. Read before you click\n\nThe new terms are live. Don't assume privacy is fixed just because there's an opt-out. Check what you're agreeing to now.",
+      "5. Check your settings today\n\nOpen the Chamberlain app and review your data sharing preferences. If you haven't changed the default, you're still sharing more than you think."
+    ],
+    "video_script": [
+      "Chamberlain says it doesn't own your data.",
+      "The outcry started over garage door access.",
+      "Its terms claimed rights to your usage data.",
+      "Users can opt out, but defaults still matter.",
+      "Read the new terms; don't assume privacy is fixed."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Garage door triggered this\n\nChamberlain said it doesn't own your data, but the outcry began when users discovered garage door access was tied to data sharing. That's a very physical consequence.",
+          "2. Terms claimed usage rights\n\nBuried in the legal text, the company actually claimed rights to your usage data—how you open, when you open, and from where. Not just device logs.",
+          "3. Opt out, defaults remain\n\nUsers can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent in practice.",
+          "4. Read before you click\n\nThe new terms are live. Don't assume privacy is fixed just because there's an opt-out. Check what you're agreeing to now.",
+          "5. Check your settings today\n\nOpen the Chamberlain app and review your data sharing preferences. If you haven't changed the default, you're still sharing more than you think."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Chamberlain says it doesn't own your data.",
+          "The outcry started over garage door access.",
+          "Its terms claimed rights to your usage data.",
+          "Users can opt out, but defaults still matter.",
+          "Read the new terms; don't assume privacy is fixed."
+        ]
+      },
+      "instagram": {
+        "caption": "If you use the Chamberlain app, your garage door activity was tied to data sharing.\n\nThe company now says it doesn't own your data after users pushed back over garage door access.\n\nIts terms had claimed rights to usage data—when you open, how, and from where. 🚪\n\nYou can opt out now, but the default still shares unless you change it.\n\nIf you haven't touched your settings, you're still sharing more than you think. ⚠️\n\nOpen the app today and check your data preferences—silence counts as consent here. 🔍\n\nHave you actually reviewed what you agreed to? 🤔"
+      }
+    },
+    "instagram_caption": "If you use the Chamberlain app, your garage door activity was tied to data sharing.\n\nThe company now says it doesn't own your data after users pushed back over garage door access.\n\nIts terms had claimed rights to usage data—when you open, how, and from where. 🚪\n\nYou can opt out now, but the default still shares unless you change it.\n\nIf you haven't touched your settings, you're still sharing more than you think. ⚠️\n\nOpen the app today and check your data preferences—silence counts as consent here. 🔍\n\nHave you actually reviewed what you agreed to? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Does Chamberlain really not own your data?",
+        "description": "After outcry, Chamberlain says it doesn't own your data—but the change came only after users pushed back hard.",
+        "visual_hint": "Garage door with digital lock interface",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "garage door"
+      },
+      {
+        "hook": "Your garage door opened a privacy fight",
+        "description": "The outcry started when users learned garage door access was tied to data sharing—a physical consequence, not just digital.",
+        "visual_hint": "Smartphone controlling garage door",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "smartphone app",
+        "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Buried terms claimed rights to your usage",
+        "description": "The legal text actually claimed rights to how you open, when you open, and from where—not just device logs.",
+        "visual_hint": "Fine print legal document close-up",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "legal document",
+        "image": "https://images.pexels.com/photos/7875991/pexels-photo-7875991.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Opt out exists—but defaults still share",
+        "description": "Users can now opt out, but the default setting still shares your data unless you actively change it. Silence equals consent.",
+        "visual_hint": "Hand tapping toggle switch on phone",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "toggle switch",
+        "image": "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check your settings before you assume",
+        "description": "Open the Chamberlain app and review your data sharing preferences now—don't assume privacy is fixed just because there's an opt-out.",
+        "visual_hint": "App settings screen with privacy options",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "app settings",
+        "image": "https://images.pexels.com/photos/33632621/pexels-photo-33632621.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,23.821989528796,100,52.356020942408",
+    "savedAt": "2026-12-12T04:51:06.234Z",
+    "sourceId": "62af4a72186f9c0fefe7ce3d7b3ba32b"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "openai-says-gpt-6-3-astra-now-natively-understands",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "pubDate": "2026-12-11T19:00:00.000Z",
+    "slides": [
+      "Why OpenAI's newest model wants to watch and hear you",
+      "Astra processes video and audio natively now",
+      "It doesn't just transcribe — it comprehends what it hears",
+      "If your product logs recordings, redesign them for this",
+      "Test Astra on one raw audio file this week"
+    ],
+    "thread_text": [
+      "1. Your product's next user\n\nOpenAI's newest model, Astra, is being built to watch and hear, not just read. If your app captures audio or video, it can now understand what's inside.",
+      "2. Native multimodal processing\n\nAstra doesn't bolt audio and video on after the fact — it processes both natively. That means lip-sync, background noise, and overlapping speech become part of the signal, not noise to discard.",
+      "3. Beyond transcription\n\nIt comprehends what it hears: tone, intent, who said what to whom. A recording stops being an archive and becomes queryable context your users can actually act on.",
+      "4. Redesign your recordings\n\nIf your product logs recordings today, assume a competitor will let users ask questions of them tomorrow. The UX shift is the real threat here.",
+      "5. One raw file, this week\n\nTake a single messy audio file from your product and run it through a comprehension-style prompt. Does it surface anything your current pipeline misses?"
+    ],
+    "video_script": [
+      "OpenAI's new model wants to watch and listen.",
+      "It processes video and audio natively, no add-ons.",
+      "It doesn't just transcribe, it understands tone and intent.",
+      "If you log recordings, your users will expect answers.",
+      "Run one raw audio file through it this week."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Your product's next user\n\nOpenAI's newest model, Astra, is being built to watch and hear, not just read. If your app captures audio or video, it can now understand what's inside.",
+          "2. Native multimodal processing\n\nAstra doesn't bolt audio and video on after the fact — it processes both natively. That means lip-sync, background noise, and overlapping speech become part of the signal, not noise to discard.",
+          "3. Beyond transcription\n\nIt comprehends what it hears: tone, intent, who said what to whom. A recording stops being an archive and becomes queryable context your users can actually act on.",
+          "4. Redesign your recordings\n\nIf your product logs recordings today, assume a competitor will let users ask questions of them tomorrow. The UX shift is the real threat here.",
+          "5. One raw file, this week\n\nTake a single messy audio file from your product and run it through a comprehension-style prompt. Does it surface anything your current pipeline misses?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "OpenAI's new model wants to watch and listen.",
+          "It processes video and audio natively, no add-ons.",
+          "It doesn't just transcribe, it understands tone and intent.",
+          "If you log recordings, your users will expect answers.",
+          "Run one raw audio file through it this week."
+        ]
+      },
+      "instagram": {
+        "caption": "If your app records audio or video, OpenAI's new GPT-6.3 Astra can now natively watch and hear it. 👀\n\nOpenAI says Astra processes video and audio natively, not as an add-on — so lip-sync, background noise, and overlapping speech become signal instead of noise.\n\nIt doesn't just transcribe — it comprehends tone, intent, and who said what to whom. 🎙️ A recording stops being an archive and becomes queryable context.\n\nIf your product logs recordings today, assume a competitor will let users question them tomorrow. 🚨\n\nTake one messy audio file from your product and run it through a comprehension-style prompt this week. What does it catch that your current pipeline misses? 👇"
+      }
+    },
+    "instagram_caption": "If your app records audio or video, OpenAI's new GPT-6.3 Astra can now natively watch and hear it. 👀\n\nOpenAI says Astra processes video and audio natively, not as an add-on — so lip-sync, background noise, and overlapping speech become signal instead of noise.\n\nIt doesn't just transcribe — it comprehends tone, intent, and who said what to whom. 🎙️ A recording stops being an archive and becomes queryable context.\n\nIf your product logs recordings today, assume a competitor will let users question them tomorrow. 🚨\n\nTake one messy audio file from your product and run it through a comprehension-style prompt this week. What does it catch that your current pipeline misses? 👇",
+    "carousel_slides": [
+      {
+        "hook": "Can your product hear what users really mean?",
+        "description": "Astra natively processes video and audio, so recordings become queryable context—not just archives your users ignore.",
+        "visual_hint": "Close-up of a smiling person speaking into a microphone",
+        "layout_type": "hero",
+        "icon": "waves",
+        "image_query": "microphone recording studio"
+      },
+      {
+        "hook": "Astra processes video and audio natively",
+        "description": "No bolt-on transcription—lip-sync, background noise, and overlapping speech are signal, not garbage to discard.",
+        "visual_hint": "Split screen showing audio waveform and video frames",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "audio waveform monitor",
+        "image": "https://images.pexels.com/photos/6892721/pexels-photo-6892721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "It doesn't just transcribe—it comprehends",
+        "description": "Tone, intent, who said what to whom: your recordings stop being archives and become actionable context.",
+        "visual_hint": "Abstract visualization of sound waves transforming into data",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "sound wave visualization",
+        "image": "https://images.pexels.com/photos/6892911/pexels-photo-6892911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Redesign your recordings before competitors do",
+        "description": "If your product logs audio or video today, assume users will soon ask questions of it. UX is the real threat.",
+        "visual_hint": "Hand holding a smartphone with a recording app open",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone recording app",
+        "image": "https://images.pexels.com/photos/8360447/pexels-photo-8360447.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test Astra on one raw file this week",
+        "description": "Take a messy audio file from your product and run a comprehension prompt. Does it surface what your pipeline misses?",
+        "visual_hint": "Laptop screen showing audio file with analysis overlay",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop audio analysis",
+        "image": "https://images.pexels.com/photos/7285290/pexels-photo-7285290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200",
+    "savedAt": "2026-12-12T04:50:57.785Z",
+    "sourceId": "cb6f5cba8658c36e643cf2cca087c2b9"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "openai-says-chatgpt-has-new-interventions-for-conv",
     "prompt_version": "1.0.0",
     "status": "published",

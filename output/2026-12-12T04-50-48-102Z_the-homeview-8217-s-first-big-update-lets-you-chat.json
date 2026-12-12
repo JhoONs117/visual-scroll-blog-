@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "the-homeview-8217-s-first-big-update-lets-you-chat",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "pubDate": "2026-12-10T21:59:56.000Z",
+  "slides": [
+    "Why does HomeView suddenly want you talking to AI?",
+    "Its first major update adds ChatGPT and Claude chat",
+    "But the assistants can act on your home devices, not just talk",
+    "Your routines become conversational — no app switching required",
+    "Try one daily command by voice this week"
+  ],
+  "thread_text": [
+    "1. HomeView flips the switch\n\nThe home app now has a direct chat line to ChatGPT and Claude, and it can act on what you say.",
+    "2. Chat is the new remote\n\nThis first big update isn't just talk — the assistants can command your devices, so a sentence replaces a tap.",
+    "3. Routines go conversational\n\nYou no longer bounce between apps to trigger a scene; you just say it and the routine follows.",
+    "4. Talk, and it happens\n\nOnce chat can act on your home, every spoken request becomes a potential trigger — not a suggestion.",
+    "5. Say one command this week\n\nPick a daily task and try it by voice once. Did it actually save time, or did you have to fix it after?"
+  ],
+  "video_script": [
+    "HomeView's first big update brings AI chat into your home.",
+    "ChatGPT and Claude can now control your devices, not just talk.",
+    "Your routines become conversational, so you stop switching apps.",
+    "Just say a command and the assistant acts on it.",
+    "Try one daily voice command this week and see if it helps."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. HomeView flips the switch\n\nThe home app now has a direct chat line to ChatGPT and Claude, and it can act on what you say.",
+        "2. Chat is the new remote\n\nThis first big update isn't just talk — the assistants can command your devices, so a sentence replaces a tap.",
+        "3. Routines go conversational\n\nYou no longer bounce between apps to trigger a scene; you just say it and the routine follows.",
+        "4. Talk, and it happens\n\nOnce chat can act on your home, every spoken request becomes a potential trigger — not a suggestion.",
+        "5. Say one command this week\n\nPick a daily task and try it by voice once. Did it actually save time, or did you have to fix it after?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "HomeView's first big update brings AI chat into your home.",
+        "ChatGPT and Claude can now control your devices, not just talk.",
+        "Your routines become conversational, so you stop switching apps.",
+        "Just say a command and the assistant acts on it.",
+        "Try one daily voice command this week and see if it helps."
+      ]
+    },
+    "instagram": {
+      "caption": "You can now open HomeView and type a message to ChatGPT or Claude — and the assistant will actually control your lights, thermostat, and scenes.\n\nThe app's first major update adds a direct chat line to both assistants. Until now, chat could only answer; this one acts on your devices.\n\nThat means routines stop being taps and menus. You say \"movie time,\" and the scene runs.\n\nLess app switching, more trust in a sentence. 🤖\n\nIf you build or publish smart-home content, your tutorials now have a new input to cover — voice commands that do things, not just suggest them.\n\nWhat's one daily task you'd hand to a chat assistant first? 💬"
+    }
+  },
+  "instagram_caption": "You can now open HomeView and type a message to ChatGPT or Claude — and the assistant will actually control your lights, thermostat, and scenes.\n\nThe app's first major update adds a direct chat line to both assistants. Until now, chat could only answer; this one acts on your devices.\n\nThat means routines stop being taps and menus. You say \"movie time,\" and the scene runs.\n\nLess app switching, more trust in a sentence. 🤖\n\nIf you build or publish smart-home content, your tutorials now have a new input to cover — voice commands that do things, not just suggest them.\n\nWhat's one daily task you'd hand to a chat assistant first? 💬",
+  "carousel_slides": [
+    {
+      "hook": "Your AI assistant can now control your home",
+      "description": "HomeView's first big update adds ChatGPT and Claude chat, letting assistants act on devices, not just talk.",
+      "visual_hint": "Smart speaker with AI chat bubble",
+      "layout_type": "hero",
+      "icon": "waves",
+      "image_query": "smart speaker"
+    },
+    {
+      "hook": "Chat is the new remote control",
+      "description": "The update lets assistants command your devices directly, so a sentence replaces a tap.",
+      "visual_hint": "Hand holding phone with chat interface",
+      "layout_type": "right-focus",
+      "icon": "tag",
+      "image_query": "smartphone app",
+      "image": "https://images.pexels.com/photos/7151031/pexels-photo-7151031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Assistants act on your home devices",
+      "description": "Chat isn't just talk—assistants can execute commands, turning spoken requests into real actions.",
+      "visual_hint": "Smart home devices connected by lines",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "smart home devices",
+      "image": "https://images.pexels.com/photos/28087045/pexels-photo-28087045.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your routines become conversational",
+      "description": "No more app switching: just say a scene and the routine follows, making triggers effortless.",
+      "visual_hint": "Person speaking to smart display",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "voice assistant",
+      "image": "https://images.pexels.com/photos/4790267/pexels-photo-4790267.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Try one daily command by voice this week",
+      "description": "Pick a daily task and try it by voice once. Save this post and share your result.",
+      "visual_hint": "Person using voice command on phone",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "voice command",
+      "image": "https://images.pexels.com/photos/7188823/pexels-photo-7188823.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&amp;strip=all&amp;crop=0%2C15.095986038394%2C100%2C69.808027923211&amp;w=1200",
+  "savedAt": "2026-12-12T04:51:15.702Z",
+  "sourceId": "15acf790334b9445c9ade79d0f667838"
+}
