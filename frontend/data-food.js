@@ -2,6 +2,117 @@ window.FOOD_ARTICLES = [
   {
     "schema_version": 2,
     "agent": "food",
+    "slug": "pasta-con-cipolle-e-formaggio",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Pasta con cipolle e formaggio",
+    "link": "https://ricette.giallozafferano.it/Pasta-con-cipolle-e-formaggio.html",
+    "pubDate": "Thu, 10 Dec 2026 10:48:00 +0100",
+    "content": "Pasta con cipolle e formaggio Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X SPECIALE Pasta italiana: sapore unico in collaborazione con Primi piatti Pasta Contenuto Sponsorizzato Pasta con cipolle e formaggio /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 1079,5 Calorie per porzione Energia Kcal 1079,5 Carboidrati g 102,9 &nbsp;&nbsp;di cui zuccheri g 24,3 Proteine g 44,3 Grassi g 50,5 &nbsp;&nbsp;di cui saturi g 26,7 Fibre g 6 Colesterolo mg 137,7 Sodio mg 1286,7 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Light Difficoltà: Facile Preparazione: 15 min Cottura: 1 h 20 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La pasta con cipolle e formaggio è un primo piatto ricco di gusto, ispirato alla celebre zuppa di cipolle francese , conosciuta anche come soupe à l'oignon . Una ricetta che ripercorre i sapori intensi e avvolgenti della tradizione francese, reinterpretandoli con un ingrediente speciale della nostra cucina: la pasta mista , un formato rustico composto da tanti tipi di pasta diversi, perfetto per le preparazioni in brodo. Il segreto di questa ricetta sta nella cottura lenta delle cipolle , che diventano morbide, dolci e leggermente caramellate, sprigionando tutto il loro sapore. Il brodo di pollo, il vino bianco e il timo contribuiscono a creare una base aromatica ricca e profumata, nella quale viene cotta direttamente la pasta mista. Il tocco finale è la gratinatura in forno con il Gruyère, che regala una crosticina dorata e irresistibile, proprio come nella classica zuppa di cipolle. Calda, saporita e corroborante, la pasta con cipolle e formaggio gratinato è un vero comfort food invernale , ideale da gustare nelle sere più fredde, magari servita in cocotte individuali appena sfornate. Un piatto che unisce la semplicità della cucina di casa al fascino della tradizione francese, per portare in tavola sapori intramontabili in una veste nuova e accattivante. Se amate le paste in brodo rustiche e saporite, provate anche: Pastina gourmet Pasta e lenticchie cremosa Minestra di pasta con legumi misti e alloro Pastina in brodo di carne Pasta with Onions and Cheese INGREDIENTI 1079,5 Calorie per porzione Pasta Mista 320 g Cipolle bianche dapulire 800 g Gruyère DOP 250 g Burro 100 g Vino bianco 200 g Zucchero 20 g Sale fino q.b. Olio extravergine d'oliva 10 g Timo q.b. Brodo di pollo 2 l AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Pasta con cipolle e formaggio Per preparare la pasta e cipolle gratinata, iniziate dalla pulizia delle cipolle: eliminate la buccia esterna e tagliatele a metà 1 . Trasferitele nel boccale di un mixer 2 e frullatele a scatti ripetuti, fino a ottenere un trito grossolano, senza ridurle in purea 3 . In una pentola capiente fate sciogliere il burro insieme all’olio extravergine d’oliva 4 , quindi aggiungete i rametti di timo 5 e lasciate insaporire il fondo per qualche istante. Eliminate il timo e unite le cipolle tritate 6 . Lasciate insaporire le cipolle a fiamma medio-alta per circa 2-3 minuti, mescolando spesso, finché inizieranno ad ammorbidirsi e a prendere colore. A questo punto sfumate con il vino bianco 7 e lasciate evaporare completamente la parte alcolica. Abbassate la fiamma al minimo, aggiungete il sale e lo zucchero 8 , quindi proseguite la cottura per circa 30 minuti, mescolando di tanto in tanto. Trascorso questo tempo, versate 2 litri di brodo di pollo caldo 9 . Mescolate bene 10 e lasciate cuocere per altri 20 minuti, in modo che le cipolle diventino morbide e il brodo si insaporisca. A questo punto versate la pasta direttamente nella pentola 11 e cuocetela fino a quando sarà ben al dente, mescolando di tanto in tanto. Nel frattempo grattugiate il Gruyère con una grattugia a fori larghi 12 . Quando la pasta sarà pronta, distribuitela insieme al suo brodo nelle 4 cocotte individuali 13 14 . Cospargete la superficie con abbondante Gruyère grattugiato. Sistemate le cocotte su una teglia da forno 15 . Cuocete in forno ventilato preriscaldato a 220°C per circa 10 minuti, o fino a quando il formaggio sarà completamente fuso e si sarà formata una crosticina dorata in superficie 16 . Sfornate le cocotte con attenzione 17 e lasciatele riposare per qualche istante prima di servire. La vostra pasta e cipolle gratinata è pronta per essere gustata, calda e filante 18 ! Conservazione Consigliamo di consumare subito la pasta con cipolle e formaggio. Consiglio Al posto del brodo di pollo andrà bene quello di manzo per un sapore più ricco o quello di verdure per una versione più leggera. Potete sostituite il Gruyère con della fontina. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Zucchero Timo Pasta Olio di oliva Burro Cipolla Scopri tutto sugli ingredienti Presente in: Primi piatti sfiziosi , Primi piatti al forno , Ricette sfiziose , Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Torte salate Torta salata cipolle e Gruyère DOP 1 4.3 La torta salata cipolle e Gruyere DOP è un piatto unico molto saporito, semplice e sfiziosa da preparare conquisterà tutti. Cucinala insieme a noi! Vai alla ricetta Primi piatti Zuppa di cipolle 242 4.3 La zuppa di cipolle gratinata, o soupe à l’oignon, è un piatto tradizionale della cucina francese, arricchito con pane e formaggio. Scopri la ricetta! Vai alla ricetta Primi piatti Pastina in brodo di carne 4.8 La pastina in brodo di carne è una ricetta semplice e confortante con verdure frullate e carne sfilacciata, cremosa e perfetta per tutta la famiglia. Vai alla ricetta Primi piatti Pastina in brodo 2 3.4 Pastina in brodo di verdure, un grande comfort food della tradizione: semplice e calda, perfetta per coccolarsi con gusto soprattutto in inverno! Vai alla ricetta Primi piatti Zuppa di cipolle ai 4 formaggi francesi 9 4.4 La zuppa di cipolle ai 4 formaggi francesi è una gustosa rivisitazione della famosa ricetta, un primo piatto molto saporito e semplice da preparare. Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+    "slides": [
+      "Pasta gratinata con cipolle caramellate e formaggio",
+      "Pasta mista, cipolle, Gruyère, burro e brodo",
+      "Cipolle trifolate lentamente con timo e vino",
+      "Pasta cotta nel brodo, poi gratinata in forno",
+      "Servite in cocotte calde e filanti"
+    ],
+    "instagram_caption": "La pasta gratinata che sa di domenica e di coccola 🧅\nCipolle trifolate lente con timo e vino, poi pasta cotta nel brodo e via in forno con tanto Gruyère filante.\nServita in cocotte fumanti, dove la crosticina croccante incontra un cuore cremoso che conquista al primo cucchiaio.\nProvala questo weekend e lasciati avvolgere dal profumo 🧀✨",
+    "formats": {
+      "instagram": {
+        "caption": "La pasta gratinata che sa di domenica e di coccola 🧅\nCipolle trifolate lente con timo e vino, poi pasta cotta nel brodo e via in forno con tanto Gruyère filante.\nServita in cocotte fumanti, dove la crosticina croccante incontra un cuore cremoso che conquista al primo cucchiaio.\nProvala questo weekend e lasciati avvolgere dal profumo 🧀✨"
+      },
+      "tiktok": {
+        "script": [
+          "Cipolle a fettine sottili, tanta pazienza",
+          "Burro e timo, sfumo col vino bianco",
+          "Pasta mista nel brodo, si cuoce lì",
+          "Gruyère grattugiato sopra, che filante",
+          "In forno, poi cocotte calde e buone"
+        ]
+      },
+      "x": {
+        "thread": [
+          "Cipolle caramellate + Gruyère + pasta gratinata. Non è una lasagna, è meglio. Fidati, finché non la provi non capisci. 🧅",
+          "Si parte dalle cipolle: fuoco basso, burro, timo e una spruzzata di vino bianco. Trifolate lente finché non diventano oro. Qui si costruisce tutto.",
+          "Cuoci la pasta direttamente nel brodo, così assorbe tutto. Poi mischia con le cipolle e tanto Gruyère grattugiato. Un filo di burro e via.",
+          "Inforna in cocotte roventi finché la crosta non fa 'crack' e il formaggio fila. Servi subito, senza aspettare nessuno.",
+          "Trucco: aggiungi un cucchiaio di brodo caldo nel piatto prima di servire. La filantezza raddoppia. Provata? Dimmi com'è andata 👇"
+        ]
+      }
+    },
+    "video_script": [
+      "Cipolle a fettine sottili, tanta pazienza",
+      "Burro e timo, sfumo col vino bianco",
+      "Pasta mista nel brodo, si cuoce lì",
+      "Gruyère grattugiato sopra, che filante",
+      "In forno, poi cocotte calde e buone"
+    ],
+    "thread_text": [
+      "Cipolle caramellate + Gruyère + pasta gratinata. Non è una lasagna, è meglio. Fidati, finché non la provi non capisci. 🧅",
+      "Si parte dalle cipolle: fuoco basso, burro, timo e una spruzzata di vino bianco. Trifolate lente finché non diventano oro. Qui si costruisce tutto.",
+      "Cuoci la pasta direttamente nel brodo, così assorbe tutto. Poi mischia con le cipolle e tanto Gruyère grattugiato. Un filo di burro e via.",
+      "Inforna in cocotte roventi finché la crosta non fa 'crack' e il formaggio fila. Servi subito, senza aspettare nessuno.",
+      "Trucco: aggiungi un cucchiaio di brodo caldo nel piatto prima di servire. La filantezza raddoppia. Provata? Dimmi com'è andata 👇"
+    ],
+    "carousel_slides": [
+      {
+        "hook": "Pasta gratinata con cipolle e formaggio",
+        "description": "Un primo piatto cremoso e filante, con cipolle caramellate e crosta dorata.",
+        "visual_hint": "pasta gratinata filante",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "savory pasta gratin"
+      },
+      {
+        "hook": "Pasta mista, cipolle e Gruyère",
+        "description": "Ingredienti semplici: pasta mista, cipolle dolci, burro e brodo per un sapore avvolgente.",
+        "visual_hint": "ingredienti sul tavolo",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "savory pasta ingredients",
+        "image": "https://images.pexels.com/photos/4038950/pexels-photo-4038950.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Cipolle trifolate con timo",
+        "description": "La lenta trifolatura con timo e vino sprigiona dolcezza e profumo.",
+        "visual_hint": "cipolle in padella",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "savory caramelized onions",
+        "image": "https://images.pexels.com/photos/37249096/pexels-photo-37249096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Pasta cotta nel brodo",
+        "description": "La pasta assorbe il brodo, poi gratinata in forno per una crosticina perfetta.",
+        "visual_hint": "pasta nel brodo",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "savory pasta broth",
+        "image": "https://images.pexels.com/photos/27219790/pexels-photo-27219790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Servite in cocotte filanti",
+        "description": "Portate in cocotte calde per un effetto filante e una presentazione rustica.",
+        "visual_hint": "cocotte filante",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "savory pasta cocotte",
+        "image": "https://images.pexels.com/photos/25524076/pexels-photo-25524076.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "dish_type": "pasta",
+    "signature_ingredients": [
+      "pasta mista",
+      "cipolle",
+      "Gruyère"
+    ],
+    "image": "https://www.giallozafferano.it/images/368-36887/Pasta-con-cipolle-e-formaggio_1200x800_wm.jpg",
+    "savedAt": "2026-12-12T21:25:51.599Z",
+    "sourceId": "e04001e6fe5d5b98c36b056b30d0d11a"
+  },
+  {
+    "schema_version": 2,
+    "agent": "food",
     "slug": "pasta-con-salsa-allo-zafferano-e-tartare-di-gamber",
     "prompt_version": "1.0.0",
     "status": "published",

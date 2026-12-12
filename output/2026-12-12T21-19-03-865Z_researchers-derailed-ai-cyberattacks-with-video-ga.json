@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "researchers-derailed-ai-cyberattacks-with-video-ga",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "pubDate": "2026-12-12T19:13:02.000Z",
+  "slides": [
+    "Can video games really stop AI cyberattacks?",
+    "Researchers built a game to redirect attacking AI agents",
+    "The AI never knew it was being manipulated",
+    "Security teams can now spot AI attacks before damage",
+    "Test one game-based defense in your sandbox"
+  ],
+  "thread_text": [
+    "1. The AI never knew\n\nResearchers built a game to redirect attacking AI agents. The AI never knew it was being manipulated.",
+    "2. Redirect, not block\n\nInstead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+    "3. Before damage hits\n\nTest one game-based defense in your sandbox. See if you can redirect an attacking AI agent.",
+    "4. Can video games stop AI?\n\nSecurity teams can now spot AI attacks before damage. Test one game-based defense in your sandbox.",
+    "5. Try this in your sandbox\n\nTake an attacking AI agent and simulate a redirect. If you haven't done it, start there."
+  ],
+  "video_script": [
+    "Can video games really stop AI cyberattacks?",
+    "Researchers built a game to redirect attacking AI agents.",
+    "The AI never knew it was being manipulated.",
+    "Security teams can now spot AI attacks before damage.",
+    "Test one game-based defense in your sandbox."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. The AI never knew\n\nResearchers built a game to redirect attacking AI agents. The AI never knew it was being manipulated.",
+        "2. Redirect, not block\n\nInstead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+        "3. Before damage hits\n\nTest one game-based defense in your sandbox. See if you can redirect an attacking AI agent.",
+        "4. Can video games stop AI?\n\nSecurity teams can now spot AI attacks before damage. Test one game-based defense in your sandbox.",
+        "5. Try this in your sandbox\n\nTake an attacking AI agent and simulate a redirect. If you haven't done it, start there."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Can video games really stop AI cyberattacks?",
+        "Researchers built a game to redirect attacking AI agents.",
+        "The AI never knew it was being manipulated.",
+        "Security teams can now spot AI attacks before damage.",
+        "Test one game-based defense in your sandbox."
+      ]
+    },
+    "instagram": {
+      "caption": "Researchers built a video game specifically to redirect AI agents mid-cyberattack — and the AI never realized it was being manipulated 🎮\n\nInstead of blocking attacks, the game steers the attacking AI somewhere else.\n\nSecurity teams can now spot these attacks before any damage lands.\n\nIf you build or ship software, this means defense tools may soon work by misdirection, not just firewalls 🛡️\n\nWould you trust a game to outsmart an attacking AI in your own sandbox? 🤔"
+    }
+  },
+  "instagram_caption": "Researchers built a video game specifically to redirect AI agents mid-cyberattack — and the AI never realized it was being manipulated 🎮\n\nInstead of blocking attacks, the game steers the attacking AI somewhere else.\n\nSecurity teams can now spot these attacks before any damage lands.\n\nIf you build or ship software, this means defense tools may soon work by misdirection, not just firewalls 🛡️\n\nWould you trust a game to outsmart an attacking AI in your own sandbox? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "The AI never knew it was manipulated",
+      "description": "Researchers built a game to redirect attacking AI agents, steering them away without detection. Security teams gain a new defense.",
+      "visual_hint": "AI agent avatar surrounded by game interface",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "computer game screen"
+    },
+    {
+      "hook": "Redirect, not block: a new defense",
+      "description": "Instead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+      "visual_hint": "AI agent being rerouted by game elements",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "video game controller",
+      "image": "https://images.pexels.com/photos/11382204/pexels-photo-11382204.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Spot AI attacks before damage hits",
+      "description": "The game-based defense lets security teams detect and redirect attacking AI agents early, preventing damage.",
+      "visual_hint": "Security dashboard showing AI attack detection",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "security operations center",
+      "image": "https://images.pexels.com/photos/5408005/pexels-photo-5408005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test game-based defense in your sandbox",
+      "description": "Simulate an attacking AI agent and see if you can redirect it using game tactics. Start experimenting today.",
+      "visual_hint": "Hands setting up sandbox simulation",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "sandbox testing environment",
+      "image": "https://images.pexels.com/photos/39038427/pexels-photo-39038427.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this and try it now",
+      "description": "Take an attacking AI agent and simulate a redirect in your sandbox. If you haven't done it, start there.",
+      "visual_hint": "Sandbox simulation with redirect arrow",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "sandbox simulation",
+      "image": "https://images.pexels.com/photos/39369843/pexels-photo-39369843.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&amp;strip=all&amp;crop=0.10125%2C0%2C99.7975%2C100&amp;w=1200",
+  "savedAt": "2026-12-12T21:19:11.804Z",
+  "sourceId": "0d5232781e70b182d499ca0e2c6187c7"
+}

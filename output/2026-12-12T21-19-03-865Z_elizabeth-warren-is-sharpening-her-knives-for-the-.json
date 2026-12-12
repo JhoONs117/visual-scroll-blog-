@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "elizabeth-warren-is-sharpening-her-knives-for-the-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "pubDate": "2026-12-11T13:00:00.000Z",
+  "slides": [
+    "Why is Warren targeting AI companies now?",
+    "She wants stricter rules on data and competition.",
+    "Big Tech may face structural breakups, not just fines.",
+    "Startups could gain room, but compliance costs rise.",
+    "Ask your AI vendor: what changes if Warren wins?"
+  ],
+  "thread_text": [
+    "1. Breakup, not fines\n\nWarren's new push targets AI market structure, not just algorithms. She wants regulators to treat data concentration as an antitrust issue — and she's starting with the biggest players.",
+    "2. Data as a bottleneck\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors. That single rule could force open APIs and shared datasets — a first for the industry.",
+    "3. Startups win, then pay\n\nSmaller AI labs could gain access to data they currently can't touch. But the compliance layer — audits, reporting, data-provenance logs — will cost more than most seed rounds.",
+    "4. The vendor question\n\nIf structural breakups become real, contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet.",
+    "5. Test your vendor now\n\nCheck if your AI contract has a data portability clause. If not, ask your vendor what happens to your model weights if they're forced to divest. Do it this week."
+  ],
+  "video_script": [
+    "Warren is targeting AI market structure, not just algorithms.",
+    "She wants to treat data access as an antitrust issue.",
+    "That means possible breakups, not just fines for big tech.",
+    "Startups could gain room, but compliance costs will rise.",
+    "Ask your AI vendor: what changes if Warren wins?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Breakup, not fines\n\nWarren's new push targets AI market structure, not just algorithms. She wants regulators to treat data concentration as an antitrust issue — and she's starting with the biggest players.",
+        "2. Data as a bottleneck\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors. That single rule could force open APIs and shared datasets — a first for the industry.",
+        "3. Startups win, then pay\n\nSmaller AI labs could gain access to data they currently can't touch. But the compliance layer — audits, reporting, data-provenance logs — will cost more than most seed rounds.",
+        "4. The vendor question\n\nIf structural breakups become real, contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet.",
+        "5. Test your vendor now\n\nCheck if your AI contract has a data portability clause. If not, ask your vendor what happens to your model weights if they're forced to divest. Do it this week."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Warren is targeting AI market structure, not just algorithms.",
+        "She wants to treat data access as an antitrust issue.",
+        "That means possible breakups, not just fines for big tech.",
+        "Startups could gain room, but compliance costs will rise.",
+        "Ask your AI vendor: what changes if Warren wins?"
+      ]
+    },
+    "instagram": {
+      "caption": "Warren wants to treat data concentration as an antitrust issue, not just fine the algorithms. She's starting with the biggest AI players. ⚖️\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors.\n\nStructural breakups could become real — not just penalties.\n\nIf that happens, your contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet. 🔍\n\nStartups might gain access to data they can't touch today, but audits and reporting will cost more than most seed rounds. 💸\n\nCheck your AI contract this week: does it have a data portability clause? If not, ask your vendor what happens to your model weights if they're forced to divest. 📄"
+    }
+  },
+  "instagram_caption": "Warren wants to treat data concentration as an antitrust issue, not just fine the algorithms. She's starting with the biggest AI players. ⚖️\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors.\n\nStructural breakups could become real — not just penalties.\n\nIf that happens, your contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet. 🔍\n\nStartups might gain access to data they can't touch today, but audits and reporting will cost more than most seed rounds. 💸\n\nCheck your AI contract this week: does it have a data portability clause? If not, ask your vendor what happens to your model weights if they're forced to divest. 📄",
+  "carousel_slides": [
+    {
+      "hook": "Big Tech breakups: not just fines?",
+      "description": "Warren targets AI market structure, treating data concentration as an antitrust issue—starting with the biggest players.",
+      "visual_hint": "Gavel hitting a circuit board",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "gavel court"
+    },
+    {
+      "hook": "Data as a bottleneck?",
+      "description": "Her plan restricts how AI firms collect and reuse competitor training data, potentially forcing open APIs and shared datasets.",
+      "visual_hint": "Server rack with glowing data streams",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "server room",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Startups win first, pay later",
+      "description": "Smaller labs gain data access, but compliance costs—audits, reporting, provenance logs—will exceed most seed rounds.",
+      "visual_hint": "Startup office with anxious founders",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "startup office",
+      "image": "https://images.pexels.com/photos/5324900/pexels-photo-5324900.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your AI vendor contract is at risk",
+      "description": "If breakups become real, contracts may need exit clauses and data portability terms—most buyers haven't asked.",
+      "visual_hint": "Hand holding contract with warning sign",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "contract signing",
+      "image": "https://images.pexels.com/photos/8441783/pexels-photo-8441783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check your AI contract today",
+      "description": "Look for a data portability clause. If missing, ask your vendor what happens to model weights if they divest.",
+      "visual_hint": "Checklist with magnifying glass",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "magnifying glass document",
+      "image": "https://images.pexels.com/photos/12719255/pexels-photo-12719255.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-12T21:19:24.651Z",
+  "sourceId": "cfc3a6296d87bfd80338579c8bb2a229"
+}

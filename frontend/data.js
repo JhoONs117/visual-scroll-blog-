@@ -2,6 +2,318 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "elizabeth-warren-is-sharpening-her-knives-for-the-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "pubDate": "2026-12-11T13:00:00.000Z",
+    "slides": [
+      "Why is Warren targeting AI companies now?",
+      "She wants stricter rules on data and competition.",
+      "Big Tech may face structural breakups, not just fines.",
+      "Startups could gain room, but compliance costs rise.",
+      "Ask your AI vendor: what changes if Warren wins?"
+    ],
+    "thread_text": [
+      "1. Breakup, not fines\n\nWarren's new push targets AI market structure, not just algorithms. She wants regulators to treat data concentration as an antitrust issue — and she's starting with the biggest players.",
+      "2. Data as a bottleneck\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors. That single rule could force open APIs and shared datasets — a first for the industry.",
+      "3. Startups win, then pay\n\nSmaller AI labs could gain access to data they currently can't touch. But the compliance layer — audits, reporting, data-provenance logs — will cost more than most seed rounds.",
+      "4. The vendor question\n\nIf structural breakups become real, contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet.",
+      "5. Test your vendor now\n\nCheck if your AI contract has a data portability clause. If not, ask your vendor what happens to your model weights if they're forced to divest. Do it this week."
+    ],
+    "video_script": [
+      "Warren is targeting AI market structure, not just algorithms.",
+      "She wants to treat data access as an antitrust issue.",
+      "That means possible breakups, not just fines for big tech.",
+      "Startups could gain room, but compliance costs will rise.",
+      "Ask your AI vendor: what changes if Warren wins?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Breakup, not fines\n\nWarren's new push targets AI market structure, not just algorithms. She wants regulators to treat data concentration as an antitrust issue — and she's starting with the biggest players.",
+          "2. Data as a bottleneck\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors. That single rule could force open APIs and shared datasets — a first for the industry.",
+          "3. Startups win, then pay\n\nSmaller AI labs could gain access to data they currently can't touch. But the compliance layer — audits, reporting, data-provenance logs — will cost more than most seed rounds.",
+          "4. The vendor question\n\nIf structural breakups become real, contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet.",
+          "5. Test your vendor now\n\nCheck if your AI contract has a data portability clause. If not, ask your vendor what happens to your model weights if they're forced to divest. Do it this week."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Warren is targeting AI market structure, not just algorithms.",
+          "She wants to treat data access as an antitrust issue.",
+          "That means possible breakups, not just fines for big tech.",
+          "Startups could gain room, but compliance costs will rise.",
+          "Ask your AI vendor: what changes if Warren wins?"
+        ]
+      },
+      "instagram": {
+        "caption": "Warren wants to treat data concentration as an antitrust issue, not just fine the algorithms. She's starting with the biggest AI players. ⚖️\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors.\n\nStructural breakups could become real — not just penalties.\n\nIf that happens, your contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet. 🔍\n\nStartups might gain access to data they can't touch today, but audits and reporting will cost more than most seed rounds. 💸\n\nCheck your AI contract this week: does it have a data portability clause? If not, ask your vendor what happens to your model weights if they're forced to divest. 📄"
+      }
+    },
+    "instagram_caption": "Warren wants to treat data concentration as an antitrust issue, not just fine the algorithms. She's starting with the biggest AI players. ⚖️\n\nHer proposal would restrict how AI firms collect and reuse training data from competitors.\n\nStructural breakups could become real — not just penalties.\n\nIf that happens, your contracts with big AI vendors may need exit clauses and data portability terms. Most buyers haven't asked for those yet. 🔍\n\nStartups might gain access to data they can't touch today, but audits and reporting will cost more than most seed rounds. 💸\n\nCheck your AI contract this week: does it have a data portability clause? If not, ask your vendor what happens to your model weights if they're forced to divest. 📄",
+    "carousel_slides": [
+      {
+        "hook": "Big Tech breakups: not just fines?",
+        "description": "Warren targets AI market structure, treating data concentration as an antitrust issue—starting with the biggest players.",
+        "visual_hint": "Gavel hitting a circuit board",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "gavel court"
+      },
+      {
+        "hook": "Data as a bottleneck?",
+        "description": "Her plan restricts how AI firms collect and reuse competitor training data, potentially forcing open APIs and shared datasets.",
+        "visual_hint": "Server rack with glowing data streams",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server room",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Startups win first, pay later",
+        "description": "Smaller labs gain data access, but compliance costs—audits, reporting, provenance logs—will exceed most seed rounds.",
+        "visual_hint": "Startup office with anxious founders",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "startup office",
+        "image": "https://images.pexels.com/photos/5324900/pexels-photo-5324900.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your AI vendor contract is at risk",
+        "description": "If breakups become real, contracts may need exit clauses and data portability terms—most buyers haven't asked.",
+        "visual_hint": "Hand holding contract with warning sign",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "contract signing",
+        "image": "https://images.pexels.com/photos/8441783/pexels-photo-8441783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check your AI contract today",
+        "description": "Look for a data portability clause. If missing, ask your vendor what happens to model weights if they divest.",
+        "visual_hint": "Checklist with magnifying glass",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "magnifying glass document",
+        "image": "https://images.pexels.com/photos/12719255/pexels-photo-12719255.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-12T21:19:24.651Z",
+    "sourceId": "cfc3a6296d87bfd80338579c8bb2a229"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "openai-s-new-water-and-power-numbers-are-missing-t",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "pubDate": "2026-12-12T17:24:57.000Z",
+    "slides": [
+      "What if OpenAI's water numbers hide the real story?",
+      "Its new report tracks water and power use per query.",
+      "But those totals miss the energy spent training models.",
+      "Ask vendors for training costs, not just inference totals.",
+      "One question today: what's omitted from the sustainability report?"
+    ],
+    "thread_text": [
+      "1. The hidden water cost\n\nOpenAI's new report tracks water and power per query, but those totals skip the energy spent training the models. The real environmental bill is far larger than what they show.",
+      "2. Training is the elephant\n\nTraining a single large model can consume as much energy as hundreds of homes use in a year. Yet sustainability reports rarely include those numbers, focusing only on inference.",
+      "3. Inference totals mislead\n\nEven for everyday use, per-query figures hide the full picture. Without training data, you can't compare models fairly or understand your own AI footprint.",
+      "4. Ask for training costs\n\nDemand that vendors disclose training energy and water, not just inference totals. That's the only way to hold them accountable for their true environmental impact.",
+      "5. What's omitted? Today, ask ChatGPT a question and then check: does the sustainability report mention training? If not, you know what's missing."
+    ],
+    "video_script": [
+      "OpenAI's water report hides the biggest cost: training.",
+      "Per-query numbers skip the energy used to train models.",
+      "Training one model can use as much power as hundreds of homes.",
+      "Ask vendors for training costs, not just inference totals.",
+      "What's omitted from the sustainability report? You decide."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The hidden water cost\n\nOpenAI's new report tracks water and power per query, but those totals skip the energy spent training the models. The real environmental bill is far larger than what they show.",
+          "2. Training is the elephant\n\nTraining a single large model can consume as much energy as hundreds of homes use in a year. Yet sustainability reports rarely include those numbers, focusing only on inference.",
+          "3. Inference totals mislead\n\nEven for everyday use, per-query figures hide the full picture. Without training data, you can't compare models fairly or understand your own AI footprint.",
+          "4. Ask for training costs\n\nDemand that vendors disclose training energy and water, not just inference totals. That's the only way to hold them accountable for their true environmental impact.",
+          "5. What's omitted? Today, ask ChatGPT a question and then check: does the sustainability report mention training? If not, you know what's missing."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "OpenAI's water report hides the biggest cost: training.",
+          "Per-query numbers skip the energy used to train models.",
+          "Training one model can use as much power as hundreds of homes.",
+          "Ask vendors for training costs, not just inference totals.",
+          "What's omitted from the sustainability report? You decide."
+        ]
+      },
+      "instagram": {
+        "caption": "A chatbot query's water and power totals just got published — and they leave out the biggest cost.\n\nOpenAI's new report tracks water and power per query, but those totals skip the energy spent training the models. 🙃\n\nTraining a single large model can use as much energy as hundreds of homes use in a year.\n\nSo per-query figures can't tell you your real AI footprint, or let you compare models fairly. 💧\n\nIf you publish or build with AI, ask vendors for training energy and water, not just inference totals.\n\nNext time you use ChatGPT, check the report: does it mention training? ⚡"
+      }
+    },
+    "instagram_caption": "A chatbot query's water and power totals just got published — and they leave out the biggest cost.\n\nOpenAI's new report tracks water and power per query, but those totals skip the energy spent training the models. 🙃\n\nTraining a single large model can use as much energy as hundreds of homes use in a year.\n\nSo per-query figures can't tell you your real AI footprint, or let you compare models fairly. 💧\n\nIf you publish or build with AI, ask vendors for training energy and water, not just inference totals.\n\nNext time you use ChatGPT, check the report: does it mention training? ⚡",
+    "carousel_slides": [
+      {
+        "hook": "What if water numbers hide the real story?",
+        "description": "OpenAI's report tracks water and power per query, but skips training energy — the environmental bill is far larger than shown.",
+        "visual_hint": "Large water droplet over server room",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "water droplet"
+      },
+      {
+        "hook": "Training energy dwarfs everyday query costs",
+        "description": "Training one large model can use as much energy as hundreds of homes yearly, yet reports focus only on inference.",
+        "visual_hint": "Graph comparing training vs inference energy",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "energy graph",
+        "image": "https://images.pexels.com/photos/7567445/pexels-photo-7567445.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Per-query figures mislead without training data",
+        "description": "Without training numbers, you can't compare models fairly or understand your AI footprint. Inference totals alone hide the full picture.",
+        "visual_hint": "Magnifying glass on small number in report",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "magnifying glass report",
+        "image": "https://images.pexels.com/photos/7947748/pexels-photo-7947748.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Demand vendors disclose training energy and water",
+        "description": "Ask for training costs, not just inference totals. That's the only way to hold them accountable for true impact.",
+        "visual_hint": "Hand pointing at disclosure checklist",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "checklist clipboard",
+        "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and ask the hard question",
+        "description": "Next time you use ChatGPT, check: does the sustainability report mention training? If not, you know what's missing. Share this.",
+        "visual_hint": "ChatGPT interface with sustainability report",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "chatgpt screen",
+        "image": "https://images.pexels.com/photos/16027822/pexels-photo-16027822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-12T21:19:17.960Z",
+    "sourceId": "12e1c9afd6cf6d7864392db5a26abfe3"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "researchers-derailed-ai-cyberattacks-with-video-ga",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "pubDate": "2026-12-12T19:13:02.000Z",
+    "slides": [
+      "Can video games really stop AI cyberattacks?",
+      "Researchers built a game to redirect attacking AI agents",
+      "The AI never knew it was being manipulated",
+      "Security teams can now spot AI attacks before damage",
+      "Test one game-based defense in your sandbox"
+    ],
+    "thread_text": [
+      "1. The AI never knew\n\nResearchers built a game to redirect attacking AI agents. The AI never knew it was being manipulated.",
+      "2. Redirect, not block\n\nInstead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+      "3. Before damage hits\n\nTest one game-based defense in your sandbox. See if you can redirect an attacking AI agent.",
+      "4. Can video games stop AI?\n\nSecurity teams can now spot AI attacks before damage. Test one game-based defense in your sandbox.",
+      "5. Try this in your sandbox\n\nTake an attacking AI agent and simulate a redirect. If you haven't done it, start there."
+    ],
+    "video_script": [
+      "Can video games really stop AI cyberattacks?",
+      "Researchers built a game to redirect attacking AI agents.",
+      "The AI never knew it was being manipulated.",
+      "Security teams can now spot AI attacks before damage.",
+      "Test one game-based defense in your sandbox."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The AI never knew\n\nResearchers built a game to redirect attacking AI agents. The AI never knew it was being manipulated.",
+          "2. Redirect, not block\n\nInstead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+          "3. Before damage hits\n\nTest one game-based defense in your sandbox. See if you can redirect an attacking AI agent.",
+          "4. Can video games stop AI?\n\nSecurity teams can now spot AI attacks before damage. Test one game-based defense in your sandbox.",
+          "5. Try this in your sandbox\n\nTake an attacking AI agent and simulate a redirect. If you haven't done it, start there."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Can video games really stop AI cyberattacks?",
+          "Researchers built a game to redirect attacking AI agents.",
+          "The AI never knew it was being manipulated.",
+          "Security teams can now spot AI attacks before damage.",
+          "Test one game-based defense in your sandbox."
+        ]
+      },
+      "instagram": {
+        "caption": "Researchers built a video game specifically to redirect AI agents mid-cyberattack — and the AI never realized it was being manipulated 🎮\n\nInstead of blocking attacks, the game steers the attacking AI somewhere else.\n\nSecurity teams can now spot these attacks before any damage lands.\n\nIf you build or ship software, this means defense tools may soon work by misdirection, not just firewalls 🛡️\n\nWould you trust a game to outsmart an attacking AI in your own sandbox? 🤔"
+      }
+    },
+    "instagram_caption": "Researchers built a video game specifically to redirect AI agents mid-cyberattack — and the AI never realized it was being manipulated 🎮\n\nInstead of blocking attacks, the game steers the attacking AI somewhere else.\n\nSecurity teams can now spot these attacks before any damage lands.\n\nIf you build or ship software, this means defense tools may soon work by misdirection, not just firewalls 🛡️\n\nWould you trust a game to outsmart an attacking AI in your own sandbox? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "The AI never knew it was manipulated",
+        "description": "Researchers built a game to redirect attacking AI agents, steering them away without detection. Security teams gain a new defense.",
+        "visual_hint": "AI agent avatar surrounded by game interface",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "computer game screen"
+      },
+      {
+        "hook": "Redirect, not block: a new defense",
+        "description": "Instead of stopping attacks, the game steers the AI elsewhere. Security teams can now spot AI attacks before damage.",
+        "visual_hint": "AI agent being rerouted by game elements",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "video game controller",
+        "image": "https://images.pexels.com/photos/11382204/pexels-photo-11382204.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Spot AI attacks before damage hits",
+        "description": "The game-based defense lets security teams detect and redirect attacking AI agents early, preventing damage.",
+        "visual_hint": "Security dashboard showing AI attack detection",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "security operations center",
+        "image": "https://images.pexels.com/photos/5408005/pexels-photo-5408005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test game-based defense in your sandbox",
+        "description": "Simulate an attacking AI agent and see if you can redirect it using game tactics. Start experimenting today.",
+        "visual_hint": "Hands setting up sandbox simulation",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "sandbox testing environment",
+        "image": "https://images.pexels.com/photos/39038427/pexels-photo-39038427.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and try it now",
+        "description": "Take an attacking AI agent and simulate a redirect in your sandbox. If you haven't done it, start there.",
+        "visual_hint": "Sandbox simulation with redirect arrow",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "sandbox simulation",
+        "image": "https://images.pexels.com/photos/39369843/pexels-photo-39369843.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&amp;strip=all&amp;crop=0.10125%2C0%2C99.7975%2C100&amp;w=1200",
+    "savedAt": "2026-12-12T21:19:11.804Z",
+    "sourceId": "0d5232781e70b182d499ca0e2c6187c7"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "the-homeview-8217-s-first-big-update-lets-you-chat",
     "prompt_version": "1.0.0",
     "status": "published",
