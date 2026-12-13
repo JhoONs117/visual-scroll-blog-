@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "ai-fan-films-have-none-of-their-low-budget-predece",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "pubDate": "2026-12-12T12:00:00.000Z",
+    "slides": [
+      "Why do AI fan films feel so hollow?",
+      "Low-budget fan films won charm through visible effort",
+      "AI removes the struggle that made those flaws lovable",
+      "Audiences now judge fan films by polish, not passion",
+      "Try watching one with the sound off—what's left?"
+    ],
+    "thread_text": [
+      "1. Why AI fan films feel dead\n\nThey look pristine, but audiences are left cold. The missing ingredient isn't budget—it's the human struggle that used to be visible in every frame.",
+      "2. The charm of visible effort\n\nEarly fan films won hearts because you could see the duct tape and passion. Every shaky camera move and bad wig was proof someone cared enough to try.",
+      "3. AI erases the struggle\n\nWhen AI generates flawless footage, it also removes the mistakes that made those films lovable. The flaws were never the problem—the absence of effort is.",
+      "4. We now expect polish, not passion\n\nAudiences have been trained to judge fan films by production value, not heart. That shift makes AI-generated content feel empty even when it's technically perfect.",
+      "5. Watch with the sound off\n\nTry it: mute an AI fan film and see what's left. If nothing moves you, ask yourself—do you want stories that cost nothing to make?"
+    ],
+    "video_script": [
+      "AI fan films look perfect but feel empty.",
+      "Low budget fan films had charm through visible effort.",
+      "AI removes the struggle that made those flaws lovable.",
+      "Audiences now judge by polish, not by passion.",
+      "Try watching one with the sound off. What's left?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Why AI fan films feel dead\n\nThey look pristine, but audiences are left cold. The missing ingredient isn't budget—it's the human struggle that used to be visible in every frame.",
+          "2. The charm of visible effort\n\nEarly fan films won hearts because you could see the duct tape and passion. Every shaky camera move and bad wig was proof someone cared enough to try.",
+          "3. AI erases the struggle\n\nWhen AI generates flawless footage, it also removes the mistakes that made those films lovable. The flaws were never the problem—the absence of effort is.",
+          "4. We now expect polish, not passion\n\nAudiences have been trained to judge fan films by production value, not heart. That shift makes AI-generated content feel empty even when it's technically perfect.",
+          "5. Watch with the sound off\n\nTry it: mute an AI fan film and see what's left. If nothing moves you, ask yourself—do you want stories that cost nothing to make?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "AI fan films look perfect but feel empty.",
+          "Low budget fan films had charm through visible effort.",
+          "AI removes the struggle that made those flaws lovable.",
+          "Audiences now judge by polish, not by passion.",
+          "Try watching one with the sound off. What's left?"
+        ]
+      },
+      "instagram": {
+        "caption": "Mute an AI fan film and see what's left—often nothing that moves you.\n\nThese films look pristine, yet audiences feel cold watching them. The missing piece isn't budget: it's the visible human struggle.\n\nEarly low-budget fan films won hearts through duct tape, shaky cameras, bad wigs—proof someone cared enough to try. 😕\n\nAI erases that struggle along with the mistakes, leaving technically perfect footage that feels empty. 🎬\n\nAudiences now judge fan films by polish, not passion—so effort stops being the point. 📉\n\nIf you create or publish fan content, the bar shifts from heart to production value, and flawed-but-human work gets overlooked. 🎥\n\nWhen did you last love something not despite its flaws, but because of them?"
+      }
+    },
+    "instagram_caption": "Mute an AI fan film and see what's left—often nothing that moves you.\n\nThese films look pristine, yet audiences feel cold watching them. The missing piece isn't budget: it's the visible human struggle.\n\nEarly low-budget fan films won hearts through duct tape, shaky cameras, bad wigs—proof someone cared enough to try. 😕\n\nAI erases that struggle along with the mistakes, leaving technically perfect footage that feels empty. 🎬\n\nAudiences now judge fan films by polish, not passion—so effort stops being the point. 📉\n\nIf you create or publish fan content, the bar shifts from heart to production value, and flawed-but-human work gets overlooked. 🎥\n\nWhen did you last love something not despite its flaws, but because of them?",
+    "carousel_slides": [
+      {
+        "hook": "AI fan films feel hollow—why?",
+        "description": "AI-generated fan films look flawless, yet audiences feel nothing. The missing ingredient isn't budget—it's visible human struggle.",
+        "visual_hint": "Split screen: pristine CGI vs shaky homemade footage",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "film reel comparison"
+      },
+      {
+        "hook": "Charm came from visible effort.",
+        "description": "Early fan films won hearts with duct tape and passion. Every shaky camera move and bad wig proved someone cared enough to try.",
+        "visual_hint": "Behind-the-scenes: duct tape and wigs on set",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "homemade movie set",
+        "image": "https://images.pexels.com/photos/36305682/pexels-photo-36305682.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "AI removes the struggle that made flaws lovable.",
+        "description": "When AI generates flawless footage, it erases the mistakes that made fan films charming. The flaws were never the problem—the absence of effort is.",
+        "visual_hint": "Robot arm rendering perfect scene, no errors",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "robot arm rendering",
+        "image": "https://images.pexels.com/photos/29054364/pexels-photo-29054364.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "We now expect polish, not passion.",
+        "description": "Audiences have been trained to judge fan films by production value, not heart. That shift makes AI content feel empty even when technically perfect.",
+        "visual_hint": "Side-by-side: slick AI film vs heartfelt amateur film",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "film comparison chart",
+        "image": "https://images.pexels.com/photos/7947759/pexels-photo-7947759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this: watch AI fan films muted.",
+        "description": "Mute an AI fan film and see what's left. If nothing moves you, ask: do you want stories that cost nothing to make?",
+        "visual_hint": "Muted speaker icon over AI film still",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "muted speaker icon",
+        "image": "https://images.pexels.com/photos/37493628/pexels-photo-37493628.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&amp;w=1200",
+    "savedAt": "2026-12-13T09:21:58.539Z",
+    "sourceId": "4630dcd461cea7b4c3a4524e6644479b"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "elizabeth-warren-is-sharpening-her-knives-for-the-",
     "prompt_version": "1.0.0",
     "status": "published",
