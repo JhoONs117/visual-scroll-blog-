@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "publishers-say-meta-planned-book-scanning-operatio",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "pubDate": "2026-12-14T15:27:04.000Z",
+    "slides": [
+      "Why did Meta scan millions of books?",
+      "Publishers say it was planned for AI training",
+      "The documents were internal and explicit",
+      "Your uploaded writing may already be training data",
+      "Ask every platform: where does my text go?"
+    ],
+    "thread_text": [
+      "1. Meta scanned millions of books\n\nPublishers claim the company planned to use them for AI training. The documents that came out are internal and explicit.",
+      "2. Publishers say it was planned\n\nThey allege Meta knew exactly what it was doing. The scan wasn't an accident — it was a strategy.",
+      "3. The documents are explicit\n\nInternal files reportedly describe the training pipeline. This isn't speculation; it's written down.",
+      "4. Your uploads may be next\n\nIf you've posted writing on social media, it might already be in a training set. You probably never consented.",
+      "5. Ask where your text goes\n\nCheck your platform's data policy today. If it doesn't say, email them and ask — you deserve an answer."
+    ],
+    "video_script": [
+      "Meta scanned millions of books. Publishers say it was planned.",
+      "Internal documents are explicit about AI training.",
+      "Your uploaded writing might already be training data.",
+      "Check your platform's data policy right now.",
+      "If it's unclear, ask them where your text goes."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Meta scanned millions of books\n\nPublishers claim the company planned to use them for AI training. The documents that came out are internal and explicit.",
+          "2. Publishers say it was planned\n\nThey allege Meta knew exactly what it was doing. The scan wasn't an accident — it was a strategy.",
+          "3. The documents are explicit\n\nInternal files reportedly describe the training pipeline. This isn't speculation; it's written down.",
+          "4. Your uploads may be next\n\nIf you've posted writing on social media, it might already be in a training set. You probably never consented.",
+          "5. Ask where your text goes\n\nCheck your platform's data policy today. If it doesn't say, email them and ask — you deserve an answer."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Meta scanned millions of books. Publishers say it was planned.",
+          "Internal documents are explicit about AI training.",
+          "Your uploaded writing might already be training data.",
+          "Check your platform's data policy right now.",
+          "If it's unclear, ask them where your text goes."
+        ]
+      },
+      "instagram": {
+        "caption": "Millions of books were scanned, and publishers say the plan was to feed them to AI.\n\nInternal documents reportedly describe it explicitly: this wasn't an accident, it was a strategy. 📚\n\nAnd if you've posted writing online, your words may already be in a training set — probably without you ever agreeing to it.\n\nFor anyone who writes or publishes, the practical question is simple: your text may be working for someone else's model right now.\n\nCheck your platform's data policy today. If it doesn't say where your text goes, email them and ask. 🔍\n\nWould you know if your writing had been scanned? 🤔"
+      }
+    },
+    "instagram_caption": "Millions of books were scanned, and publishers say the plan was to feed them to AI.\n\nInternal documents reportedly describe it explicitly: this wasn't an accident, it was a strategy. 📚\n\nAnd if you've posted writing online, your words may already be in a training set — probably without you ever agreeing to it.\n\nFor anyone who writes or publishes, the practical question is simple: your text may be working for someone else's model right now.\n\nCheck your platform's data policy today. If it doesn't say where your text goes, email them and ask. 🔍\n\nWould you know if your writing had been scanned? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Internal files expose Meta's book-scanning plan",
+        "description": "Publishers claim internal documents describe a deliberate pipeline to scan millions of books for AI training, not an accident.",
+        "visual_hint": "Stack of books under scanner light",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "book scanner"
+      },
+      {
+        "hook": "Was the book scan a strategy?",
+        "description": "Publishers allege Meta knew exactly what it was doing; the scanning operation was planned, not accidental.",
+        "visual_hint": "Side view of bookshelf and scanner",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "library bookshelf",
+        "image": "https://images.pexels.com/photos/5114911/pexels-photo-5114911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The documents reportedly spell it out",
+        "description": "Internal files reportedly describe the training pipeline in explicit terms, turning speculation into documented evidence.",
+        "visual_hint": "Close-up of document with highlighted lines",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "printed documents",
+        "image": "https://images.pexels.com/photos/7014475/pexels-photo-7014475.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your posted writing may already be data",
+        "description": "If you have posted writing on social media, it might already sit in a training set without your consent.",
+        "visual_hint": "Hand scrolling phone screen",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone screen",
+        "image": "https://images.pexels.com/photos/3850561/pexels-photo-3850561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and ask where your text goes",
+        "description": "Check your platform's data policy today; if it is unclear, email them and demand an answer.",
+        "visual_hint": "Finger pointing at policy page",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop screen",
+        "image": "https://images.pexels.com/photos/21391567/pexels-photo-21391567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-14T16:37:15.271Z",
+    "sourceId": "2ec8b6a502e4163020b17293bd0a5d55"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "ai-fan-films-have-none-of-their-low-budget-predece",
     "prompt_version": "1.0.0",
     "status": "published",

@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "publishers-say-meta-planned-book-scanning-operatio",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "pubDate": "2026-12-14T15:27:04.000Z",
+      "slides": [
+        "Why did Meta scan millions of books?",
+        "Publishers say it was planned for AI training",
+        "The documents were internal and explicit",
+        "Your uploaded writing may already be training data",
+        "Ask every platform: where does my text go?"
+      ],
+      "thread_text": [
+        "1. Meta scanned millions of books\n\nPublishers claim the company planned to use them for AI training. The documents that came out are internal and explicit.",
+        "2. Publishers say it was planned\n\nThey allege Meta knew exactly what it was doing. The scan wasn't an accident — it was a strategy.",
+        "3. The documents are explicit\n\nInternal files reportedly describe the training pipeline. This isn't speculation; it's written down.",
+        "4. Your uploads may be next\n\nIf you've posted writing on social media, it might already be in a training set. You probably never consented.",
+        "5. Ask where your text goes\n\nCheck your platform's data policy today. If it doesn't say, email them and ask — you deserve an answer."
+      ],
+      "video_script": [
+        "Meta scanned millions of books. Publishers say it was planned.",
+        "Internal documents are explicit about AI training.",
+        "Your uploaded writing might already be training data.",
+        "Check your platform's data policy right now.",
+        "If it's unclear, ask them where your text goes."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Meta scanned millions of books\n\nPublishers claim the company planned to use them for AI training. The documents that came out are internal and explicit.",
+            "2. Publishers say it was planned\n\nThey allege Meta knew exactly what it was doing. The scan wasn't an accident — it was a strategy.",
+            "3. The documents are explicit\n\nInternal files reportedly describe the training pipeline. This isn't speculation; it's written down.",
+            "4. Your uploads may be next\n\nIf you've posted writing on social media, it might already be in a training set. You probably never consented.",
+            "5. Ask where your text goes\n\nCheck your platform's data policy today. If it doesn't say, email them and ask — you deserve an answer."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Meta scanned millions of books. Publishers say it was planned.",
+            "Internal documents are explicit about AI training.",
+            "Your uploaded writing might already be training data.",
+            "Check your platform's data policy right now.",
+            "If it's unclear, ask them where your text goes."
+          ]
+        },
+        "instagram": {
+          "caption": "Millions of books were scanned, and publishers say the plan was to feed them to AI.\n\nInternal documents reportedly describe it explicitly: this wasn't an accident, it was a strategy. 📚\n\nAnd if you've posted writing online, your words may already be in a training set — probably without you ever agreeing to it.\n\nFor anyone who writes or publishes, the practical question is simple: your text may be working for someone else's model right now.\n\nCheck your platform's data policy today. If it doesn't say where your text goes, email them and ask. 🔍\n\nWould you know if your writing had been scanned? 🤔"
+        }
+      },
+      "instagram_caption": "Millions of books were scanned, and publishers say the plan was to feed them to AI.\n\nInternal documents reportedly describe it explicitly: this wasn't an accident, it was a strategy. 📚\n\nAnd if you've posted writing online, your words may already be in a training set — probably without you ever agreeing to it.\n\nFor anyone who writes or publishes, the practical question is simple: your text may be working for someone else's model right now.\n\nCheck your platform's data policy today. If it doesn't say where your text goes, email them and ask. 🔍\n\nWould you know if your writing had been scanned? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Internal files expose Meta's book-scanning plan",
+          "description": "Publishers claim internal documents describe a deliberate pipeline to scan millions of books for AI training, not an accident.",
+          "visual_hint": "Stack of books under scanner light",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "book scanner"
+        },
+        {
+          "hook": "Was the book scan a strategy?",
+          "description": "Publishers allege Meta knew exactly what it was doing; the scanning operation was planned, not accidental.",
+          "visual_hint": "Side view of bookshelf and scanner",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "library bookshelf",
+          "image": "https://images.pexels.com/photos/5114911/pexels-photo-5114911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The documents reportedly spell it out",
+          "description": "Internal files reportedly describe the training pipeline in explicit terms, turning speculation into documented evidence.",
+          "visual_hint": "Close-up of document with highlighted lines",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "printed documents",
+          "image": "https://images.pexels.com/photos/7014475/pexels-photo-7014475.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your posted writing may already be data",
+          "description": "If you have posted writing on social media, it might already sit in a training set without your consent.",
+          "visual_hint": "Hand scrolling phone screen",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone screen",
+          "image": "https://images.pexels.com/photos/3850561/pexels-photo-3850561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and ask where your text goes",
+          "description": "Check your platform's data policy today; if it is unclear, email them and demand an answer.",
+          "visual_hint": "Finger pointing at policy page",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "laptop screen",
+          "image": "https://images.pexels.com/photos/21391567/pexels-photo-21391567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-14T16:37:15.271Z",
+      "sourceId": "2ec8b6a502e4163020b17293bd0a5d55"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "ai-fan-films-have-none-of-their-low-budget-predece",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -225588,6 +225692,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "torta-rustica-di-natale",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Torta rustica di Natale",
+      "link": "https://ricette.giallozafferano.it/Torta-rustica-di-Natale.html",
+      "pubDate": "Mon, 14 Dec 2026 16:22:00 +0100",
+      "content": "Torta rustica di Natale Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Torte salate Torta rustica di Natale /5 CONDIVIDI INVIA FOTO COMMENTA SALVA Seguici Preferiti Difficoltà: Facile Preparazione: 30 min Cottura: 40 min Dosi per: 8 persone Costo: Medio Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La torta rustica di Natale è una torta salata di pasta sfoglia con ricotta e salmone affumicato, impreziosita da un bordo intrecciato e da un albero di Natale intagliato sulla superficie. Un antipasto di Natale facile e scenografico per arricchire la tavola delle feste, senza cimentarsi in preparazioni troppo elaborate. Il ripieno a base di ricotta è morbido e cremoso, arricchito dal gusto deciso del salmone affumicato e dalle note fresche e aromatiche del limone e del timo. A racchiuderlo, un guscio di pasta sfoglia dorato e friabile che vi conquisterà con la sua fragranza. Ideale da servire in occasione del cenone della Vigilia , la torta rustica di Natale è anche una bella idea da proporre per il buffet delle feste o per un aperitivo natalizio. Scoprite anche questi sfiziosi antipasti di Natale con la pasta sfoglia: girelle di pasta sfoglia cornetti salati grissini di pasta sfoglia stelle di pasta sfoglia albero di Natale di pasta sfoglia INGREDIENTI per uno stampo da 22 cm Pasta Sfoglia 3 rotoli rotondi 690 g Ricotta vaccina 400 g Salmone affumicato 200 g Latte intero 100 g Grana Padano DOP 100 g Uova 2 Timo q.b. Scorza di limone q.b. Sale fino q.b. per spennellare Tuorli 1 Latte intero 1 cucchiaio AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Torta rustica di Natale Per preparare la torta rustica di Natale, versate in una ciotola la ricotta, il latte e il sale 1 . Aggiungete le uova 2 e il Grana grattugiato 3 . Aromatizzate con la scorza grattugiata del limone 4 e le foglioline di timo 5 , quindi mescolate con una spatola 6 . Tagliate il salmone affumicato a pezzetti 7 e unitelo al composto di ricotta 8 . Mescolate per distribuirlo uniformemente e tenete da parte il ripieno 9 . Srotolate il primo disco di pasta sfoglia e posizionate al centro una sagoma di carta a forma di albero di Natale 10 . In fondo alla ricetta trovate il cartamodello da scaricare e stampare. Con un coltellino affilato incidete la sfoglia seguendo il contorno della sagoma 11 , quindi rimuovete la carta 12 e la porzione di sfoglia ritagliata a forma di albero. Srotolate il secondo disco di pasta sfoglia e, con una rotella tagliapasta, ricavate delle strisce larghe circa 1 cm 13 . Unite le estremità di 3 strisce, pizzicandole con le dita 14 , quindi intrecciatele 15 . Ripetete l'operazione per ottenere le trecce necessarie a ricoprire l'intera circonferenza della torta salata. Sistemate il terzo disco di pasta sfoglia in uno stampo del diametro di 22 cm, mantenendo la carta forno, e bucherellate il fondo con i rebbi di una forchetta 16 . Versate il ripieno e livellate la superficie 17 . Ricoprite con il disco di sfoglia intagliato, aiutandovi con la carta forno 18 . Rimuovete la carta forno, rifilate la sfoglia in eccesso, ripiegate i bordi verso l'interno 19 e adagiatevi sopra le trecce, facendole aderire bene 20 . In una ciotolina mescolate il tuorlo con il latte, poi spennellate la superficie della sfoglia e le trecce 21 . Lasciate libera la parte interna dell'albero 22 e cuocete in forno statico preriscaldato a 180° per 40 minuti complessivi: per i primi 20 minuti posizionate lo stampo sul ripiano più basso del forno, poi trasferitelo su un ripiano più alto per i restanti 20 minuti, in modo da favorire la doratura della superficie. Trascorso il tempo di cottura, sfornate 23 , lasciate intiepidire e trasferite la torta su un piatto da portata. La vostra torta rustica di Natale è pronta per essere servita 24 ! Potete scaricare qui il cartamodello da stampare e ritagliare: CARTAMODELLO_ALBERO.pdf Conservazione La torta rustica di Natale si può conservare in frigorifero per 2 giorni, in un contenitore ermetico. È possibile congelarla. Consiglio Per realizzare più facilmente la sagoma dell'albero di Natale e le trecce utilizzate la pasta sfoglia ben fredda. Potete utilizzare i ritagli di pasta sfoglia per realizzare piccole decorazioni a tema natalizio con l'aiuto di tagliabiscotti. Potete personalizzare il ripieno sostituendo il salmone affumicato con del prosciutto cotto oppure con delle verdure già cotte, come spinaci, finocchi, broccoli, cavolfiori, cime di rapa o radicchio. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salmone Timo Latte Limone Uovo Salmone affumicato Ricotta Scopri tutto sugli ingredienti Presente in: Ricette sfiziose , Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> ULTIME RICETTE Torta rustica di Natale Palline di formaggio e salmone affumicato Stelline di pancarrè con mousse di prosciutto 5.0 SCOPRI Torta rustica ricotta e spinaci Torta di natale Torta rustica con verdure Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Torta salata sfoglia con albero di Natale intagliato",
+        "Sfoglia, ricotta, salmone affumicato, Grana, uova",
+        "Intreccia tre strisce di sfoglia per il bordo",
+        "Forno statico 180° per 40 minuti, poi spennella",
+        "Sagoma albero e trecce: usa sfoglia ben fredda"
+      ],
+      "instagram_caption": "Un albero di Natale che profuma di ricotta e salmone 🎄✨\nLa mia torta rustica è una sfoglia croccante farcita con ricotta, salmone affumicato, Grana e uova, poi decorata con un albero intagliato e trecce intrecciate sul bordo.\nIl segreto? Sfoglia ben fredda per sagome perfette e 40 minuti di forno statico a 180°, poi una spennellata finale per la doratura.\nÈ il centro tavola che conquista tutti, anche chi non ama i dolci natalizi 😋\nSalvala per il tuo pranzo delle feste e dimmi se la provi 🎅",
+      "formats": {
+        "instagram": {
+          "caption": "Un albero di Natale che profuma di ricotta e salmone 🎄✨\nLa mia torta rustica è una sfoglia croccante farcita con ricotta, salmone affumicato, Grana e uova, poi decorata con un albero intagliato e trecce intrecciate sul bordo.\nIl segreto? Sfoglia ben fredda per sagome perfette e 40 minuti di forno statico a 180°, poi una spennellata finale per la doratura.\nÈ il centro tavola che conquista tutti, anche chi non ama i dolci natalizi 😋\nSalvala per il tuo pranzo delle feste e dimmi se la provi 🎅"
+        },
+        "tiktok": {
+          "script": [
+            "Stendo la sfoglia e intaglio un albero.",
+            "Metto ricotta, salmone, Grana e uova.",
+            "Intreccio tre strisce per il bordo.",
+            "In forno a 180 gradi per quaranta minuti.",
+            "Sfoglia bella fredda per sagoma e trecce."
+          ]
+        },
+        "x": {
+          "thread": [
+            "Una torta salata che sembra un albero di Natale: sfoglia dorata, ripieno cremoso al salmone. La porti in tavola e sparisce in 5 minuti. 🎄",
+            "Il ripieno è semplice: ricotta, salmone affumicato, Grana e uova. Mescola tutto, versa sulla sfoglia e livella bene. Niente sale, il salmone fa il resto.",
+            "Per il bordo, taglia tre strisce di sfoglia e intrecciale. Poi sagoma un albero al centro con un coltello affilato: è il gesto che rende il piatto scenografico.",
+            "Forno statico a 180° per 40 minuti. A metà cottura spennella la superficie con un uovo sbattuto: doratura perfetta e lucida. Profumo in tutta la casa.",
+            "Trucco: usa sfoglia ben fredda per sagome e trecce, non si deforma. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Stendo la sfoglia e intaglio un albero.",
+        "Metto ricotta, salmone, Grana e uova.",
+        "Intreccio tre strisce per il bordo.",
+        "In forno a 180 gradi per quaranta minuti.",
+        "Sfoglia bella fredda per sagoma e trecce."
+      ],
+      "thread_text": [
+        "Una torta salata che sembra un albero di Natale: sfoglia dorata, ripieno cremoso al salmone. La porti in tavola e sparisce in 5 minuti. 🎄",
+        "Il ripieno è semplice: ricotta, salmone affumicato, Grana e uova. Mescola tutto, versa sulla sfoglia e livella bene. Niente sale, il salmone fa il resto.",
+        "Per il bordo, taglia tre strisce di sfoglia e intrecciale. Poi sagoma un albero al centro con un coltello affilato: è il gesto che rende il piatto scenografico.",
+        "Forno statico a 180° per 40 minuti. A metà cottura spennella la superficie con un uovo sbattuto: doratura perfetta e lucida. Profumo in tutta la casa.",
+        "Trucco: usa sfoglia ben fredda per sagome e trecce, non si deforma. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Torta rustica di Natale scenografica",
+          "description": "Un antipasto salato che stupisce: albero intagliato nella sfoglia, cuore cremoso e affumicato.",
+          "visual_hint": "torta sfoglia albero intagliato",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory christmas tart"
+        },
+        {
+          "hook": "Ricotta, salmone e Grana: che tris",
+          "description": "La crema morbida di ricotta incontra salmone affumicato e Grana: equilibrio perfetto tra dolcezza e sapidità.",
+          "visual_hint": "ingredienti ripieno su piano",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory salmon ricotta",
+          "image": "https://images.pexels.com/photos/6072095/pexels-photo-6072095.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Treccia la sfoglia e il bordo è fatto",
+          "description": "Tre strisce intrecciate a mano danno alla torta un bordo rustico e elegante, pronta per il forno.",
+          "visual_hint": "mani intrecciano strisce sfoglia",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory pastry braid",
+          "image": "https://images.pexels.com/photos/33626960/pexels-photo-33626960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Forno statico 180° per 40 minuti",
+          "description": "Cottura dolce e uniforme: poi una spennellata di uovo per una superficie lucida e dorata.",
+          "visual_hint": "torta sfornata dorata",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory tart oven",
+          "image": "https://images.pexels.com/photos/26870538/pexels-photo-26870538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Sfoglia ben fredda, albero perfetto",
+          "description": "Lavora la sfoglia fredda per sagomare l'albero senza deformarlo: servi tiepida e affetta a quadrotti.",
+          "visual_hint": "fette torta salata impiattate",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory tart slices",
+          "image": "https://images.pexels.com/photos/5852252/pexels-photo-5852252.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "generic",
+      "signature_ingredients": [
+        "sfoglia",
+        "ricotta",
+        "salmone affumicato"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36975/Torta-rustica-di-Natale_1200x800_wm.jpg",
+      "savedAt": "2026-12-14T16:43:57.090Z",
+      "sourceId": "317265b72db1ee1eae86e95d9947f219"
+    },
     {
       "schema_version": 2,
       "agent": "food",
