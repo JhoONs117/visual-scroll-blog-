@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-no",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "You can talk to Muse on Meta’s AI smart glasses now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "pubDate": "2026-12-16T18:30:00.000Z",
+  "slides": [
+    "Meta glasses now let you talk to Muse AI",
+    "Voice conversation runs directly through the glasses",
+    "But the AI still misses some context",
+    "You can ask questions hands-free during tasks",
+    "Test it on one real task before trusting it"
+  ],
+  "thread_text": [
+    "1. Your glasses just started talking\n\nMeta's smart glasses now connect directly to Muse AI, so the assistant lives in your frames instead of your phone. No screen, no tapping — just audio in your ears.",
+    "2. The voice stays in the frames\n\nConversation runs straight through the glasses, which means your hands stay free and your phone can stay in your pocket. The tradeoff: everything happens out loud.",
+    "3. It forgets what it can't see\n\nThe assistant still misses context — it doesn't reliably know what you're looking at or what happened a minute ago. Ask a follow-up and you may have to re-explain the setup.",
+    "4. Hands-free during real work\n\nYou can fire off questions mid-task: while cooking, fixing something, or walking. That's the actual use case — not chatting, but quick answers without stopping.",
+    "5. Pick one task and test it\n\nTake a single real task this week — a recipe, a repair, a commute question — and run it through the glasses. If you have to repeat yourself twice, you've found the limit."
+  ],
+  "video_script": [
+    "Meta glasses now connect to Muse AI directly.",
+    "Voice conversation runs through the frames, hands stay free.",
+    "But it still misses context and forgets what you said.",
+    "Ask questions mid-task without touching your phone.",
+    "Test one real task before you trust it."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Your glasses just started talking\n\nMeta's smart glasses now connect directly to Muse AI, so the assistant lives in your frames instead of your phone. No screen, no tapping — just audio in your ears.",
+        "2. The voice stays in the frames\n\nConversation runs straight through the glasses, which means your hands stay free and your phone can stay in your pocket. The tradeoff: everything happens out loud.",
+        "3. It forgets what it can't see\n\nThe assistant still misses context — it doesn't reliably know what you're looking at or what happened a minute ago. Ask a follow-up and you may have to re-explain the setup.",
+        "4. Hands-free during real work\n\nYou can fire off questions mid-task: while cooking, fixing something, or walking. That's the actual use case — not chatting, but quick answers without stopping.",
+        "5. Pick one task and test it\n\nTake a single real task this week — a recipe, a repair, a commute question — and run it through the glasses. If you have to repeat yourself twice, you've found the limit."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Meta glasses now connect to Muse AI directly.",
+        "Voice conversation runs through the frames, hands stay free.",
+        "But it still misses context and forgets what you said.",
+        "Ask questions mid-task without touching your phone.",
+        "Test one real task before you trust it."
+      ]
+    },
+    "instagram": {
+      "caption": "Your glasses can now hold a conversation with you — no phone, no screen, no tapping. 🕶️\n\nMeta's smart glasses connect directly to Muse AI, so the assistant runs through the frames and audio stays in your ears.\n\nThe catch: it still misses context. It doesn't reliably know what you're looking at or what happened a minute ago, so follow-ups may need re-explaining. 🎙️\n\nThat makes it useful mid-task — cooking, repairing, walking — when you just need a quick answer without stopping.\n\nIf you create or publish content, hands-free lookup changes how you capture ideas on the move, but verify anything it tells you about what's in front of you. 🔍\n\nPick one real task this week and run it through the glasses. If you have to repeat yourself twice, you've found the limit. What task would you test first? 🤔"
+    }
+  },
+  "instagram_caption": "Your glasses can now hold a conversation with you — no phone, no screen, no tapping. 🕶️\n\nMeta's smart glasses connect directly to Muse AI, so the assistant runs through the frames and audio stays in your ears.\n\nThe catch: it still misses context. It doesn't reliably know what you're looking at or what happened a minute ago, so follow-ups may need re-explaining. 🎙️\n\nThat makes it useful mid-task — cooking, repairing, walking — when you just need a quick answer without stopping.\n\nIf you create or publish content, hands-free lookup changes how you capture ideas on the move, but verify anything it tells you about what's in front of you. 🔍\n\nPick one real task this week and run it through the glasses. If you have to repeat yourself twice, you've found the limit. What task would you test first? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Your glasses talk back — but forget you",
+      "description": "Meta's smart glasses now run Muse AI voice chat directly, but the assistant still misses visual context and recent conversation.",
+      "visual_hint": "Close-up of smart glasses frame",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "smart glasses"
+    },
+    {
+      "hook": "No screen. No tapping. Just audio.",
+      "description": "Voice conversation runs straight through the frames, keeping hands free and phone pocketed — but everything happens out loud.",
+      "visual_hint": "Person wearing glasses, phone in pocket",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "smart glasses",
+      "image": "https://images.pexels.com/photos/40180244/pexels-photo-40180244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It can't see what you're looking at",
+      "description": "The assistant doesn't reliably know your surroundings or recent context, so follow-up questions often require re-explaining the setup.",
+      "visual_hint": "Glasses camera lens, blurred background",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "camera lens",
+      "image": "https://images.pexels.com/photos/11713436/pexels-photo-11713436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Ask mid-task, hands stay busy",
+      "description": "Fire quick questions while cooking, repairing, or walking — the real use case is fast answers, not conversation.",
+      "visual_hint": "Hands cooking while wearing glasses",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "cooking kitchen",
+      "image": "https://images.pexels.com/photos/4253293/pexels-photo-4253293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test one real task. Save this.",
+      "description": "Pick a single task this week — recipe, repair, commute — and run it through the glasses. Repeat yourself twice? You found the limit.",
+      "visual_hint": "Person testing glasses on a task",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "person walking street",
+      "image": "https://images.pexels.com/photos/18850976/pexels-photo-18850976.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-16T18:32:19.514Z",
+  "sourceId": "74e06cd9b80d1723715ad42524d55fc8"
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "openai-thinks-ai-agents-need-to-get-simpler",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "pubDate": "2026-12-16T16:33:19.000Z",
+  "slides": [
+    "Why is OpenAI stripping down its agents?",
+    "Topology simplified to one agent plus tools.",
+    "Multi-agent splits hurt reliability more than help.",
+    "Your agent stack can drop orchestration layers.",
+    "Audit your agent design: what can you remove?"
+  ],
+  "thread_text": [
+    "Multi-agent doesn't mean smarter\n\nOpenAI is stripping orchestration out of its own agents. The layers you added for reliability are often the thing breaking it.",
+    "One agent, plus tools\n\nThe simplified topology looks almost boring: a single agent and a toolset. Fewer hops means fewer places for context to get lost or mangled.",
+    "The twist: splits hurt\n\nMulti-agent setups don't just add latency. They degrade reliability faster than they add capability — especially when agents hand off to each other.",
+    "The consequence for your stack\n\nIf OpenAI is removing orchestration layers, your architecture probably has some it can drop too. Every handoff is a failure point you now own.",
+    "Audit what you can remove\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse?"
+  ],
+  "video_script": [
+    "OpenAI is simplifying its agents right now.",
+    "Their topology is just one agent plus tools.",
+    "The twist: multi-agent splits hurt reliability.",
+    "Your stack can drop orchestration layers too.",
+    "Audit your agent design and remove one layer."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "Multi-agent doesn't mean smarter\n\nOpenAI is stripping orchestration out of its own agents. The layers you added for reliability are often the thing breaking it.",
+        "One agent, plus tools\n\nThe simplified topology looks almost boring: a single agent and a toolset. Fewer hops means fewer places for context to get lost or mangled.",
+        "The twist: splits hurt\n\nMulti-agent setups don't just add latency. They degrade reliability faster than they add capability — especially when agents hand off to each other.",
+        "The consequence for your stack\n\nIf OpenAI is removing orchestration layers, your architecture probably has some it can drop too. Every handoff is a failure point you now own.",
+        "Audit what you can remove\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "OpenAI is simplifying its agents right now.",
+        "Their topology is just one agent plus tools.",
+        "The twist: multi-agent splits hurt reliability.",
+        "Your stack can drop orchestration layers too.",
+        "Audit your agent design and remove one layer."
+      ]
+    },
+    "instagram": {
+      "caption": "The extra agents in your setup may be the reason it keeps breaking.\n\nOpenAI is stripping orchestration out of its own agent systems, simplifying the topology to one agent plus a toolset. 🔧\n\nThe finding: multi-agent splits don't just add latency — they degrade reliability faster than they add capability, especially when agents hand off to each other.\n\nIf OpenAI is removing layers, your stack probably has some it can drop too. Every handoff is a failure point you own. ⚠️\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse? 🤔\n\nWhat's the one layer you'd remove first? 👇"
+    }
+  },
+  "instagram_caption": "The extra agents in your setup may be the reason it keeps breaking.\n\nOpenAI is stripping orchestration out of its own agent systems, simplifying the topology to one agent plus a toolset. 🔧\n\nThe finding: multi-agent splits don't just add latency — they degrade reliability faster than they add capability, especially when agents hand off to each other.\n\nIf OpenAI is removing layers, your stack probably has some it can drop too. Every handoff is a failure point you own. ⚠️\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse? 🤔\n\nWhat's the one layer you'd remove first? 👇",
+  "carousel_slides": [
+    {
+      "hook": "Are your agent layers breaking it?",
+      "description": "OpenAI is stripping orchestration from its agents because added layers often cause reliability failures, not fixes.",
+      "visual_hint": "Minimalist single agent diagram with tools",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "server room"
+    },
+    {
+      "hook": "One agent plus tools wins.",
+      "description": "Simplified topology: a single agent and a toolset. Fewer hops mean less context lost or mangled.",
+      "visual_hint": "Clean flow with one central node",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "network diagram",
+      "image": "https://images.pexels.com/photos/6642542/pexels-photo-6642542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Multi-agent splits hurt reliability.",
+      "description": "Handoffs between agents don't just add latency; they degrade reliability faster than they add capability.",
+      "visual_hint": "Broken chain link between agents",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "broken chain",
+      "image": "https://images.pexels.com/photos/5691777/pexels-photo-5691777.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Drop orchestration layers now.",
+      "description": "If OpenAI removes orchestration, your stack likely has layers it can drop too. Every handoff is a failure point.",
+      "visual_hint": "Hand removing a layer from stack",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "stack blocks",
+      "image": "https://images.pexels.com/photos/8762363/pexels-photo-8762363.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this and audit your stack.",
+      "description": "Open your agent design, mark non-load-bearing layers, delete one this week and test if output worsens.",
+      "visual_hint": "Checklist with layers being crossed out",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "checklist clipboard",
+      "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-16T18:32:33.777Z",
+  "sourceId": "225cd936412f12506268fecc849affae"
+}

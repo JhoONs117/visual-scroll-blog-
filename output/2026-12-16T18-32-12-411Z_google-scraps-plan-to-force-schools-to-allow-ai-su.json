@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-scraps-plan-to-force-schools-to-allow-ai-su",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "pubDate": "2026-12-16T18:20:59.000Z",
+  "slides": [
+    "Google's schools pledge: why backtrack now?",
+    "It required schools to allow AI summaries",
+    "Critics said summaries kept students from sources",
+    "Schools keep search access; summaries are optional",
+    "Ask your school: is AI summary access on?"
+  ],
+  "thread_text": [
+    "1. Google reverses course\n\nGoogle has walked back a rule that would have required schools using its AI tools to let students see AI-generated summaries. The change comes after a wave of pushback.",
+    "2. The original mandate\n\nUnder the original terms, schools had to permit AI summaries of search results if they wanted to keep using Google's classroom products. That condition is now gone.",
+    "3. Critics saw a shortcut\n\nThe main objection was that summaries let students skip the actual sources, reading a digested answer instead of the material itself. Teachers and librarians raised the alarm.",
+    "4. Search stays, summaries optional\n\nSearch access remains, and schools can now decide for themselves whether to enable AI summaries. The default is no obligation either way.",
+    "5. Check your school's setting\n\nAsk your school whether AI summary access is on for students. The answer may differ from one district to the next, and it is worth knowing before the term starts."
+  ],
+  "video_script": [
+    "Google just backed off a rule about AI summaries in schools.",
+    "Schools were told to allow AI summaries or lose access.",
+    "Critics said students would skip the sources entirely.",
+    "Now search stays, but summaries are optional for schools.",
+    "Ask your school: is AI summary access on?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Google reverses course\n\nGoogle has walked back a rule that would have required schools using its AI tools to let students see AI-generated summaries. The change comes after a wave of pushback.",
+        "2. The original mandate\n\nUnder the original terms, schools had to permit AI summaries of search results if they wanted to keep using Google's classroom products. That condition is now gone.",
+        "3. Critics saw a shortcut\n\nThe main objection was that summaries let students skip the actual sources, reading a digested answer instead of the material itself. Teachers and librarians raised the alarm.",
+        "4. Search stays, summaries optional\n\nSearch access remains, and schools can now decide for themselves whether to enable AI summaries. The default is no obligation either way.",
+        "5. Check your school's setting\n\nAsk your school whether AI summary access is on for students. The answer may differ from one district to the next, and it is worth knowing before the term starts."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google just backed off a rule about AI summaries in schools.",
+        "Schools were told to allow AI summaries or lose access.",
+        "Critics said students would skip the sources entirely.",
+        "Now search stays, but summaries are optional for schools.",
+        "Ask your school: is AI summary access on?"
+      ]
+    },
+    "instagram": {
+      "caption": "Schools that use Google's classroom tools no longer have to allow AI summaries of search results. 🏫\n\nGoogle dropped the requirement after teachers and librarians pushed back: summaries let students skip the actual sources and read a digested answer instead. 📚\n\nSearch access stays, but whether students see AI summaries is now up to each school. ⚙️\n\nIf you publish or teach, your material may or may not get summarized for students depending on your district's setting.\n\nAsk your school before term starts: is AI summary access on for students? 🤔"
+    }
+  },
+  "instagram_caption": "Schools that use Google's classroom tools no longer have to allow AI summaries of search results. 🏫\n\nGoogle dropped the requirement after teachers and librarians pushed back: summaries let students skip the actual sources and read a digested answer instead. 📚\n\nSearch access stays, but whether students see AI summaries is now up to each school. ⚙️\n\nIf you publish or teach, your material may or may not get summarized for students depending on your district's setting.\n\nAsk your school before term starts: is AI summary access on for students? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "AI summaries replacing sources: Google backs down?",
+      "description": "Google scrapped a rule forcing schools to allow AI search summaries after critics said students skip original sources.",
+      "visual_hint": "Google logo on dark classroom screen",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "Google logo"
+    },
+    {
+      "hook": "Schools no longer forced to allow AI summaries",
+      "description": "The original mandate required schools to permit AI summaries to keep Google classroom tools; that condition is now removed.",
+      "visual_hint": "School laptop showing search results page",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "school laptop",
+      "image": "https://images.pexels.com/photos/5212697/pexels-photo-5212697.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Teachers warned: summaries skip the reading",
+      "description": "Critics argued AI summaries let students read digested answers instead of source material, alarming teachers and librarians.",
+      "visual_hint": "Open book beside laptop screen",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "open book",
+      "image": "https://images.pexels.com/photos/11197155/pexels-photo-11197155.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Search access stays; AI summaries now optional",
+      "description": "Schools keep search access and can decide individually whether to enable AI summaries, with no obligation either way.",
+      "visual_hint": "Hand toggling settings on tablet",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "tablet settings",
+      "image": "https://images.pexels.com/photos/8511891/pexels-photo-8511891.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this: check your school's AI setting",
+      "description": "Ask your school whether AI summary access is on for students before term starts; policies vary by district.",
+      "visual_hint": "Parent calling school on smartphone",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "smartphone call",
+      "image": "https://images.pexels.com/photos/6964154/pexels-photo-6964154.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+  "savedAt": "2026-12-16T18:32:26.895Z",
+  "sourceId": "392f9472171dace6558a0633f48cec8c"
+}

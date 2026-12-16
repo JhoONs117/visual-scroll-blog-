@@ -3,6 +3,422 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "photoshop-and-lightroom-will-let-you-disable-gener",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "pubDate": "2026-12-16T15:45:27.000Z",
+      "slides": [
+        "Adobe just handed you a kill switch for AI?",
+        "Photoshop and Lightroom will let you disable generative AI",
+        "But the setting may not cover everything you assume",
+        "Check your preferences before your next export",
+        "Decide today: do you want AI touching your edits?"
+      ],
+      "thread_text": [
+        "1. A switch you didn't know existed\n\nAdobe added a preference that turns off generative AI in Photoshop and Lightroom. It's already live for some users.",
+        "2. What the toggle actually blocks\n\nThe setting disables prompt-driven features like Generative Fill. But it may leave background cloud processing, syncing, and some AI-driven corrections active.",
+        "3. The fine print nobody reads\n\nAdobe's wording says the preference controls generative outputs, not every model that touches your files. Autotagging and smart masks can still run.",
+        "4. Before your next export\n\nCheck Edit > Preferences > Generative AI in Photoshop and the equivalent in Lightroom. Verify the toggle is off, then confirm no synced cloud job is still queued.",
+        "5. Your edits, your call\n\nOpen preferences right now and check the box. Then ask yourself: do you actually know what still runs in the background?"
+      ],
+      "video_script": [
+        "Adobe just gave you a kill switch for AI.",
+        "Photoshop and Lightroom now let you disable generative features.",
+        "But the setting might not cover everything you assume.",
+        "Check your preferences before you export anything today.",
+        "So, do you want AI touching your edits?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. A switch you didn't know existed\n\nAdobe added a preference that turns off generative AI in Photoshop and Lightroom. It's already live for some users.",
+            "2. What the toggle actually blocks\n\nThe setting disables prompt-driven features like Generative Fill. But it may leave background cloud processing, syncing, and some AI-driven corrections active.",
+            "3. The fine print nobody reads\n\nAdobe's wording says the preference controls generative outputs, not every model that touches your files. Autotagging and smart masks can still run.",
+            "4. Before your next export\n\nCheck Edit > Preferences > Generative AI in Photoshop and the equivalent in Lightroom. Verify the toggle is off, then confirm no synced cloud job is still queued.",
+            "5. Your edits, your call\n\nOpen preferences right now and check the box. Then ask yourself: do you actually know what still runs in the background?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Adobe just gave you a kill switch for AI.",
+            "Photoshop and Lightroom now let you disable generative features.",
+            "But the setting might not cover everything you assume.",
+            "Check your preferences before you export anything today.",
+            "So, do you want AI touching your edits?"
+          ]
+        },
+        "instagram": {
+          "caption": "There's now a toggle in Photoshop and Lightroom that turns off generative AI features like Generative Fill.\n\nAdobe added the preference, and it's already live for some users. 🎛️\n\nBut the fine print matters: the switch controls generative outputs, not every model touching your files. Background cloud processing, syncing, autotagging and smart masks may still run.\n\nIf you publish edited images, check Edit > Preferences > Generative AI before your next export and confirm no cloud job is queued. 📤\n\nDo you actually know what's still running in the background on your edits? 🔍"
+        }
+      },
+      "instagram_caption": "There's now a toggle in Photoshop and Lightroom that turns off generative AI features like Generative Fill.\n\nAdobe added the preference, and it's already live for some users. 🎛️\n\nBut the fine print matters: the switch controls generative outputs, not every model touching your files. Background cloud processing, syncing, autotagging and smart masks may still run.\n\nIf you publish edited images, check Edit > Preferences > Generative AI before your next export and confirm no cloud job is queued. 📤\n\nDo you actually know what's still running in the background on your edits? 🔍",
+      "carousel_slides": [
+        {
+          "hook": "Does Adobe's AI kill switch actually work?",
+          "description": "Adobe added a preference to disable generative AI in Photoshop and Lightroom, but it may not block every model.",
+          "visual_hint": "Split screen toggle switch glowing",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "toggle switch closeup"
+        },
+        {
+          "hook": "The setting hides in plain sight",
+          "description": "The toggle disables prompt-driven Generative Fill, yet background cloud processing and syncing may stay active.",
+          "visual_hint": "Photoshop preferences menu screenshot",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "software settings menu",
+          "image": "https://images.pexels.com/photos/12760383/pexels-photo-12760383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Not every AI model obeys the switch",
+          "description": "Adobe's wording controls generative outputs only; autotagging and smart masks can still run behind the scenes.",
+          "visual_hint": "Fine print text magnified closely",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "contract fine print",
+          "image": "https://images.pexels.com/photos/8730977/pexels-photo-8730977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Check preferences before your next export",
+          "description": "Verify the Generative AI toggle is off, then confirm no synced cloud job is still queued for processing.",
+          "visual_hint": "Hand clicking checkbox on screen",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "hand laptop screen",
+          "image": "https://images.pexels.com/photos/5717766/pexels-photo-5717766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this before your next edit",
+          "description": "Open preferences right now, confirm the toggle is off, then ask what still runs in the background.",
+          "visual_hint": "Checklist with AI toggle crossed out",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "checklist clipboard pen",
+          "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&amp;strip=all&amp;crop=14.571%2C0%2C83.658%2C100&amp;w=1200",
+      "savedAt": "2026-12-16T18:32:40.591Z",
+      "sourceId": "22c18b56137e5426426aeaa374f3d912"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "openai-thinks-ai-agents-need-to-get-simpler",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "pubDate": "2026-12-16T16:33:19.000Z",
+      "slides": [
+        "Why is OpenAI stripping down its agents?",
+        "Topology simplified to one agent plus tools.",
+        "Multi-agent splits hurt reliability more than help.",
+        "Your agent stack can drop orchestration layers.",
+        "Audit your agent design: what can you remove?"
+      ],
+      "thread_text": [
+        "Multi-agent doesn't mean smarter\n\nOpenAI is stripping orchestration out of its own agents. The layers you added for reliability are often the thing breaking it.",
+        "One agent, plus tools\n\nThe simplified topology looks almost boring: a single agent and a toolset. Fewer hops means fewer places for context to get lost or mangled.",
+        "The twist: splits hurt\n\nMulti-agent setups don't just add latency. They degrade reliability faster than they add capability — especially when agents hand off to each other.",
+        "The consequence for your stack\n\nIf OpenAI is removing orchestration layers, your architecture probably has some it can drop too. Every handoff is a failure point you now own.",
+        "Audit what you can remove\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse?"
+      ],
+      "video_script": [
+        "OpenAI is simplifying its agents right now.",
+        "Their topology is just one agent plus tools.",
+        "The twist: multi-agent splits hurt reliability.",
+        "Your stack can drop orchestration layers too.",
+        "Audit your agent design and remove one layer."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "Multi-agent doesn't mean smarter\n\nOpenAI is stripping orchestration out of its own agents. The layers you added for reliability are often the thing breaking it.",
+            "One agent, plus tools\n\nThe simplified topology looks almost boring: a single agent and a toolset. Fewer hops means fewer places for context to get lost or mangled.",
+            "The twist: splits hurt\n\nMulti-agent setups don't just add latency. They degrade reliability faster than they add capability — especially when agents hand off to each other.",
+            "The consequence for your stack\n\nIf OpenAI is removing orchestration layers, your architecture probably has some it can drop too. Every handoff is a failure point you now own.",
+            "Audit what you can remove\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "OpenAI is simplifying its agents right now.",
+            "Their topology is just one agent plus tools.",
+            "The twist: multi-agent splits hurt reliability.",
+            "Your stack can drop orchestration layers too.",
+            "Audit your agent design and remove one layer."
+          ]
+        },
+        "instagram": {
+          "caption": "The extra agents in your setup may be the reason it keeps breaking.\n\nOpenAI is stripping orchestration out of its own agent systems, simplifying the topology to one agent plus a toolset. 🔧\n\nThe finding: multi-agent splits don't just add latency — they degrade reliability faster than they add capability, especially when agents hand off to each other.\n\nIf OpenAI is removing layers, your stack probably has some it can drop too. Every handoff is a failure point you own. ⚠️\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse? 🤔\n\nWhat's the one layer you'd remove first? 👇"
+        }
+      },
+      "instagram_caption": "The extra agents in your setup may be the reason it keeps breaking.\n\nOpenAI is stripping orchestration out of its own agent systems, simplifying the topology to one agent plus a toolset. 🔧\n\nThe finding: multi-agent splits don't just add latency — they degrade reliability faster than they add capability, especially when agents hand off to each other.\n\nIf OpenAI is removing layers, your stack probably has some it can drop too. Every handoff is a failure point you own. ⚠️\n\nOpen your agent design and mark every layer that isn't strictly load-bearing. Delete one this week and test — does the output actually get worse? 🤔\n\nWhat's the one layer you'd remove first? 👇",
+      "carousel_slides": [
+        {
+          "hook": "Are your agent layers breaking it?",
+          "description": "OpenAI is stripping orchestration from its agents because added layers often cause reliability failures, not fixes.",
+          "visual_hint": "Minimalist single agent diagram with tools",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "server room"
+        },
+        {
+          "hook": "One agent plus tools wins.",
+          "description": "Simplified topology: a single agent and a toolset. Fewer hops mean less context lost or mangled.",
+          "visual_hint": "Clean flow with one central node",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "network diagram",
+          "image": "https://images.pexels.com/photos/6642542/pexels-photo-6642542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Multi-agent splits hurt reliability.",
+          "description": "Handoffs between agents don't just add latency; they degrade reliability faster than they add capability.",
+          "visual_hint": "Broken chain link between agents",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "broken chain",
+          "image": "https://images.pexels.com/photos/5691777/pexels-photo-5691777.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Drop orchestration layers now.",
+          "description": "If OpenAI removes orchestration, your stack likely has layers it can drop too. Every handoff is a failure point.",
+          "visual_hint": "Hand removing a layer from stack",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "stack blocks",
+          "image": "https://images.pexels.com/photos/8762363/pexels-photo-8762363.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and audit your stack.",
+          "description": "Open your agent design, mark non-load-bearing layers, delete one this week and test if output worsens.",
+          "visual_hint": "Checklist with layers being crossed out",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "checklist clipboard",
+          "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-16T18:32:33.777Z",
+      "sourceId": "225cd936412f12506268fecc849affae"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "google-scraps-plan-to-force-schools-to-allow-ai-su",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "pubDate": "2026-12-16T18:20:59.000Z",
+      "slides": [
+        "Google's schools pledge: why backtrack now?",
+        "It required schools to allow AI summaries",
+        "Critics said summaries kept students from sources",
+        "Schools keep search access; summaries are optional",
+        "Ask your school: is AI summary access on?"
+      ],
+      "thread_text": [
+        "1. Google reverses course\n\nGoogle has walked back a rule that would have required schools using its AI tools to let students see AI-generated summaries. The change comes after a wave of pushback.",
+        "2. The original mandate\n\nUnder the original terms, schools had to permit AI summaries of search results if they wanted to keep using Google's classroom products. That condition is now gone.",
+        "3. Critics saw a shortcut\n\nThe main objection was that summaries let students skip the actual sources, reading a digested answer instead of the material itself. Teachers and librarians raised the alarm.",
+        "4. Search stays, summaries optional\n\nSearch access remains, and schools can now decide for themselves whether to enable AI summaries. The default is no obligation either way.",
+        "5. Check your school's setting\n\nAsk your school whether AI summary access is on for students. The answer may differ from one district to the next, and it is worth knowing before the term starts."
+      ],
+      "video_script": [
+        "Google just backed off a rule about AI summaries in schools.",
+        "Schools were told to allow AI summaries or lose access.",
+        "Critics said students would skip the sources entirely.",
+        "Now search stays, but summaries are optional for schools.",
+        "Ask your school: is AI summary access on?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google reverses course\n\nGoogle has walked back a rule that would have required schools using its AI tools to let students see AI-generated summaries. The change comes after a wave of pushback.",
+            "2. The original mandate\n\nUnder the original terms, schools had to permit AI summaries of search results if they wanted to keep using Google's classroom products. That condition is now gone.",
+            "3. Critics saw a shortcut\n\nThe main objection was that summaries let students skip the actual sources, reading a digested answer instead of the material itself. Teachers and librarians raised the alarm.",
+            "4. Search stays, summaries optional\n\nSearch access remains, and schools can now decide for themselves whether to enable AI summaries. The default is no obligation either way.",
+            "5. Check your school's setting\n\nAsk your school whether AI summary access is on for students. The answer may differ from one district to the next, and it is worth knowing before the term starts."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google just backed off a rule about AI summaries in schools.",
+            "Schools were told to allow AI summaries or lose access.",
+            "Critics said students would skip the sources entirely.",
+            "Now search stays, but summaries are optional for schools.",
+            "Ask your school: is AI summary access on?"
+          ]
+        },
+        "instagram": {
+          "caption": "Schools that use Google's classroom tools no longer have to allow AI summaries of search results. 🏫\n\nGoogle dropped the requirement after teachers and librarians pushed back: summaries let students skip the actual sources and read a digested answer instead. 📚\n\nSearch access stays, but whether students see AI summaries is now up to each school. ⚙️\n\nIf you publish or teach, your material may or may not get summarized for students depending on your district's setting.\n\nAsk your school before term starts: is AI summary access on for students? 🤔"
+        }
+      },
+      "instagram_caption": "Schools that use Google's classroom tools no longer have to allow AI summaries of search results. 🏫\n\nGoogle dropped the requirement after teachers and librarians pushed back: summaries let students skip the actual sources and read a digested answer instead. 📚\n\nSearch access stays, but whether students see AI summaries is now up to each school. ⚙️\n\nIf you publish or teach, your material may or may not get summarized for students depending on your district's setting.\n\nAsk your school before term starts: is AI summary access on for students? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "AI summaries replacing sources: Google backs down?",
+          "description": "Google scrapped a rule forcing schools to allow AI search summaries after critics said students skip original sources.",
+          "visual_hint": "Google logo on dark classroom screen",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "Google logo"
+        },
+        {
+          "hook": "Schools no longer forced to allow AI summaries",
+          "description": "The original mandate required schools to permit AI summaries to keep Google classroom tools; that condition is now removed.",
+          "visual_hint": "School laptop showing search results page",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "school laptop",
+          "image": "https://images.pexels.com/photos/5212697/pexels-photo-5212697.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Teachers warned: summaries skip the reading",
+          "description": "Critics argued AI summaries let students read digested answers instead of source material, alarming teachers and librarians.",
+          "visual_hint": "Open book beside laptop screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "open book",
+          "image": "https://images.pexels.com/photos/11197155/pexels-photo-11197155.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Search access stays; AI summaries now optional",
+          "description": "Schools keep search access and can decide individually whether to enable AI summaries, with no obligation either way.",
+          "visual_hint": "Hand toggling settings on tablet",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "tablet settings",
+          "image": "https://images.pexels.com/photos/8511891/pexels-photo-8511891.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this: check your school's AI setting",
+          "description": "Ask your school whether AI summary access is on for students before term starts; policies vary by district.",
+          "visual_hint": "Parent calling school on smartphone",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "smartphone call",
+          "image": "https://images.pexels.com/photos/6964154/pexels-photo-6964154.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
+      "savedAt": "2026-12-16T18:32:26.895Z",
+      "sourceId": "392f9472171dace6558a0633f48cec8c"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-no",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "pubDate": "2026-12-16T18:30:00.000Z",
+      "slides": [
+        "Meta glasses now let you talk to Muse AI",
+        "Voice conversation runs directly through the glasses",
+        "But the AI still misses some context",
+        "You can ask questions hands-free during tasks",
+        "Test it on one real task before trusting it"
+      ],
+      "thread_text": [
+        "1. Your glasses just started talking\n\nMeta's smart glasses now connect directly to Muse AI, so the assistant lives in your frames instead of your phone. No screen, no tapping — just audio in your ears.",
+        "2. The voice stays in the frames\n\nConversation runs straight through the glasses, which means your hands stay free and your phone can stay in your pocket. The tradeoff: everything happens out loud.",
+        "3. It forgets what it can't see\n\nThe assistant still misses context — it doesn't reliably know what you're looking at or what happened a minute ago. Ask a follow-up and you may have to re-explain the setup.",
+        "4. Hands-free during real work\n\nYou can fire off questions mid-task: while cooking, fixing something, or walking. That's the actual use case — not chatting, but quick answers without stopping.",
+        "5. Pick one task and test it\n\nTake a single real task this week — a recipe, a repair, a commute question — and run it through the glasses. If you have to repeat yourself twice, you've found the limit."
+      ],
+      "video_script": [
+        "Meta glasses now connect to Muse AI directly.",
+        "Voice conversation runs through the frames, hands stay free.",
+        "But it still misses context and forgets what you said.",
+        "Ask questions mid-task without touching your phone.",
+        "Test one real task before you trust it."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Your glasses just started talking\n\nMeta's smart glasses now connect directly to Muse AI, so the assistant lives in your frames instead of your phone. No screen, no tapping — just audio in your ears.",
+            "2. The voice stays in the frames\n\nConversation runs straight through the glasses, which means your hands stay free and your phone can stay in your pocket. The tradeoff: everything happens out loud.",
+            "3. It forgets what it can't see\n\nThe assistant still misses context — it doesn't reliably know what you're looking at or what happened a minute ago. Ask a follow-up and you may have to re-explain the setup.",
+            "4. Hands-free during real work\n\nYou can fire off questions mid-task: while cooking, fixing something, or walking. That's the actual use case — not chatting, but quick answers without stopping.",
+            "5. Pick one task and test it\n\nTake a single real task this week — a recipe, a repair, a commute question — and run it through the glasses. If you have to repeat yourself twice, you've found the limit."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Meta glasses now connect to Muse AI directly.",
+            "Voice conversation runs through the frames, hands stay free.",
+            "But it still misses context and forgets what you said.",
+            "Ask questions mid-task without touching your phone.",
+            "Test one real task before you trust it."
+          ]
+        },
+        "instagram": {
+          "caption": "Your glasses can now hold a conversation with you — no phone, no screen, no tapping. 🕶️\n\nMeta's smart glasses connect directly to Muse AI, so the assistant runs through the frames and audio stays in your ears.\n\nThe catch: it still misses context. It doesn't reliably know what you're looking at or what happened a minute ago, so follow-ups may need re-explaining. 🎙️\n\nThat makes it useful mid-task — cooking, repairing, walking — when you just need a quick answer without stopping.\n\nIf you create or publish content, hands-free lookup changes how you capture ideas on the move, but verify anything it tells you about what's in front of you. 🔍\n\nPick one real task this week and run it through the glasses. If you have to repeat yourself twice, you've found the limit. What task would you test first? 🤔"
+        }
+      },
+      "instagram_caption": "Your glasses can now hold a conversation with you — no phone, no screen, no tapping. 🕶️\n\nMeta's smart glasses connect directly to Muse AI, so the assistant runs through the frames and audio stays in your ears.\n\nThe catch: it still misses context. It doesn't reliably know what you're looking at or what happened a minute ago, so follow-ups may need re-explaining. 🎙️\n\nThat makes it useful mid-task — cooking, repairing, walking — when you just need a quick answer without stopping.\n\nIf you create or publish content, hands-free lookup changes how you capture ideas on the move, but verify anything it tells you about what's in front of you. 🔍\n\nPick one real task this week and run it through the glasses. If you have to repeat yourself twice, you've found the limit. What task would you test first? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Your glasses talk back — but forget you",
+          "description": "Meta's smart glasses now run Muse AI voice chat directly, but the assistant still misses visual context and recent conversation.",
+          "visual_hint": "Close-up of smart glasses frame",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "smart glasses"
+        },
+        {
+          "hook": "No screen. No tapping. Just audio.",
+          "description": "Voice conversation runs straight through the frames, keeping hands free and phone pocketed — but everything happens out loud.",
+          "visual_hint": "Person wearing glasses, phone in pocket",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "smart glasses",
+          "image": "https://images.pexels.com/photos/40180244/pexels-photo-40180244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "It can't see what you're looking at",
+          "description": "The assistant doesn't reliably know your surroundings or recent context, so follow-up questions often require re-explaining the setup.",
+          "visual_hint": "Glasses camera lens, blurred background",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "camera lens",
+          "image": "https://images.pexels.com/photos/11713436/pexels-photo-11713436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Ask mid-task, hands stay busy",
+          "description": "Fire quick questions while cooking, repairing, or walking — the real use case is fast answers, not conversation.",
+          "visual_hint": "Hands cooking while wearing glasses",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "cooking kitchen",
+          "image": "https://images.pexels.com/photos/4253293/pexels-photo-4253293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test one real task. Save this.",
+          "description": "Pick a single task this week — recipe, repair, commute — and run it through the glasses. Repeat yourself twice? You found the limit.",
+          "visual_hint": "Person testing glasses on a task",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "person walking street",
+          "image": "https://images.pexels.com/photos/18850976/pexels-photo-18850976.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-16T18:32:19.514Z",
+      "sourceId": "74e06cd9b80d1723715ad42524d55fc8"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "wikimedia-says-its-hardware-costs-have-tripled-and",
       "prompt_version": "1.0.0",
       "status": "published",

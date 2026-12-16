@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "photoshop-and-lightroom-will-let-you-disable-gener",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "pubDate": "2026-12-16T15:45:27.000Z",
+  "slides": [
+    "Adobe just handed you a kill switch for AI?",
+    "Photoshop and Lightroom will let you disable generative AI",
+    "But the setting may not cover everything you assume",
+    "Check your preferences before your next export",
+    "Decide today: do you want AI touching your edits?"
+  ],
+  "thread_text": [
+    "1. A switch you didn't know existed\n\nAdobe added a preference that turns off generative AI in Photoshop and Lightroom. It's already live for some users.",
+    "2. What the toggle actually blocks\n\nThe setting disables prompt-driven features like Generative Fill. But it may leave background cloud processing, syncing, and some AI-driven corrections active.",
+    "3. The fine print nobody reads\n\nAdobe's wording says the preference controls generative outputs, not every model that touches your files. Autotagging and smart masks can still run.",
+    "4. Before your next export\n\nCheck Edit > Preferences > Generative AI in Photoshop and the equivalent in Lightroom. Verify the toggle is off, then confirm no synced cloud job is still queued.",
+    "5. Your edits, your call\n\nOpen preferences right now and check the box. Then ask yourself: do you actually know what still runs in the background?"
+  ],
+  "video_script": [
+    "Adobe just gave you a kill switch for AI.",
+    "Photoshop and Lightroom now let you disable generative features.",
+    "But the setting might not cover everything you assume.",
+    "Check your preferences before you export anything today.",
+    "So, do you want AI touching your edits?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. A switch you didn't know existed\n\nAdobe added a preference that turns off generative AI in Photoshop and Lightroom. It's already live for some users.",
+        "2. What the toggle actually blocks\n\nThe setting disables prompt-driven features like Generative Fill. But it may leave background cloud processing, syncing, and some AI-driven corrections active.",
+        "3. The fine print nobody reads\n\nAdobe's wording says the preference controls generative outputs, not every model that touches your files. Autotagging and smart masks can still run.",
+        "4. Before your next export\n\nCheck Edit > Preferences > Generative AI in Photoshop and the equivalent in Lightroom. Verify the toggle is off, then confirm no synced cloud job is still queued.",
+        "5. Your edits, your call\n\nOpen preferences right now and check the box. Then ask yourself: do you actually know what still runs in the background?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Adobe just gave you a kill switch for AI.",
+        "Photoshop and Lightroom now let you disable generative features.",
+        "But the setting might not cover everything you assume.",
+        "Check your preferences before you export anything today.",
+        "So, do you want AI touching your edits?"
+      ]
+    },
+    "instagram": {
+      "caption": "There's now a toggle in Photoshop and Lightroom that turns off generative AI features like Generative Fill.\n\nAdobe added the preference, and it's already live for some users. 🎛️\n\nBut the fine print matters: the switch controls generative outputs, not every model touching your files. Background cloud processing, syncing, autotagging and smart masks may still run.\n\nIf you publish edited images, check Edit > Preferences > Generative AI before your next export and confirm no cloud job is queued. 📤\n\nDo you actually know what's still running in the background on your edits? 🔍"
+    }
+  },
+  "instagram_caption": "There's now a toggle in Photoshop and Lightroom that turns off generative AI features like Generative Fill.\n\nAdobe added the preference, and it's already live for some users. 🎛️\n\nBut the fine print matters: the switch controls generative outputs, not every model touching your files. Background cloud processing, syncing, autotagging and smart masks may still run.\n\nIf you publish edited images, check Edit > Preferences > Generative AI before your next export and confirm no cloud job is queued. 📤\n\nDo you actually know what's still running in the background on your edits? 🔍",
+  "carousel_slides": [
+    {
+      "hook": "Does Adobe's AI kill switch actually work?",
+      "description": "Adobe added a preference to disable generative AI in Photoshop and Lightroom, but it may not block every model.",
+      "visual_hint": "Split screen toggle switch glowing",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "toggle switch closeup"
+    },
+    {
+      "hook": "The setting hides in plain sight",
+      "description": "The toggle disables prompt-driven Generative Fill, yet background cloud processing and syncing may stay active.",
+      "visual_hint": "Photoshop preferences menu screenshot",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "software settings menu",
+      "image": "https://images.pexels.com/photos/12760383/pexels-photo-12760383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Not every AI model obeys the switch",
+      "description": "Adobe's wording controls generative outputs only; autotagging and smart masks can still run behind the scenes.",
+      "visual_hint": "Fine print text magnified closely",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "contract fine print",
+      "image": "https://images.pexels.com/photos/8730977/pexels-photo-8730977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Check preferences before your next export",
+      "description": "Verify the Generative AI toggle is off, then confirm no synced cloud job is still queued for processing.",
+      "visual_hint": "Hand clicking checkbox on screen",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "hand laptop screen",
+      "image": "https://images.pexels.com/photos/5717766/pexels-photo-5717766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this before your next edit",
+      "description": "Open preferences right now, confirm the toggle is off, then ask what still runs in the background.",
+      "visual_hint": "Checklist with AI toggle crossed out",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "checklist clipboard pen",
+      "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&amp;strip=all&amp;crop=14.571%2C0%2C83.658%2C100&amp;w=1200",
+  "savedAt": "2026-12-16T18:32:40.591Z",
+  "sourceId": "22c18b56137e5426426aeaa374f3d912"
+}
