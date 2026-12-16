@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "wikimedia-says-its-hardware-costs-have-tripled-and",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "pubDate": "2026-12-15T16:46:04.000Z",
+  "slides": [
+    "Why is Wikipedia's hardware bill suddenly tripling?",
+    "Wikimedia runs millions of pages on donated servers.",
+    "AI crawlers scrape more than humans ever did.",
+    "Your donations now pay for bot defense, not storage.",
+    "Ask Wikimedia how much AI traffic it actually blocks."
+  ],
+  "thread_text": [
+    "1. Tripled Overnight\n\nWikimedia's infrastructure budget is spiking, and it's not because of traffic from you and me. The culprit is millions of automated requests hitting the servers every day.",
+    "2. Servers Built on Trust\n\nFor years, Wikimedia ran cheap because volunteers and donors covered the hardware. That model assumed human-paced traffic. Nobody priced in bots that don't sleep.",
+    "3. Bot Storm\n\nAI companies send crawlers that pull entire page histories — a thousand times more data than any human reader. Each one costs bandwidth, CPU, and electricity.",
+    "4. Donations Shift\n\nMoney you give for encyclopedia storage is now flowing to bot defense: rate limiting, IP blocking, and load balancers. The library bill is becoming a bouncer's salary.",
+    "5. Ask Wikimedia\n\nHow much of its traffic does Wikimedia actually block? Email them and ask for the numbers. If they don't publish them, that silence is the story."
+  ],
+  "video_script": [
+    "Wikimedia's hardware bill just tripled. That's the headline.",
+    "Donated servers were built for human readers, not bots.",
+    "AI crawlers pull more data than a million humans.",
+    "Your donations now pay for blocking, not storage.",
+    "Ask Wikimedia: how much AI traffic do you block?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Tripled Overnight\n\nWikimedia's infrastructure budget is spiking, and it's not because of traffic from you and me. The culprit is millions of automated requests hitting the servers every day.",
+        "2. Servers Built on Trust\n\nFor years, Wikimedia ran cheap because volunteers and donors covered the hardware. That model assumed human-paced traffic. Nobody priced in bots that don't sleep.",
+        "3. Bot Storm\n\nAI companies send crawlers that pull entire page histories — a thousand times more data than any human reader. Each one costs bandwidth, CPU, and electricity.",
+        "4. Donations Shift\n\nMoney you give for encyclopedia storage is now flowing to bot defense: rate limiting, IP blocking, and load balancers. The library bill is becoming a bouncer's salary.",
+        "5. Ask Wikimedia\n\nHow much of its traffic does Wikimedia actually block? Email them and ask for the numbers. If they don't publish them, that silence is the story."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Wikimedia's hardware bill just tripled. That's the headline.",
+        "Donated servers were built for human readers, not bots.",
+        "AI crawlers pull more data than a million humans.",
+        "Your donations now pay for blocking, not storage.",
+        "Ask Wikimedia: how much AI traffic do you block?"
+      ]
+    },
+    "instagram": {
+      "caption": "Wikimedia's hardware bill has tripled, and you're not the one driving the traffic.\n\nAI crawlers pull entire page histories — a thousand times more data than any human reader. 🤖\n\nYour donations to the encyclopedia are now paying for rate limiting, IP blocking, and load balancers. The library bill is becoming a bouncer's salary.\n\nIf you donate to Wikipedia, part of your money defends servers against bots instead of storing articles. 💸\n\nHow much of its traffic does Wikimedia actually block? 📊 Ask them for the numbers — if they stay silent, that silence is the story."
+    }
+  },
+  "instagram_caption": "Wikimedia's hardware bill has tripled, and you're not the one driving the traffic.\n\nAI crawlers pull entire page histories — a thousand times more data than any human reader. 🤖\n\nYour donations to the encyclopedia are now paying for rate limiting, IP blocking, and load balancers. The library bill is becoming a bouncer's salary.\n\nIf you donate to Wikipedia, part of your money defends servers against bots instead of storing articles. 💸\n\nHow much of its traffic does Wikimedia actually block? 📊 Ask them for the numbers — if they stay silent, that silence is the story.",
+  "carousel_slides": [
+    {
+      "hook": "AI bots don't sleep. Neither do server bills.",
+      "description": "Wikimedia's hardware costs tripled as automated crawlers hammer donated servers with millions of requests daily.",
+      "visual_hint": "Server room glowing with red warning lights",
+      "layout_type": "hero",
+      "icon": "vibration",
+      "image_query": "server room racks"
+    },
+    {
+      "hook": "Wikipedia ran on trust. That trust had a limit.",
+      "description": "Volunteer donations built cheap infrastructure assuming human-paced traffic, but bots now consume resources around the clock.",
+      "visual_hint": "Donated server hardware stacked on shelves",
+      "layout_type": "right-focus",
+      "icon": "heart",
+      "image_query": "computer servers warehouse",
+      "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "AI crawlers pull 1,000x more than humans.",
+      "description": "AI companies scrape entire page histories, burning bandwidth, CPU, and electricity that Wikimedia never budgeted for.",
+      "visual_hint": "Glowing data streams flowing into servers",
+      "layout_type": "sensor-zoom",
+      "icon": "waves",
+      "image_query": "data center cables",
+      "image": "https://images.pexels.com/photos/5087172/pexels-photo-5087172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your donation now pays a bouncer, not a librarian.",
+      "description": "Money intended for encyclopedia storage now funds rate limiting, IP blocking, and load balancers to fight bots.",
+      "visual_hint": "Hand dropping coin into donation box",
+      "layout_type": "human-hand",
+      "icon": "tag",
+      "image_query": "donation box coins",
+      "image": "https://images.pexels.com/photos/4618573/pexels-photo-4618573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this. Then demand Wikimedia's bot numbers.",
+      "description": "Email Wikimedia asking how much AI traffic they actually block. If they won't publish the data, that silence is the story.",
+      "layout_type": "cta-final",
+      "icon": "check",
+      "image_query": "laptop email inbox",
+      "visual_hint": "Laptop screen showing email draft",
+      "image": "https://images.pexels.com/photos/29359827/pexels-photo-29359827.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-16T06:51:50.693Z",
+  "sourceId": "48e839381166faf8f92c85198e19f657"
+}
