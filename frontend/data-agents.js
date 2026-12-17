@@ -3,6 +3,214 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "signal-s-meredith-whittaker-warns-ai-could-end-pri",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "slides": [
+        "Could AI end private messaging in two years?",
+        "Signal’s Meredith Whittaker makes that warning",
+        "The threat isn’t hackers — it’s who trains models",
+        "Your encryption may hold, but your metadata won’t",
+        "Ask your messenger: who sees this in two years?"
+      ],
+      "thread_text": [
+        "1. Two years left?\n\nSignal's Meredith Whittaker says private messaging could be structurally over by 2027. Not from a breach — from how models are trained.",
+        "2. The model isn't neutral\n\nSomeone chooses the data, the labels, the guardrails. That someone can build a system that reads intent without ever cracking a cipher.",
+        "3. Encrypted is not invisible\n\nYour messages stay sealed, but who talked to whom, when, and how often is already out there. That pattern doesn't need decryption.",
+        "4. The metadata is the message\n\nA model that maps your social graph doesn't need your words. It already knows who you trust — and that's enough to predict, target, or silence.",
+        "5. Ask your messenger\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer."
+      ],
+      "video_script": [
+        "Private messaging might not survive the next two years.",
+        "Meredith Whittaker from Signal is warning about this.",
+        "The danger is not hackers breaking encryption.",
+        "It is who trains the models and sees patterns.",
+        "Ask your messaging app who sees your data."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Two years left?\n\nSignal's Meredith Whittaker says private messaging could be structurally over by 2027. Not from a breach — from how models are trained.",
+            "2. The model isn't neutral\n\nSomeone chooses the data, the labels, the guardrails. That someone can build a system that reads intent without ever cracking a cipher.",
+            "3. Encrypted is not invisible\n\nYour messages stay sealed, but who talked to whom, when, and how often is already out there. That pattern doesn't need decryption.",
+            "4. The metadata is the message\n\nA model that maps your social graph doesn't need your words. It already knows who you trust — and that's enough to predict, target, or silence.",
+            "5. Ask your messenger\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Private messaging might not survive the next two years.",
+            "Meredith Whittaker from Signal is warning about this.",
+            "The danger is not hackers breaking encryption.",
+            "It is who trains the models and sees patterns.",
+            "Ask your messaging app who sees your data."
+          ]
+        },
+        "instagram": {
+          "caption": "Your messages could stay encrypted and still stop being private within two years.\n\nMeredith Whittaker, who runs Signal, is warning that private messaging could be structurally over by 2027 — not because someone breaks the encryption 🔓, but because of who trains the AI models.\n\nThe cipher holds. The metadata doesn't: who you talk to, when, and how often is already visible, and a model doesn't need your words to map who you trust 🧠.\n\nIf you publish or organize anything online, that pattern is enough to predict, target, or silence you.\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer 👀"
+        }
+      },
+      "instagram_caption": "Your messages could stay encrypted and still stop being private within two years.\n\nMeredith Whittaker, who runs Signal, is warning that private messaging could be structurally over by 2027 — not because someone breaks the encryption 🔓, but because of who trains the AI models.\n\nThe cipher holds. The metadata doesn't: who you talk to, when, and how often is already visible, and a model doesn't need your words to map who you trust 🧠.\n\nIf you publish or organize anything online, that pattern is enough to predict, target, or silence you.\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer 👀",
+      "carousel_slides": [
+        {
+          "hook": "Who trains the AI reading you?",
+          "description": "Whittaker warns private messaging could end by 2027 — not from a breach, but from how models are trained.",
+          "visual_hint": "Glowing server racks under surveillance light",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "server room"
+        },
+        {
+          "hook": "Encryption won't save your metadata",
+          "description": "Your messages stay sealed, but who talked to whom, when, and how often is already exposed.",
+          "visual_hint": "Network graph lines connecting anonymous silhouettes",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "network diagram",
+          "image": "https://images.pexels.com/photos/6642542/pexels-photo-6642542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The model isn't neutral — someone built it",
+          "description": "Someone chooses the data, labels, and guardrails — and can build a system that reads intent without cracking ciphers.",
+          "visual_hint": "Close-up of code scrolling on screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "computer code",
+          "image": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your social graph is the real message",
+          "description": "A model that maps who you trust doesn't need your words to predict, target, or silence you.",
+          "visual_hint": "Hand holding phone with blurred contacts",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone hand",
+          "image": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this. Check your messenger today.",
+          "description": "Open your messaging app's privacy page now — if it doesn't say who trains on your data, that's your answer.",
+          "visual_hint": "Privacy settings screen on smartphone",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "privacy settings",
+          "image": "https://images.pexels.com/photos/41507266/pexels-photo-41507266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.711631919237%2C100%2C78.576736161526&amp;w=1200",
+      "savedAt": "2026-12-17T20:10:44.988Z",
+      "sourceId": "82d1316514c2353469ae4f904428e2d0"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
+      "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "pubDate": "2026-12-17T18:53:08.000Z",
+      "slides": [
+        "GPT-6.3 Astra: why are people building surveillance tools?",
+        "Users are wiring it into cameras and logs.",
+        "It flags people, not just objects, unprompted.",
+        "Your footage and records may be processed this way.",
+        "Audit what sees your video before someone else does."
+      ],
+      "thread_text": [
+        "1. It flags you, not just objects.\n\nA new AI model called Astra doesn't wait for a command. It decides on its own who looks suspicious in your video feed.",
+        "2. Surveillance is DIY now.\n\nOrdinary users are wiring Astra into security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera.",
+        "3. The model decides what matters.\n\nAstra flags people unprompted, and nobody asked for that feature. The system judges intent before anyone reviews the footage.",
+        "4. Your footage is already in play.\n\nIf your building, workplace, or street runs cameras, your face and records may already pass through this kind of pipeline.",
+        "5. Check what watches you.\n\nFind out which systems process your video and who can access the output. Ask your landlord or IT team this week — before someone else does it for you."
+      ],
+      "video_script": [
+        "People are building surveillance tools with this new AI model.",
+        "Users are wiring it into cameras and system logs.",
+        "It flags people on its own, without being asked.",
+        "Your footage and records may already be processed this way.",
+        "Audit what sees your video before someone else does."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. It flags you, not just objects.\n\nA new AI model called Astra doesn't wait for a command. It decides on its own who looks suspicious in your video feed.",
+            "2. Surveillance is DIY now.\n\nOrdinary users are wiring Astra into security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera.",
+            "3. The model decides what matters.\n\nAstra flags people unprompted, and nobody asked for that feature. The system judges intent before anyone reviews the footage.",
+            "4. Your footage is already in play.\n\nIf your building, workplace, or street runs cameras, your face and records may already pass through this kind of pipeline.",
+            "5. Check what watches you.\n\nFind out which systems process your video and who can access the output. Ask your landlord or IT team this week — before someone else does it for you."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "People are building surveillance tools with this new AI model.",
+            "Users are wiring it into cameras and system logs.",
+            "It flags people on its own, without being asked.",
+            "Your footage and records may already be processed this way.",
+            "Audit what sees your video before someone else does."
+          ]
+        },
+        "instagram": {
+          "caption": "A model called Astra flags people in camera feeds on its own, without being asked.\n\nPeople are wiring it into ordinary security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera. 🎥\n\nIt decides who looks suspicious before any human reviews the footage.\n\nIf your building or workplace runs cameras, your face and records may already pass through a pipeline like this.\n\nCheck which systems process your video and who can access the output. 🔍 Ask your landlord or IT team this week.\n\nDo you actually know what's watching your footage right now? 👀"
+        }
+      },
+      "instagram_caption": "A model called Astra flags people in camera feeds on its own, without being asked.\n\nPeople are wiring it into ordinary security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera. 🎥\n\nIt decides who looks suspicious before any human reviews the footage.\n\nIf your building or workplace runs cameras, your face and records may already pass through a pipeline like this.\n\nCheck which systems process your video and who can access the output. 🔍 Ask your landlord or IT team this week.\n\nDo you actually know what's watching your footage right now? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Who decided you look suspicious?",
+          "description": "GPT-6.3 Astra flags people unprompted, judging intent before anyone reviews footage. No command needed.",
+          "visual_hint": "AI model scanning camera feed",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "security camera"
+        },
+        {
+          "hook": "Surveillance is now DIY",
+          "description": "Ordinary users wire Astra into cameras and logs. No oversight committee, just a laptop and a camera.",
+          "visual_hint": "Laptop connected to security camera",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "laptop camera",
+          "image": "https://images.pexels.com/photos/8883012/pexels-photo-8883012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The model judges intent unprompted",
+          "description": "Astra flags people, not objects, without being asked. The system decides what matters before human review.",
+          "visual_hint": "AI flagging person in frame",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "surveillance footage",
+          "image": "https://images.pexels.com/photos/14845202/pexels-photo-14845202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your footage may already be processed",
+          "description": "If your building or workplace runs cameras, your face and records may pass through this pipeline.",
+          "visual_hint": "Person walking through camera zone",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "office workers",
+          "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this. Audit what watches you.",
+          "description": "Find out which systems process your video and who can access output. Ask your landlord or IT team this week.",
+          "visual_hint": "Person reviewing camera access list",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "server room",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-17T20:10:37.229Z",
+      "sourceId": "8876cc60731048582b8b6ee5bbcb9a34"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "the-new-york-times-reaches-ai-licensing-deal-with-",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -226732,6 +226940,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "insalata-di-finocchi-mele-arance-e-olive-taggiasch",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Insalata di finocchi, mele, arance e olive taggiasche",
+      "link": "https://ricette.giallozafferano.it/Insalata-di-finocchi-mele-arance-e-olive-taggiasche.html",
+      "pubDate": "Thu, 17 Dec 2026 16:30:00 +0100",
+      "content": "Insalata di finocchi, mele, arance e olive taggiasche Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevanda vegetale OraSì Ricette con creme vegetali OraSì Facebook Pinterest Instagram TikTok YouTube X Contorni Insalata di finocchi, mele, arance e olive taggiasche /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti Difficoltà: Molto facile Preparazione: 20 min Dosi per: 6 persone Costo: Molto basso Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE L’ insalata di finocchi, mele, arance e olive taggiasche è un contorno invernale, perfetto per portare in tavola un piatto fresco e colorato. La croccantezza dei finocchi e delle mele incontra la dolcezza delle arance e il gusto sapido delle olive taggiasche, mentre il finocchietto fresco regala una delicata nota aromatica. Per prepararla vi basteranno pochi minuti, senza accendere i fornelli. Potete servire questa insalata invernale per accompagnare secondi piatti di carne o di pesce , anche in occasione dei pranzi e delle cene delle feste. L'insalata di finocchi, mele, arance e olive taggiasche è un'idea semplice e sfiziosa per valorizzare gli ingredienti di stagione! Provate anche queste insalate invernali: Insalata di finocchi e arance Insalata di cachi, rucola e finocchi Insalata di cavolo cappuccio Insalata invernale Insalata invernale con crostini di polenta Fennel, Apple, Orange and Taggiasca Olive Salad Scopri anche Insalata di finocchi e arance Insalata di cachi, rucola e finocchi Insalata di polpo con finocchi e arance Sfoglia tutte INGREDIENTI Finocchi 800 g Mele Fuji 400 g Mele verdi 400 g Arance 500 g Olive taggiasche 70 g Olio extravergine d'oliva 20 g Sale q.b. Pepe nero q.b. Finocchietto selvatico q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare l'Insalata di finocchi, mele, arance e olive taggiasche Per preparare l’insalata di finocchi, mele, arance e olive taggiasche, lavate e asciugate i finocchi, quindi eliminate i gambi e le parti esterne più dure 1 . Affettateli sottilmente con un coltello affilato e teneteli da parte 2 . Lavate le mele Fuji e dividetele in spicchi 3 . Eliminate il torsolo da ciascuno spicchio 4 , quindi tagliate le mele a fettine sottili, senza eliminare la buccia 5 . Passate alle arance: eliminate le due estremità e pelatele al vivo, avendo cura di rimuovere anche la parte bianca, dal gusto amarognolo 6 . Con un coltellino ricavate i singoli spicchi incidendo lungo le membrane che li separano 7 . Trasferite i finocchi in una ciotola capiente e unite le mele Fuji 8 . Lavate anche le mele verdi, eliminate il torsolo e tagliatele a fettine sottili 9 . Aggiungete anche le mele verdi nella ciotola 10 , poi unite gli spicchi di arancia pelati al vivo 11 e le olive taggiasche, preferibilmente denocciolate 12 . Condite con l’olio extravergine d’oliva 13 , il sale 14 e il pepe nero macinato, quindi mescolate delicatamente con due cucchiai 15 . A questo punto la vostra insalata è pronta 16 , distribuitela nei piatti e guarnite con il finocchietto selvatico 17 . Non vi resta che servirla 18 ! Conservazione Si consiglia di consumare l’insalata di finocchi, mele, arance e olive taggiasche appena pronta, per preservare la croccantezza degli ingredienti ed evitare che le mele si ossidino. Potete conservarla in frigo ben coperta fino al momento di servirla. Consiglio Se desiderate rendere l’insalata più ricca e sostanziosa, potete aggiungere della feta sbriciolata o del primosale a cubetti. Per un ulteriore tocco croccante, provate ad arricchirla con gherigli di noce. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Mela Olive in salamoia Olio di oliva Finocchi Scopri tutto sugli ingredienti Presente in: Contorni sfiziosi , Ricette sfiziose , Ricette veloci , Piatti freddi STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Benessere Insalata di finocchi e arance 92 4.4 Benessere Insalata di cachi, rucola e finocchi 1 4.3 Insalata di polpo con finocchi e arance 1 4.1 Filetto di branzino all'arancia su insalata di finocchi 30 4.7 Benessere Pasta con sedano, finocchi e olive taggiasche 16 4.5 Finocchi gratinati alla mediterranea 2 4.8 Insalata di patate e finocchietto 4.0 Insalata d'orzo con pomodorini, mais e olive 5 4.5 ULTIME RICETTE Insalata di finocchi, mele, arance e olive taggiasche 5.0 Vol-au-vent salati veloci 5.0 Tiramisù pere e cannella con Pavesini 3.0 SCOPRI Olive taggiasche Insalata arance finocchi Pasta con olive taggiasche Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Benessere Insalate Insalata di finocchi e arance 92 4.4 L'insalata di finocchi e arance è un contorno leggero e rinfrescante, facile da preparare, a base di frutta e verdura invernale. Vai alla ricetta Benessere Insalate Insalata di cachi, rucola e finocchi 1 4.3 L’insalata di cachi rucola e finocchi è una gustosa e colorata insalata autunnale, profumata e dal sapore delizioso, è sana e saporita. Vai alla ricetta Antipasti Insalata di polpo con finocchi e arance 1 4.1 L'insalata di polpo con finocchi e arance è una variante perfetta da preparare nel periodo delle feste! Vai alla ricetta Secondi piatti Filetto di branzino all'arancia su insalata di finocchi 30 4.7 Il filetto di branzino all'arancia su insalata di finocchi è un secondo piatto di pesce leggero agli agrumi: involtini serviti su un letto di finocchi Vai alla ricetta Benessere Primi piatti Pasta con sedano, finocchi e olive taggiasche 16 4.5 La pasta con sedano, finocchi e olive taggiasche è un primo piatto insolito ma saporito, preparatelo anche voi per un pranzo sfizioso! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Insalata croccante e colorata, perfetta per l'inverno",
+        "Finocchi, mele Fuji e verdi, arance, olive taggiasche",
+        "Affetta finocchi e mele, pela le arance al vivo",
+        "Unisci tutto, condisci con olio, sale e pepe",
+        "Guarnisci con finocchietto selvatico e servi subito"
+      ],
+      "instagram_caption": "Un’esplosione di freschezza e colore per riscaldare le giornate più fredde 🍊\nFinocchi croccanti, mele Fuji e verdi a fette sottili, arance pelate al vivo e olive taggiasche: basta un filo d’olio, sale e pepe per un’insalata perfetta per l’inverno.\nIl profumo del finocchietto selvatico la rende irresistibile e pronta in cinque minuti ⏱️🥗\nSalva la ricetta e provala questo weekend 🌿",
+      "formats": {
+        "instagram": {
+          "caption": "Un’esplosione di freschezza e colore per riscaldare le giornate più fredde 🍊\nFinocchi croccanti, mele Fuji e verdi a fette sottili, arance pelate al vivo e olive taggiasche: basta un filo d’olio, sale e pepe per un’insalata perfetta per l’inverno.\nIl profumo del finocchietto selvatico la rende irresistibile e pronta in cinque minuti ⏱️🥗\nSalva la ricetta e provala questo weekend 🌿"
+        },
+        "tiktok": {
+          "script": [
+            "Insalata croccante e colorata, perfetta per l'inverno!",
+            "Prendo finocchi, mele Fuji e verdi, arance e olive.",
+            "Affetto finocchi e mele, pelo le arance al vivo.",
+            "Unisco tutto, condisco con olio, sale e pepe.",
+            "Guarnisco con finocchietto selvatico e servo subito!"
+          ]
+        },
+        "x": {
+          "thread": [
+            "C'è un'insalata che in inverno spacca più di un primo piatto. Croccante, agrumata, colorata: finocchi, mele e arance. Una bomba di freschezza che non ti aspetti.",
+            "La base è semplice: finocchi, mele Fuji e verdi, arance succose e olive taggiasche. Quattro ingredienti, zero cottura, massimo contrasto tra dolce, amaro e sapido.",
+            "Il gesto chiave: affetta finocchi e mele sottili, pela le arance al vivo per togliere ogni pellicina bianca. Così ogni boccone è pulito e brillante.",
+            "Unisci tutto in una ciotola, condisci con olio evo, sale e pepe. Poco, perché gli ingredienti parlano già da soli. Mescola delicatamente e lascia riposare 2 minuti.",
+            "Finisci con finocchietto selvatico e servi subito, finché è croccante. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Insalata croccante e colorata, perfetta per l'inverno!",
+        "Prendo finocchi, mele Fuji e verdi, arance e olive.",
+        "Affetto finocchi e mele, pelo le arance al vivo.",
+        "Unisco tutto, condisco con olio, sale e pepe.",
+        "Guarnisco con finocchietto selvatico e servo subito!"
+      ],
+      "thread_text": [
+        "C'è un'insalata che in inverno spacca più di un primo piatto. Croccante, agrumata, colorata: finocchi, mele e arance. Una bomba di freschezza che non ti aspetti.",
+        "La base è semplice: finocchi, mele Fuji e verdi, arance succose e olive taggiasche. Quattro ingredienti, zero cottura, massimo contrasto tra dolce, amaro e sapido.",
+        "Il gesto chiave: affetta finocchi e mele sottili, pela le arance al vivo per togliere ogni pellicina bianca. Così ogni boccone è pulito e brillante.",
+        "Unisci tutto in una ciotola, condisci con olio evo, sale e pepe. Poco, perché gli ingredienti parlano già da soli. Mescola delicatamente e lascia riposare 2 minuti.",
+        "Finisci con finocchietto selvatico e servi subito, finché è croccante. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Insalata d'inverno croccante e colorata",
+          "description": "Fresca, croccante e agrumata: l'insalata perfetta per riscaldare i menu invernali con leggerezza.",
+          "visual_hint": "ciotola colorata insalata invernale",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory fennel salad"
+        },
+        {
+          "hook": "Finocchi, mele e arance: trio vincente",
+          "description": "La dolcezza delle mele incontra l'agrume delle arance e la croccantezza dei finocchi, con olive taggiasche.",
+          "visual_hint": "ingredienti freschi tagliati sul tavolo",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory citrus fennel",
+          "image": "https://images.pexels.com/photos/31909815/pexels-photo-31909815.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Affetta finocchi e mele, pela arance al vivo",
+          "description": "Il gesto chiave: tagli sottili e precisi per una consistenza croccante e un sapore pulito.",
+          "visual_hint": "mani che affettano finocchi",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory fennel slicing",
+          "image": "https://images.pexels.com/photos/38980159/pexels-photo-38980159.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Unisci tutto e condisci con olio, sale, pepe",
+          "description": "Assemblaggio semplice e veloce: tutti gli ingredienti in ciotola, condimento a filo d'olio extravergine.",
+          "visual_hint": "condimento a filo sulla ciotola",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory salad dressing",
+          "image": "https://images.pexels.com/photos/28841108/pexels-photo-28841108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Guarnisci con finocchietto selvatico e servi",
+          "description": "Il tocco finale: finocchietto selvatico per un aroma fresco. Servi subito per mantenere la croccantezza.",
+          "visual_hint": "piatto finito guarnito con erbe",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory fennel salad",
+          "image": "https://images.pexels.com/photos/6128853/pexels-photo-6128853.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "salad",
+      "signature_ingredients": [
+        "finocchi",
+        "mele",
+        "olive taggiasche"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36993/Insalata-di-finocchi-mele-arance-e-olive-taggiasche_1200x800_wm.jpg",
+      "savedAt": "2026-12-17T20:19:29.130Z",
+      "sourceId": "08f94f51d041f23d585309cc139d49db"
+    },
     {
       "schema_version": 2,
       "agent": "food",

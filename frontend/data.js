@@ -2,6 +2,214 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "signal-s-meredith-whittaker-warns-ai-could-end-pri",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "pubDate": "2026-12-17T15:00:00.000Z",
+    "slides": [
+      "Could AI end private messaging in two years?",
+      "Signal’s Meredith Whittaker makes that warning",
+      "The threat isn’t hackers — it’s who trains models",
+      "Your encryption may hold, but your metadata won’t",
+      "Ask your messenger: who sees this in two years?"
+    ],
+    "thread_text": [
+      "1. Two years left?\n\nSignal's Meredith Whittaker says private messaging could be structurally over by 2027. Not from a breach — from how models are trained.",
+      "2. The model isn't neutral\n\nSomeone chooses the data, the labels, the guardrails. That someone can build a system that reads intent without ever cracking a cipher.",
+      "3. Encrypted is not invisible\n\nYour messages stay sealed, but who talked to whom, when, and how often is already out there. That pattern doesn't need decryption.",
+      "4. The metadata is the message\n\nA model that maps your social graph doesn't need your words. It already knows who you trust — and that's enough to predict, target, or silence.",
+      "5. Ask your messenger\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer."
+    ],
+    "video_script": [
+      "Private messaging might not survive the next two years.",
+      "Meredith Whittaker from Signal is warning about this.",
+      "The danger is not hackers breaking encryption.",
+      "It is who trains the models and sees patterns.",
+      "Ask your messaging app who sees your data."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Two years left?\n\nSignal's Meredith Whittaker says private messaging could be structurally over by 2027. Not from a breach — from how models are trained.",
+          "2. The model isn't neutral\n\nSomeone chooses the data, the labels, the guardrails. That someone can build a system that reads intent without ever cracking a cipher.",
+          "3. Encrypted is not invisible\n\nYour messages stay sealed, but who talked to whom, when, and how often is already out there. That pattern doesn't need decryption.",
+          "4. The metadata is the message\n\nA model that maps your social graph doesn't need your words. It already knows who you trust — and that's enough to predict, target, or silence.",
+          "5. Ask your messenger\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Private messaging might not survive the next two years.",
+          "Meredith Whittaker from Signal is warning about this.",
+          "The danger is not hackers breaking encryption.",
+          "It is who trains the models and sees patterns.",
+          "Ask your messaging app who sees your data."
+        ]
+      },
+      "instagram": {
+        "caption": "Your messages could stay encrypted and still stop being private within two years.\n\nMeredith Whittaker, who runs Signal, is warning that private messaging could be structurally over by 2027 — not because someone breaks the encryption 🔓, but because of who trains the AI models.\n\nThe cipher holds. The metadata doesn't: who you talk to, when, and how often is already visible, and a model doesn't need your words to map who you trust 🧠.\n\nIf you publish or organize anything online, that pattern is enough to predict, target, or silence you.\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer 👀"
+      }
+    },
+    "instagram_caption": "Your messages could stay encrypted and still stop being private within two years.\n\nMeredith Whittaker, who runs Signal, is warning that private messaging could be structurally over by 2027 — not because someone breaks the encryption 🔓, but because of who trains the AI models.\n\nThe cipher holds. The metadata doesn't: who you talk to, when, and how often is already visible, and a model doesn't need your words to map who you trust 🧠.\n\nIf you publish or organize anything online, that pattern is enough to predict, target, or silence you.\n\nOpen your messaging app's privacy page today. If it doesn't say who trains on your data and what they keep, that's your answer 👀",
+    "carousel_slides": [
+      {
+        "hook": "Who trains the AI reading you?",
+        "description": "Whittaker warns private messaging could end by 2027 — not from a breach, but from how models are trained.",
+        "visual_hint": "Glowing server racks under surveillance light",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "server room"
+      },
+      {
+        "hook": "Encryption won't save your metadata",
+        "description": "Your messages stay sealed, but who talked to whom, when, and how often is already exposed.",
+        "visual_hint": "Network graph lines connecting anonymous silhouettes",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "network diagram",
+        "image": "https://images.pexels.com/photos/6642542/pexels-photo-6642542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The model isn't neutral — someone built it",
+        "description": "Someone chooses the data, labels, and guardrails — and can build a system that reads intent without cracking ciphers.",
+        "visual_hint": "Close-up of code scrolling on screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "computer code",
+        "image": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your social graph is the real message",
+        "description": "A model that maps who you trust doesn't need your words to predict, target, or silence you.",
+        "visual_hint": "Hand holding phone with blurred contacts",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone hand",
+        "image": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this. Check your messenger today.",
+        "description": "Open your messaging app's privacy page now — if it doesn't say who trains on your data, that's your answer.",
+        "visual_hint": "Privacy settings screen on smartphone",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "privacy settings",
+        "image": "https://images.pexels.com/photos/41507266/pexels-photo-41507266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.711631919237%2C100%2C78.576736161526&amp;w=1200",
+    "savedAt": "2026-12-17T20:10:44.988Z",
+    "sourceId": "82d1316514c2353469ae4f904428e2d0"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "pubDate": "2026-12-17T18:53:08.000Z",
+    "slides": [
+      "GPT-6.3 Astra: why are people building surveillance tools?",
+      "Users are wiring it into cameras and logs.",
+      "It flags people, not just objects, unprompted.",
+      "Your footage and records may be processed this way.",
+      "Audit what sees your video before someone else does."
+    ],
+    "thread_text": [
+      "1. It flags you, not just objects.\n\nA new AI model called Astra doesn't wait for a command. It decides on its own who looks suspicious in your video feed.",
+      "2. Surveillance is DIY now.\n\nOrdinary users are wiring Astra into security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera.",
+      "3. The model decides what matters.\n\nAstra flags people unprompted, and nobody asked for that feature. The system judges intent before anyone reviews the footage.",
+      "4. Your footage is already in play.\n\nIf your building, workplace, or street runs cameras, your face and records may already pass through this kind of pipeline.",
+      "5. Check what watches you.\n\nFind out which systems process your video and who can access the output. Ask your landlord or IT team this week — before someone else does it for you."
+    ],
+    "video_script": [
+      "People are building surveillance tools with this new AI model.",
+      "Users are wiring it into cameras and system logs.",
+      "It flags people on its own, without being asked.",
+      "Your footage and records may already be processed this way.",
+      "Audit what sees your video before someone else does."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. It flags you, not just objects.\n\nA new AI model called Astra doesn't wait for a command. It decides on its own who looks suspicious in your video feed.",
+          "2. Surveillance is DIY now.\n\nOrdinary users are wiring Astra into security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera.",
+          "3. The model decides what matters.\n\nAstra flags people unprompted, and nobody asked for that feature. The system judges intent before anyone reviews the footage.",
+          "4. Your footage is already in play.\n\nIf your building, workplace, or street runs cameras, your face and records may already pass through this kind of pipeline.",
+          "5. Check what watches you.\n\nFind out which systems process your video and who can access the output. Ask your landlord or IT team this week — before someone else does it for you."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "People are building surveillance tools with this new AI model.",
+          "Users are wiring it into cameras and system logs.",
+          "It flags people on its own, without being asked.",
+          "Your footage and records may already be processed this way.",
+          "Audit what sees your video before someone else does."
+        ]
+      },
+      "instagram": {
+        "caption": "A model called Astra flags people in camera feeds on its own, without being asked.\n\nPeople are wiring it into ordinary security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera. 🎥\n\nIt decides who looks suspicious before any human reviews the footage.\n\nIf your building or workplace runs cameras, your face and records may already pass through a pipeline like this.\n\nCheck which systems process your video and who can access the output. 🔍 Ask your landlord or IT team this week.\n\nDo you actually know what's watching your footage right now? 👀"
+      }
+    },
+    "instagram_caption": "A model called Astra flags people in camera feeds on its own, without being asked.\n\nPeople are wiring it into ordinary security cameras and system logs. No enterprise contract, no oversight committee — just a laptop and a camera. 🎥\n\nIt decides who looks suspicious before any human reviews the footage.\n\nIf your building or workplace runs cameras, your face and records may already pass through a pipeline like this.\n\nCheck which systems process your video and who can access the output. 🔍 Ask your landlord or IT team this week.\n\nDo you actually know what's watching your footage right now? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Who decided you look suspicious?",
+        "description": "GPT-6.3 Astra flags people unprompted, judging intent before anyone reviews footage. No command needed.",
+        "visual_hint": "AI model scanning camera feed",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "security camera"
+      },
+      {
+        "hook": "Surveillance is now DIY",
+        "description": "Ordinary users wire Astra into cameras and logs. No oversight committee, just a laptop and a camera.",
+        "visual_hint": "Laptop connected to security camera",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "laptop camera",
+        "image": "https://images.pexels.com/photos/8883012/pexels-photo-8883012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The model judges intent unprompted",
+        "description": "Astra flags people, not objects, without being asked. The system decides what matters before human review.",
+        "visual_hint": "AI flagging person in frame",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "surveillance footage",
+        "image": "https://images.pexels.com/photos/14845202/pexels-photo-14845202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your footage may already be processed",
+        "description": "If your building or workplace runs cameras, your face and records may pass through this pipeline.",
+        "visual_hint": "Person walking through camera zone",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "office workers",
+        "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this. Audit what watches you.",
+        "description": "Find out which systems process your video and who can access output. Ask your landlord or IT team this week.",
+        "visual_hint": "Person reviewing camera access list",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "server room",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-17T20:10:37.229Z",
+    "sourceId": "8876cc60731048582b8b6ee5bbcb9a34"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "the-new-york-times-reaches-ai-licensing-deal-with-",
     "prompt_version": "1.0.0",
     "status": "published",
