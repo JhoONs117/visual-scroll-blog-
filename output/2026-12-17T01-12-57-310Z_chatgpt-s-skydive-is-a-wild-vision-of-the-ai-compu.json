@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-compu",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "pubDate": "2026-12-16T13:00:00.000Z",
+  "slides": [
+    "What if ChatGPT itself became your whole computer?",
+    "Skydive is OpenAI's imagined AI-native operating system",
+    "It organizes files, apps, and actions without you clicking",
+    "Today's ChatGPT can already control some connected tools",
+    "Ask: which of your daily clicks could ChatGPT already replace?"
+  ],
+  "thread_text": [
+    "1. What If Your PC Vanished?\n\nOpenAI is prototyping Skydive, an AI-native operating system where you stop issuing clicks and start issuing intent. Your entire desktop could become a single conversation.",
+    "2. Skydive Is The Blueprint\n\nThe system organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system that runs on objectives, not icons.",
+    "3. Intent Beats Interface\n\nInstead of opening five apps to send one invoice, you describe the outcome once. The AI plans the steps and executes them across tools you already use.",
+    "4. This Is Not Sci-Fi\n\nChatGPT can already drive calendar, email, and other connected tools today. The jump from assistant to operating system is smaller than it looks.",
+    "5. Audit Your Own Clicks\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it. If it can't yet, note what's missing — that gap is your roadmap."
+  ],
+  "video_script": [
+    "What if your whole computer became one chat?",
+    "OpenAI calls it Skydive, an AI-native operating system.",
+    "It organizes files and apps without a single click.",
+    "ChatGPT already controls some tools you use today.",
+    "Which daily clicks could ChatGPT replace for you?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. What If Your PC Vanished?\n\nOpenAI is prototyping Skydive, an AI-native operating system where you stop issuing clicks and start issuing intent. Your entire desktop could become a single conversation.",
+        "2. Skydive Is The Blueprint\n\nThe system organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system that runs on objectives, not icons.",
+        "3. Intent Beats Interface\n\nInstead of opening five apps to send one invoice, you describe the outcome once. The AI plans the steps and executes them across tools you already use.",
+        "4. This Is Not Sci-Fi\n\nChatGPT can already drive calendar, email, and other connected tools today. The jump from assistant to operating system is smaller than it looks.",
+        "5. Audit Your Own Clicks\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it. If it can't yet, note what's missing — that gap is your roadmap."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "What if your whole computer became one chat?",
+        "OpenAI calls it Skydive, an AI-native operating system.",
+        "It organizes files and apps without a single click.",
+        "ChatGPT already controls some tools you use today.",
+        "Which daily clicks could ChatGPT replace for you?"
+      ]
+    },
+    "instagram": {
+      "caption": "Your computer could soon run on a single conversation instead of clicks.\n\nOpenAI is prototyping Skydive, an AI-native operating system that organizes files, apps, and actions on its own — you state the goal, it plans the steps.\n\nThis isn't distant sci-fi: ChatGPT already controls calendar, email, and other connected tools today. 🖥️\n\nIf your desktop becomes one chat, the skills that matter shift from knowing where buttons are to knowing how to describe outcomes clearly. ✍️\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it now. What's the first click you'd hand over? 🤔"
+    }
+  },
+  "instagram_caption": "Your computer could soon run on a single conversation instead of clicks.\n\nOpenAI is prototyping Skydive, an AI-native operating system that organizes files, apps, and actions on its own — you state the goal, it plans the steps.\n\nThis isn't distant sci-fi: ChatGPT already controls calendar, email, and other connected tools today. 🖥️\n\nIf your desktop becomes one chat, the skills that matter shift from knowing where buttons are to knowing how to describe outcomes clearly. ✍️\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it now. What's the first click you'd hand over? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "What if your computer became a conversation?",
+      "description": "OpenAI is prototyping Skydive, an AI-native OS where you issue intent instead of clicks. Your entire desktop becomes one chat.",
+      "visual_hint": "Glowing chat bubble over desktop interface",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "computer desktop interface"
+    },
+    {
+      "hook": "The OS that runs on objectives, not icons",
+      "description": "Skydive organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system built for intent.",
+      "visual_hint": "Floating icons reorganizing into workflow",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "software interface screen",
+      "image": "https://images.pexels.com/photos/8100056/pexels-photo-8100056.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Intent beats interface every single time",
+      "description": "Instead of opening five apps to send one invoice, you describe the outcome once. The AI plans and executes across your tools.",
+      "visual_hint": "Single prompt spawning multiple app actions",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "invoice paperwork desk",
+      "image": "https://images.pexels.com/photos/8872719/pexels-photo-8872719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "This isn't sci-fi — it's already here",
+      "description": "ChatGPT can already drive calendar, email, and connected tools today. The jump from assistant to operating system is smaller than it looks.",
+      "visual_hint": "Hand touching connected app icons",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "smartphone calendar app",
+      "image": "https://images.pexels.com/photos/13709181/pexels-photo-13709181.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this and audit your own clicks",
+      "description": "Open ChatGPT, pick one task you repeat daily, and ask it to do it. Note what's missing — that gap is your roadmap.",
+      "visual_hint": "Checklist with ChatGPT prompt on screen",
+      "layout_type": "cta-final",
+      "icon": "check",
+      "image_query": "person using laptop",
+      "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
+  "savedAt": "2026-12-17T01:13:18.084Z",
+  "sourceId": "3ea8d0915c9682820254f96a2604a53d"
+}

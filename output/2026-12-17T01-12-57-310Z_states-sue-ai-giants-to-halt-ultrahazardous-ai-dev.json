@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "states-sue-ai-giants-to-halt-ultrahazardous-ai-dev",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "pubDate": "2026-12-16T13:13:06.000Z",
+  "slides": [
+    "Can states make AI development legally 'ultrahazardous'?",
+    "A coalition filed suit against major AI labs",
+    "Liability could shift even without proof of harm",
+    "Your compliance and insurance costs may rise soon",
+    "Watch this case: it could rewrite AI risk rules"
+  ],
+  "thread_text": [
+    "1. Your insurance is already pricing this in\n\nAI labs are now being sued as 'ultrahazardous' — even before any harm is proven. That legal theory could make every developer strictly liable for what their models do.",
+    "2. Negligence proof isn't required\n\nTraditional AI liability requires showing fault or damage. The ultrahazardous doctrine skips both — if the court agrees, risk alone is enough to trigger responsibility.",
+    "3. Compliance teams are drafting for this now\n\nInsurers and legal teams are modeling scenarios where model capability itself becomes an underwriting factor. Policy renewals in the next cycle may already reflect it.",
+    "4. Your cost line just got a new variable\n\nIf states can classify AI development as ultrahazardous, premiums for AI-adjacent work could jump regardless of your actual incident history. This shifts risk from labs to everyone in the stack.",
+    "5. Would your policies survive that ruling?\n\nPull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims. If it does, you have your answer — and your next meeting."
+  ],
+  "video_script": [
+    "Can states make AI development legally 'ultrahazardous'?",
+    "A coalition has filed suit against major AI labs.",
+    "Liability could shift even without proof of harm.",
+    "Your compliance and insurance costs may rise soon.",
+    "Watch this case — it could rewrite AI risk rules."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Your insurance is already pricing this in\n\nAI labs are now being sued as 'ultrahazardous' — even before any harm is proven. That legal theory could make every developer strictly liable for what their models do.",
+        "2. Negligence proof isn't required\n\nTraditional AI liability requires showing fault or damage. The ultrahazardous doctrine skips both — if the court agrees, risk alone is enough to trigger responsibility.",
+        "3. Compliance teams are drafting for this now\n\nInsurers and legal teams are modeling scenarios where model capability itself becomes an underwriting factor. Policy renewals in the next cycle may already reflect it.",
+        "4. Your cost line just got a new variable\n\nIf states can classify AI development as ultrahazardous, premiums for AI-adjacent work could jump regardless of your actual incident history. This shifts risk from labs to everyone in the stack.",
+        "5. Would your policies survive that ruling?\n\nPull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims. If it does, you have your answer — and your next meeting."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Can states make AI development legally 'ultrahazardous'?",
+        "A coalition has filed suit against major AI labs.",
+        "Liability could shift even without proof of harm.",
+        "Your compliance and insurance costs may rise soon.",
+        "Watch this case — it could rewrite AI risk rules."
+      ]
+    },
+    "instagram": {
+      "caption": "Insurers are already modeling scenarios where your AI tool gets classified as an ultrahazardous activity — before any damage is proven.\n\nA coalition of states sued major AI labs, arguing that building AI should count as inherently dangerous work. If courts agree, liability no longer requires showing fault or harm — risk alone triggers responsibility. ⚖️\n\nTraditional liability needs proof of negligence or damage. This doctrine skips both.\n\nThat means your premiums could jump regardless of your incident history 🚨, and compliance teams are drafting policies for exactly this scenario right now.\n\nPull your AI liability coverage today and check whether it excludes ultrahazardous-activity claims 💼 — what does your policy actually say? 📄"
+    }
+  },
+  "instagram_caption": "Insurers are already modeling scenarios where your AI tool gets classified as an ultrahazardous activity — before any damage is proven.\n\nA coalition of states sued major AI labs, arguing that building AI should count as inherently dangerous work. If courts agree, liability no longer requires showing fault or harm — risk alone triggers responsibility. ⚖️\n\nTraditional liability needs proof of negligence or damage. This doctrine skips both.\n\nThat means your premiums could jump regardless of your incident history 🚨, and compliance teams are drafting policies for exactly this scenario right now.\n\nPull your AI liability coverage today and check whether it excludes ultrahazardous-activity claims 💼 — what does your policy actually say? 📄",
+  "carousel_slides": [
+    {
+      "hook": "Liability without proof? AI risk just changed.",
+      "description": "States argue AI development is 'ultrahazardous,' a doctrine that can trigger strict liability without proof of harm—shifting risk to every developer.",
+      "visual_hint": "Gavel striking bench in courtroom",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "courtroom gavel"
+    },
+    {
+      "hook": "AI labs face a coordinated legal front.",
+      "description": "A coalition of states filed suit against major AI labs, aiming to classify development as ultrahazardous and bypass traditional negligence standards entirely.",
+      "visual_hint": "State capitol building with flags",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "state capitol building",
+      "image": "https://images.pexels.com/photos/31661816/pexels-photo-31661816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "No fault needed—risk alone suffices.",
+      "description": "Ultrahazardous doctrine skips fault and damage requirements; if courts agree, mere model capability could establish responsibility and reshape AI liability.",
+      "visual_hint": "AI neural network abstract visualization",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "neural network visualization",
+      "image": "https://images.pexels.com/photos/17484901/pexels-photo-17484901.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your premiums may jump regardless of history.",
+      "description": "Insurers and compliance teams are modeling scenarios where model capability becomes an underwriting factor, potentially raising premiums for AI-adjacent work.",
+      "visual_hint": "Insurance documents and calculator on desk",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "insurance documents desk",
+      "image": "https://images.pexels.com/photos/7821484/pexels-photo-7821484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this: AI risk rules could rewrite.",
+      "description": "Pull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims—then book a review with your broker.",
+      "visual_hint": "Policy document with highlighted exclusion clause",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "insurance policy document",
+      "image": "https://images.pexels.com/photos/7736031/pexels-photo-7736031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-17T01:13:08.632Z",
+  "sourceId": "8a06617f51dcbe0512a1f2dca64dc3c6"
+}

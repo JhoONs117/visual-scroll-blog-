@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "the-new-york-times-reaches-ai-licensing-deal-with-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "pubDate": "2026-12-15T21:09:49.000Z",
+  "slides": [
+    "Can The New York Times really control AI's use of its news?",
+    "Google will pay NYT to license its journalism for AI",
+    "But the deal's terms stay hidden from the public",
+    "Your news searches may soon show more AI answers",
+    "Ask: who verifies AI answers built on paywalled news?"
+  ],
+  "thread_text": [
+    "1. The Hidden AI Deal\n\nGoogle is now paying The New York Times to license its journalism for AI training. The terms of that deal? Completely hidden from the public.",
+    "2. What You Won't See\n\nNeither company disclosed the price, the duration, or what content is included. That means we can't judge if the deal is fair or if it's a sweetheart arrangement.",
+    "3. Your Search Is Changing\n\nGoogle is already testing AI-generated answers at the top of search results. Soon, those answers may pull directly from paywalled news like the Times.",
+    "4. Who Checks the Machine?\n\nIf an AI answer is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check.",
+    "5. Test It Yourself\n\nSearch a recent NYT story on Google and see if an AI summary appears. If it does, ask yourself: would you trust that summary without reading the original?"
+  ],
+  "video_script": [
+    "Google is paying The New York Times to license its journalism for AI.",
+    "But the terms of that deal are completely hidden from the public.",
+    "Your news searches may soon show more AI-generated answers.",
+    "If those answers are built on paywalled news, who verifies them?",
+    "Search a recent Times story and check if an AI summary appears."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. The Hidden AI Deal\n\nGoogle is now paying The New York Times to license its journalism for AI training. The terms of that deal? Completely hidden from the public.",
+        "2. What You Won't See\n\nNeither company disclosed the price, the duration, or what content is included. That means we can't judge if the deal is fair or if it's a sweetheart arrangement.",
+        "3. Your Search Is Changing\n\nGoogle is already testing AI-generated answers at the top of search results. Soon, those answers may pull directly from paywalled news like the Times.",
+        "4. Who Checks the Machine?\n\nIf an AI answer is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check.",
+        "5. Test It Yourself\n\nSearch a recent NYT story on Google and see if an AI summary appears. If it does, ask yourself: would you trust that summary without reading the original?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Google is paying The New York Times to license its journalism for AI.",
+        "But the terms of that deal are completely hidden from the public.",
+        "Your news searches may soon show more AI-generated answers.",
+        "If those answers are built on paywalled news, who verifies them?",
+        "Search a recent Times story and check if an AI summary appears."
+      ]
+    },
+    "instagram": {
+      "caption": "Google is now paying The New York Times to license its journalism for AI training, but neither company disclosed the price, the duration, or what content is included — so nobody outside the deal can judge if it's fair.\n\nThat matters because Google is already testing AI-generated answers at the top of search results, and those answers may soon pull directly from paywalled news like the Times. 📰\n\nIf you publish or license content, your leverage now depends on terms you'll probably never see. 🤝\n\nAnd if an AI summary is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check. 🤖\n\nSearch a recent NYT story on Google this week: does an AI summary appear? If it does, would you trust it without reading the original? 🔍"
+    }
+  },
+  "instagram_caption": "Google is now paying The New York Times to license its journalism for AI training, but neither company disclosed the price, the duration, or what content is included — so nobody outside the deal can judge if it's fair.\n\nThat matters because Google is already testing AI-generated answers at the top of search results, and those answers may soon pull directly from paywalled news like the Times. 📰\n\nIf you publish or license content, your leverage now depends on terms you'll probably never see. 🤝\n\nAnd if an AI summary is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check. 🤖\n\nSearch a recent NYT story on Google this week: does an AI summary appear? If it does, would you trust it without reading the original? 🔍",
+  "carousel_slides": [
+    {
+      "hook": "Who verifies AI answers from paywalled news?",
+      "description": "Google now pays The New York Times to license journalism for AI, but the deal's terms remain completely hidden from public view.",
+      "visual_hint": "Split screen: newspaper and AI interface",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "newspaper digital tablet"
+    },
+    {
+      "hook": "Google pays NYT. Price? Secret.",
+      "description": "Neither company disclosed the price, duration, or content included, so the public cannot judge if the deal is fair.",
+      "visual_hint": "Handshake behind blurred contract",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "business handshake office",
+      "image": "https://images.pexels.com/photos/12903031/pexels-photo-12903031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your search results are quietly changing",
+      "description": "Google is testing AI-generated answers at the top of search results, potentially pulling directly from paywalled news like the Times.",
+      "visual_hint": "AI answer box above search results",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "laptop search engine",
+      "image": "https://images.pexels.com/photos/18096281/pexels-photo-18096281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "The Times gets paid either way",
+      "description": "If an AI answer is built on a paywalled article, who verifies its accuracy? The Times gets paid and Google's bot doesn't fact-check.",
+      "visual_hint": "Robot hand pointing at article",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "robot hand newspaper",
+      "image": "https://images.pexels.com/photos/6153343/pexels-photo-6153343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this. Test your search now.",
+      "description": "Search a recent NYT story on Google and see if an AI summary appears, then ask if you'd trust it without reading the original.",
+      "visual_hint": "Phone showing AI summary and NYT article",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "smartphone news app",
+      "image": "https://images.pexels.com/photos/3850270/pexels-photo-3850270.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.735416741667%2C100%2C78.529166516666&amp;w=1200",
+  "savedAt": "2026-12-17T01:13:39.876Z",
+  "sourceId": "dca0137ef91cfcead1a3e42477b4d373"
+}

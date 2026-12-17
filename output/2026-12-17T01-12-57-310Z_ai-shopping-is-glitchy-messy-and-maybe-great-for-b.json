@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "ai-shopping-is-glitchy-messy-and-maybe-great-for-b",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "pubDate": "2026-12-16T12:00:00.000Z",
+  "slides": [
+    "AI shopping agents keep failing—does that protect brands?",
+    "Yet they convert browse intent into real purchases",
+    "Mistakes often happen on descriptions, not prices",
+    "Merchants should audit how agents read their catalogs",
+    "Fix one product page today; measure the agent."
+  ],
+  "thread_text": [
+    "1. Shopping agents keep failing\n\nBrands are quietly protected when AI shopping agents stumble — but the same agents still turn browse intent into real purchases, so the protection is partial at best.",
+    "2. They still close sales\n\nDespite errors, these agents convert browsing into checkout. That means a bad catalog doesn't just block a sale — it can silently decide which products get recommended at all.",
+    "3. Errors hide in descriptions\n\nMost mistakes happen on product descriptions, not prices. Agents misread specs, features, and material details — so your price is fine while your copy is the problem.",
+    "4. Your catalog as an interface\n\nMerchants should audit how agents actually read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is now a sales channel.",
+    "5. Fix one page today\n\nPick a single product page and run it through an AI agent prompt. Measure whether it reads the description correctly — then fix what it gets wrong before the next cycle."
+  ],
+  "video_script": [
+    "AI shopping agents keep failing, but brands aren't fully protected.",
+    "They still convert browsing into purchases, so errors cost you sales.",
+    "Most mistakes are in descriptions, not prices. Check your copy.",
+    "Audit how agents read your catalog. Fix structure and attributes.",
+    "Fix one product page today, then measure what the agent reads."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Shopping agents keep failing\n\nBrands are quietly protected when AI shopping agents stumble — but the same agents still turn browse intent into real purchases, so the protection is partial at best.",
+        "2. They still close sales\n\nDespite errors, these agents convert browsing into checkout. That means a bad catalog doesn't just block a sale — it can silently decide which products get recommended at all.",
+        "3. Errors hide in descriptions\n\nMost mistakes happen on product descriptions, not prices. Agents misread specs, features, and material details — so your price is fine while your copy is the problem.",
+        "4. Your catalog as an interface\n\nMerchants should audit how agents actually read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is now a sales channel.",
+        "5. Fix one page today\n\nPick a single product page and run it through an AI agent prompt. Measure whether it reads the description correctly — then fix what it gets wrong before the next cycle."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "AI shopping agents keep failing, but brands aren't fully protected.",
+        "They still convert browsing into purchases, so errors cost you sales.",
+        "Most mistakes are in descriptions, not prices. Check your copy.",
+        "Audit how agents read your catalog. Fix structure and attributes.",
+        "Fix one product page today, then measure what the agent reads."
+      ]
+    },
+    "instagram": {
+      "caption": "Your product descriptions are breaking AI shopping agents—and those mistakes still end in purchases, so a sloppy catalog quietly decides what gets recommended.\n\nShopping agents keep failing, but they still convert browsing into real purchases. Most errors hit product descriptions, not prices: specs, features and materials get misread. 🔍\n\nFor merchants, that means auditing how agents read your catalog matters more than keywords—structure and clear attributes are now a sales channel. 🛒\n\nPick one product page today, run it through an AI agent prompt, and see if it gets the description right. ⚙️\n\nWhich single page will you test first? 🤔"
+    }
+  },
+  "instagram_caption": "Your product descriptions are breaking AI shopping agents—and those mistakes still end in purchases, so a sloppy catalog quietly decides what gets recommended.\n\nShopping agents keep failing, but they still convert browsing into real purchases. Most errors hit product descriptions, not prices: specs, features and materials get misread. 🔍\n\nFor merchants, that means auditing how agents read your catalog matters more than keywords—structure and clear attributes are now a sales channel. 🛒\n\nPick one product page today, run it through an AI agent prompt, and see if it gets the description right. ⚙️\n\nWhich single page will you test first? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Your product description is breaking AI shopping",
+      "description": "AI agents misread specs and materials, not prices — so your copy silently blocks sales while your pricing looks fine.",
+      "visual_hint": "Glitching text overlay on product photo",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "online shopping cart"
+    },
+    {
+      "hook": "AI agents still close the sale",
+      "description": "Despite errors, shopping agents turn browsing into checkout — a bad catalog doesn't just block one sale, it decides which products get recommended.",
+      "visual_hint": "Split screen: browse to checkout flow",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "ecommerce checkout screen",
+      "image": "https://images.pexels.com/photos/7620568/pexels-photo-7620568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "The mistake isn't the price tag",
+      "description": "Most agent errors happen on descriptions: specs, features, and materials get misread while prices stay accurate. Your copy is the problem.",
+      "visual_hint": "Magnified product description with error highlight",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "product label closeup",
+      "image": "https://images.pexels.com/photos/38155168/pexels-photo-38155168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your catalog is now an interface",
+      "description": "Merchants should audit how agents read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is a sales channel.",
+      "visual_hint": "Hands organizing digital catalog on tablet",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "warehouse inventory shelves",
+      "image": "https://images.pexels.com/photos/30341205/pexels-photo-30341205.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this: fix one product page today",
+      "description": "Pick a single product page, run it through an AI agent prompt, measure if it reads correctly, then fix what it gets wrong.",
+      "visual_hint": "Single product page with checklist overlay",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "laptop product page",
+      "image": "https://images.pexels.com/photos/16245254/pexels-photo-16245254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-17T01:13:28.181Z",
+  "sourceId": "a05e8c4a4ab692790fcf3270565cc394"
+}

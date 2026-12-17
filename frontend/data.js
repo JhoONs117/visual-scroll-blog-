@@ -2,6 +2,422 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "the-new-york-times-reaches-ai-licensing-deal-with-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "pubDate": "2026-12-15T21:09:49.000Z",
+    "slides": [
+      "Can The New York Times really control AI's use of its news?",
+      "Google will pay NYT to license its journalism for AI",
+      "But the deal's terms stay hidden from the public",
+      "Your news searches may soon show more AI answers",
+      "Ask: who verifies AI answers built on paywalled news?"
+    ],
+    "thread_text": [
+      "1. The Hidden AI Deal\n\nGoogle is now paying The New York Times to license its journalism for AI training. The terms of that deal? Completely hidden from the public.",
+      "2. What You Won't See\n\nNeither company disclosed the price, the duration, or what content is included. That means we can't judge if the deal is fair or if it's a sweetheart arrangement.",
+      "3. Your Search Is Changing\n\nGoogle is already testing AI-generated answers at the top of search results. Soon, those answers may pull directly from paywalled news like the Times.",
+      "4. Who Checks the Machine?\n\nIf an AI answer is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check.",
+      "5. Test It Yourself\n\nSearch a recent NYT story on Google and see if an AI summary appears. If it does, ask yourself: would you trust that summary without reading the original?"
+    ],
+    "video_script": [
+      "Google is paying The New York Times to license its journalism for AI.",
+      "But the terms of that deal are completely hidden from the public.",
+      "Your news searches may soon show more AI-generated answers.",
+      "If those answers are built on paywalled news, who verifies them?",
+      "Search a recent Times story and check if an AI summary appears."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The Hidden AI Deal\n\nGoogle is now paying The New York Times to license its journalism for AI training. The terms of that deal? Completely hidden from the public.",
+          "2. What You Won't See\n\nNeither company disclosed the price, the duration, or what content is included. That means we can't judge if the deal is fair or if it's a sweetheart arrangement.",
+          "3. Your Search Is Changing\n\nGoogle is already testing AI-generated answers at the top of search results. Soon, those answers may pull directly from paywalled news like the Times.",
+          "4. Who Checks the Machine?\n\nIf an AI answer is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check.",
+          "5. Test It Yourself\n\nSearch a recent NYT story on Google and see if an AI summary appears. If it does, ask yourself: would you trust that summary without reading the original?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Google is paying The New York Times to license its journalism for AI.",
+          "But the terms of that deal are completely hidden from the public.",
+          "Your news searches may soon show more AI-generated answers.",
+          "If those answers are built on paywalled news, who verifies them?",
+          "Search a recent Times story and check if an AI summary appears."
+        ]
+      },
+      "instagram": {
+        "caption": "Google is now paying The New York Times to license its journalism for AI training, but neither company disclosed the price, the duration, or what content is included — so nobody outside the deal can judge if it's fair.\n\nThat matters because Google is already testing AI-generated answers at the top of search results, and those answers may soon pull directly from paywalled news like the Times. 📰\n\nIf you publish or license content, your leverage now depends on terms you'll probably never see. 🤝\n\nAnd if an AI summary is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check. 🤖\n\nSearch a recent NYT story on Google this week: does an AI summary appear? If it does, would you trust it without reading the original? 🔍"
+      }
+    },
+    "instagram_caption": "Google is now paying The New York Times to license its journalism for AI training, but neither company disclosed the price, the duration, or what content is included — so nobody outside the deal can judge if it's fair.\n\nThat matters because Google is already testing AI-generated answers at the top of search results, and those answers may soon pull directly from paywalled news like the Times. 📰\n\nIf you publish or license content, your leverage now depends on terms you'll probably never see. 🤝\n\nAnd if an AI summary is built on a paywalled article, who verifies it's accurate? The Times gets paid either way, and Google's bot doesn't fact-check. 🤖\n\nSearch a recent NYT story on Google this week: does an AI summary appear? If it does, would you trust it without reading the original? 🔍",
+    "carousel_slides": [
+      {
+        "hook": "Who verifies AI answers from paywalled news?",
+        "description": "Google now pays The New York Times to license journalism for AI, but the deal's terms remain completely hidden from public view.",
+        "visual_hint": "Split screen: newspaper and AI interface",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "newspaper digital tablet"
+      },
+      {
+        "hook": "Google pays NYT. Price? Secret.",
+        "description": "Neither company disclosed the price, duration, or content included, so the public cannot judge if the deal is fair.",
+        "visual_hint": "Handshake behind blurred contract",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "business handshake office",
+        "image": "https://images.pexels.com/photos/12903031/pexels-photo-12903031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your search results are quietly changing",
+        "description": "Google is testing AI-generated answers at the top of search results, potentially pulling directly from paywalled news like the Times.",
+        "visual_hint": "AI answer box above search results",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "laptop search engine",
+        "image": "https://images.pexels.com/photos/18096281/pexels-photo-18096281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The Times gets paid either way",
+        "description": "If an AI answer is built on a paywalled article, who verifies its accuracy? The Times gets paid and Google's bot doesn't fact-check.",
+        "visual_hint": "Robot hand pointing at article",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "robot hand newspaper",
+        "image": "https://images.pexels.com/photos/6153343/pexels-photo-6153343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this. Test your search now.",
+        "description": "Search a recent NYT story on Google and see if an AI summary appears, then ask if you'd trust it without reading the original.",
+        "visual_hint": "Phone showing AI summary and NYT article",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "smartphone news app",
+        "image": "https://images.pexels.com/photos/3850270/pexels-photo-3850270.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.735416741667%2C100%2C78.529166516666&amp;w=1200",
+    "savedAt": "2026-12-17T01:13:39.876Z",
+    "sourceId": "dca0137ef91cfcead1a3e42477b4d373"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "ai-shopping-is-glitchy-messy-and-maybe-great-for-b",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "pubDate": "2026-12-16T12:00:00.000Z",
+    "slides": [
+      "AI shopping agents keep failing—does that protect brands?",
+      "Yet they convert browse intent into real purchases",
+      "Mistakes often happen on descriptions, not prices",
+      "Merchants should audit how agents read their catalogs",
+      "Fix one product page today; measure the agent."
+    ],
+    "thread_text": [
+      "1. Shopping agents keep failing\n\nBrands are quietly protected when AI shopping agents stumble — but the same agents still turn browse intent into real purchases, so the protection is partial at best.",
+      "2. They still close sales\n\nDespite errors, these agents convert browsing into checkout. That means a bad catalog doesn't just block a sale — it can silently decide which products get recommended at all.",
+      "3. Errors hide in descriptions\n\nMost mistakes happen on product descriptions, not prices. Agents misread specs, features, and material details — so your price is fine while your copy is the problem.",
+      "4. Your catalog as an interface\n\nMerchants should audit how agents actually read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is now a sales channel.",
+      "5. Fix one page today\n\nPick a single product page and run it through an AI agent prompt. Measure whether it reads the description correctly — then fix what it gets wrong before the next cycle."
+    ],
+    "video_script": [
+      "AI shopping agents keep failing, but brands aren't fully protected.",
+      "They still convert browsing into purchases, so errors cost you sales.",
+      "Most mistakes are in descriptions, not prices. Check your copy.",
+      "Audit how agents read your catalog. Fix structure and attributes.",
+      "Fix one product page today, then measure what the agent reads."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Shopping agents keep failing\n\nBrands are quietly protected when AI shopping agents stumble — but the same agents still turn browse intent into real purchases, so the protection is partial at best.",
+          "2. They still close sales\n\nDespite errors, these agents convert browsing into checkout. That means a bad catalog doesn't just block a sale — it can silently decide which products get recommended at all.",
+          "3. Errors hide in descriptions\n\nMost mistakes happen on product descriptions, not prices. Agents misread specs, features, and material details — so your price is fine while your copy is the problem.",
+          "4. Your catalog as an interface\n\nMerchants should audit how agents actually read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is now a sales channel.",
+          "5. Fix one page today\n\nPick a single product page and run it through an AI agent prompt. Measure whether it reads the description correctly — then fix what it gets wrong before the next cycle."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "AI shopping agents keep failing, but brands aren't fully protected.",
+          "They still convert browsing into purchases, so errors cost you sales.",
+          "Most mistakes are in descriptions, not prices. Check your copy.",
+          "Audit how agents read your catalog. Fix structure and attributes.",
+          "Fix one product page today, then measure what the agent reads."
+        ]
+      },
+      "instagram": {
+        "caption": "Your product descriptions are breaking AI shopping agents—and those mistakes still end in purchases, so a sloppy catalog quietly decides what gets recommended.\n\nShopping agents keep failing, but they still convert browsing into real purchases. Most errors hit product descriptions, not prices: specs, features and materials get misread. 🔍\n\nFor merchants, that means auditing how agents read your catalog matters more than keywords—structure and clear attributes are now a sales channel. 🛒\n\nPick one product page today, run it through an AI agent prompt, and see if it gets the description right. ⚙️\n\nWhich single page will you test first? 🤔"
+      }
+    },
+    "instagram_caption": "Your product descriptions are breaking AI shopping agents—and those mistakes still end in purchases, so a sloppy catalog quietly decides what gets recommended.\n\nShopping agents keep failing, but they still convert browsing into real purchases. Most errors hit product descriptions, not prices: specs, features and materials get misread. 🔍\n\nFor merchants, that means auditing how agents read your catalog matters more than keywords—structure and clear attributes are now a sales channel. 🛒\n\nPick one product page today, run it through an AI agent prompt, and see if it gets the description right. ⚙️\n\nWhich single page will you test first? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Your product description is breaking AI shopping",
+        "description": "AI agents misread specs and materials, not prices — so your copy silently blocks sales while your pricing looks fine.",
+        "visual_hint": "Glitching text overlay on product photo",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "online shopping cart"
+      },
+      {
+        "hook": "AI agents still close the sale",
+        "description": "Despite errors, shopping agents turn browsing into checkout — a bad catalog doesn't just block one sale, it decides which products get recommended.",
+        "visual_hint": "Split screen: browse to checkout flow",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "ecommerce checkout screen",
+        "image": "https://images.pexels.com/photos/7620568/pexels-photo-7620568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The mistake isn't the price tag",
+        "description": "Most agent errors happen on descriptions: specs, features, and materials get misread while prices stay accurate. Your copy is the problem.",
+        "visual_hint": "Magnified product description with error highlight",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "product label closeup",
+        "image": "https://images.pexels.com/photos/38155168/pexels-photo-38155168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your catalog is now an interface",
+        "description": "Merchants should audit how agents read their catalog: structure, headings, and attribute clarity matter more than keywords. A clean feed is a sales channel.",
+        "visual_hint": "Hands organizing digital catalog on tablet",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "warehouse inventory shelves",
+        "image": "https://images.pexels.com/photos/30341205/pexels-photo-30341205.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this: fix one product page today",
+        "description": "Pick a single product page, run it through an AI agent prompt, measure if it reads correctly, then fix what it gets wrong.",
+        "visual_hint": "Single product page with checklist overlay",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop product page",
+        "image": "https://images.pexels.com/photos/16245254/pexels-photo-16245254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-17T01:13:28.181Z",
+    "sourceId": "a05e8c4a4ab692790fcf3270565cc394"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-compu",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "pubDate": "2026-12-16T13:00:00.000Z",
+    "slides": [
+      "What if ChatGPT itself became your whole computer?",
+      "Skydive is OpenAI's imagined AI-native operating system",
+      "It organizes files, apps, and actions without you clicking",
+      "Today's ChatGPT can already control some connected tools",
+      "Ask: which of your daily clicks could ChatGPT already replace?"
+    ],
+    "thread_text": [
+      "1. What If Your PC Vanished?\n\nOpenAI is prototyping Skydive, an AI-native operating system where you stop issuing clicks and start issuing intent. Your entire desktop could become a single conversation.",
+      "2. Skydive Is The Blueprint\n\nThe system organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system that runs on objectives, not icons.",
+      "3. Intent Beats Interface\n\nInstead of opening five apps to send one invoice, you describe the outcome once. The AI plans the steps and executes them across tools you already use.",
+      "4. This Is Not Sci-Fi\n\nChatGPT can already drive calendar, email, and other connected tools today. The jump from assistant to operating system is smaller than it looks.",
+      "5. Audit Your Own Clicks\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it. If it can't yet, note what's missing — that gap is your roadmap."
+    ],
+    "video_script": [
+      "What if your whole computer became one chat?",
+      "OpenAI calls it Skydive, an AI-native operating system.",
+      "It organizes files and apps without a single click.",
+      "ChatGPT already controls some tools you use today.",
+      "Which daily clicks could ChatGPT replace for you?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. What If Your PC Vanished?\n\nOpenAI is prototyping Skydive, an AI-native operating system where you stop issuing clicks and start issuing intent. Your entire desktop could become a single conversation.",
+          "2. Skydive Is The Blueprint\n\nThe system organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system that runs on objectives, not icons.",
+          "3. Intent Beats Interface\n\nInstead of opening five apps to send one invoice, you describe the outcome once. The AI plans the steps and executes them across tools you already use.",
+          "4. This Is Not Sci-Fi\n\nChatGPT can already drive calendar, email, and other connected tools today. The jump from assistant to operating system is smaller than it looks.",
+          "5. Audit Your Own Clicks\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it. If it can't yet, note what's missing — that gap is your roadmap."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "What if your whole computer became one chat?",
+          "OpenAI calls it Skydive, an AI-native operating system.",
+          "It organizes files and apps without a single click.",
+          "ChatGPT already controls some tools you use today.",
+          "Which daily clicks could ChatGPT replace for you?"
+        ]
+      },
+      "instagram": {
+        "caption": "Your computer could soon run on a single conversation instead of clicks.\n\nOpenAI is prototyping Skydive, an AI-native operating system that organizes files, apps, and actions on its own — you state the goal, it plans the steps.\n\nThis isn't distant sci-fi: ChatGPT already controls calendar, email, and other connected tools today. 🖥️\n\nIf your desktop becomes one chat, the skills that matter shift from knowing where buttons are to knowing how to describe outcomes clearly. ✍️\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it now. What's the first click you'd hand over? 🤔"
+      }
+    },
+    "instagram_caption": "Your computer could soon run on a single conversation instead of clicks.\n\nOpenAI is prototyping Skydive, an AI-native operating system that organizes files, apps, and actions on its own — you state the goal, it plans the steps.\n\nThis isn't distant sci-fi: ChatGPT already controls calendar, email, and other connected tools today. 🖥️\n\nIf your desktop becomes one chat, the skills that matter shift from knowing where buttons are to knowing how to describe outcomes clearly. ✍️\n\nOpen ChatGPT, pick one task you repeat daily, and ask it to do it now. What's the first click you'd hand over? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "What if your computer became a conversation?",
+        "description": "OpenAI is prototyping Skydive, an AI-native OS where you issue intent instead of clicks. Your entire desktop becomes one chat.",
+        "visual_hint": "Glowing chat bubble over desktop interface",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "computer desktop interface"
+      },
+      {
+        "hook": "The OS that runs on objectives, not icons",
+        "description": "Skydive organizes files, apps, and actions on its own, no menus required. OpenAI frames it as an operating system built for intent.",
+        "visual_hint": "Floating icons reorganizing into workflow",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "software interface screen",
+        "image": "https://images.pexels.com/photos/8100056/pexels-photo-8100056.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Intent beats interface every single time",
+        "description": "Instead of opening five apps to send one invoice, you describe the outcome once. The AI plans and executes across your tools.",
+        "visual_hint": "Single prompt spawning multiple app actions",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "invoice paperwork desk",
+        "image": "https://images.pexels.com/photos/8872719/pexels-photo-8872719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "This isn't sci-fi — it's already here",
+        "description": "ChatGPT can already drive calendar, email, and connected tools today. The jump from assistant to operating system is smaller than it looks.",
+        "visual_hint": "Hand touching connected app icons",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "smartphone calendar app",
+        "image": "https://images.pexels.com/photos/13709181/pexels-photo-13709181.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this and audit your own clicks",
+        "description": "Open ChatGPT, pick one task you repeat daily, and ask it to do it. Note what's missing — that gap is your roadmap.",
+        "visual_hint": "Checklist with ChatGPT prompt on screen",
+        "layout_type": "cta-final",
+        "icon": "check",
+        "image_query": "person using laptop",
+        "image": "https://images.pexels.com/photos/12902986/pexels-photo-12902986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
+    "savedAt": "2026-12-17T01:13:18.084Z",
+    "sourceId": "3ea8d0915c9682820254f96a2604a53d"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "states-sue-ai-giants-to-halt-ultrahazardous-ai-dev",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "pubDate": "2026-12-16T13:13:06.000Z",
+    "slides": [
+      "Can states make AI development legally 'ultrahazardous'?",
+      "A coalition filed suit against major AI labs",
+      "Liability could shift even without proof of harm",
+      "Your compliance and insurance costs may rise soon",
+      "Watch this case: it could rewrite AI risk rules"
+    ],
+    "thread_text": [
+      "1. Your insurance is already pricing this in\n\nAI labs are now being sued as 'ultrahazardous' — even before any harm is proven. That legal theory could make every developer strictly liable for what their models do.",
+      "2. Negligence proof isn't required\n\nTraditional AI liability requires showing fault or damage. The ultrahazardous doctrine skips both — if the court agrees, risk alone is enough to trigger responsibility.",
+      "3. Compliance teams are drafting for this now\n\nInsurers and legal teams are modeling scenarios where model capability itself becomes an underwriting factor. Policy renewals in the next cycle may already reflect it.",
+      "4. Your cost line just got a new variable\n\nIf states can classify AI development as ultrahazardous, premiums for AI-adjacent work could jump regardless of your actual incident history. This shifts risk from labs to everyone in the stack.",
+      "5. Would your policies survive that ruling?\n\nPull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims. If it does, you have your answer — and your next meeting."
+    ],
+    "video_script": [
+      "Can states make AI development legally 'ultrahazardous'?",
+      "A coalition has filed suit against major AI labs.",
+      "Liability could shift even without proof of harm.",
+      "Your compliance and insurance costs may rise soon.",
+      "Watch this case — it could rewrite AI risk rules."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Your insurance is already pricing this in\n\nAI labs are now being sued as 'ultrahazardous' — even before any harm is proven. That legal theory could make every developer strictly liable for what their models do.",
+          "2. Negligence proof isn't required\n\nTraditional AI liability requires showing fault or damage. The ultrahazardous doctrine skips both — if the court agrees, risk alone is enough to trigger responsibility.",
+          "3. Compliance teams are drafting for this now\n\nInsurers and legal teams are modeling scenarios where model capability itself becomes an underwriting factor. Policy renewals in the next cycle may already reflect it.",
+          "4. Your cost line just got a new variable\n\nIf states can classify AI development as ultrahazardous, premiums for AI-adjacent work could jump regardless of your actual incident history. This shifts risk from labs to everyone in the stack.",
+          "5. Would your policies survive that ruling?\n\nPull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims. If it does, you have your answer — and your next meeting."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Can states make AI development legally 'ultrahazardous'?",
+          "A coalition has filed suit against major AI labs.",
+          "Liability could shift even without proof of harm.",
+          "Your compliance and insurance costs may rise soon.",
+          "Watch this case — it could rewrite AI risk rules."
+        ]
+      },
+      "instagram": {
+        "caption": "Insurers are already modeling scenarios where your AI tool gets classified as an ultrahazardous activity — before any damage is proven.\n\nA coalition of states sued major AI labs, arguing that building AI should count as inherently dangerous work. If courts agree, liability no longer requires showing fault or harm — risk alone triggers responsibility. ⚖️\n\nTraditional liability needs proof of negligence or damage. This doctrine skips both.\n\nThat means your premiums could jump regardless of your incident history 🚨, and compliance teams are drafting policies for exactly this scenario right now.\n\nPull your AI liability coverage today and check whether it excludes ultrahazardous-activity claims 💼 — what does your policy actually say? 📄"
+      }
+    },
+    "instagram_caption": "Insurers are already modeling scenarios where your AI tool gets classified as an ultrahazardous activity — before any damage is proven.\n\nA coalition of states sued major AI labs, arguing that building AI should count as inherently dangerous work. If courts agree, liability no longer requires showing fault or harm — risk alone triggers responsibility. ⚖️\n\nTraditional liability needs proof of negligence or damage. This doctrine skips both.\n\nThat means your premiums could jump regardless of your incident history 🚨, and compliance teams are drafting policies for exactly this scenario right now.\n\nPull your AI liability coverage today and check whether it excludes ultrahazardous-activity claims 💼 — what does your policy actually say? 📄",
+    "carousel_slides": [
+      {
+        "hook": "Liability without proof? AI risk just changed.",
+        "description": "States argue AI development is 'ultrahazardous,' a doctrine that can trigger strict liability without proof of harm—shifting risk to every developer.",
+        "visual_hint": "Gavel striking bench in courtroom",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "courtroom gavel"
+      },
+      {
+        "hook": "AI labs face a coordinated legal front.",
+        "description": "A coalition of states filed suit against major AI labs, aiming to classify development as ultrahazardous and bypass traditional negligence standards entirely.",
+        "visual_hint": "State capitol building with flags",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "state capitol building",
+        "image": "https://images.pexels.com/photos/31661816/pexels-photo-31661816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "No fault needed—risk alone suffices.",
+        "description": "Ultrahazardous doctrine skips fault and damage requirements; if courts agree, mere model capability could establish responsibility and reshape AI liability.",
+        "visual_hint": "AI neural network abstract visualization",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "neural network visualization",
+        "image": "https://images.pexels.com/photos/17484901/pexels-photo-17484901.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your premiums may jump regardless of history.",
+        "description": "Insurers and compliance teams are modeling scenarios where model capability becomes an underwriting factor, potentially raising premiums for AI-adjacent work.",
+        "visual_hint": "Insurance documents and calculator on desk",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "insurance documents desk",
+        "image": "https://images.pexels.com/photos/7821484/pexels-photo-7821484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this: AI risk rules could rewrite.",
+        "description": "Pull your current AI liability coverage and check whether it excludes ultrahazardous-activity claims—then book a review with your broker.",
+        "visual_hint": "Policy document with highlighted exclusion clause",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "insurance policy document",
+        "image": "https://images.pexels.com/photos/7736031/pexels-photo-7736031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-17T01:13:08.632Z",
+    "sourceId": "8a06617f51dcbe0512a1f2dca64dc3c6"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "photoshop-and-lightroom-will-let-you-disable-gener",
     "prompt_version": "1.0.0",
     "status": "published",
