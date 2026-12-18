@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "who-s-responsible-for-what-an-ai-agent-does-with-y",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "pubDate": "2026-12-17T13:30:00.000Z",
+      "slides": [
+        "Who answers when an AI agent drains your account?",
+        "Agentic payments are already live on real card networks.",
+        "Laws still assign liability to the human who clicked.",
+        "Your bank's chargeback rules barely cover agent mistakes.",
+        "Test one low-limit agent card before trusting real money."
+      ],
+      "thread_text": [
+        "1. Who Pays When Agents Spend?\n\nAgentic payments are already live on real card networks. Your AI can now buy things without asking you first.",
+        "2. The Law Sees You Clicking\n\nRegulators still treat every authorized transaction as your decision. The agent is invisible in liability frameworks built for humans.",
+        "3. Chargeback Rules Miss Agents\n\nBanks designed dispute processes for fraud and merchant errors. Agent mistakes fall into a gap nobody owns yet.",
+        "4. Your Bank Has No Playbook\n\nWhen your agent overpays or buys the wrong item, customer support will ask if you authorized it. You did, technically.",
+        "5. Test With Low Limits First\n\nGet a single-use card with a small cap and connect one agent to it. Cap the damage before you trust it with real money."
+      ],
+      "video_script": [
+        "Your AI agent can spend your money right now.",
+        "But the law still blames you for clicking.",
+        "Chargeback rules were not built for agent mistakes.",
+        "Your bank has no playbook for this yet.",
+        "Test one low-limit card before trusting real money."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Who Pays When Agents Spend?\n\nAgentic payments are already live on real card networks. Your AI can now buy things without asking you first.",
+            "2. The Law Sees You Clicking\n\nRegulators still treat every authorized transaction as your decision. The agent is invisible in liability frameworks built for humans.",
+            "3. Chargeback Rules Miss Agents\n\nBanks designed dispute processes for fraud and merchant errors. Agent mistakes fall into a gap nobody owns yet.",
+            "4. Your Bank Has No Playbook\n\nWhen your agent overpays or buys the wrong item, customer support will ask if you authorized it. You did, technically.",
+            "5. Test With Low Limits First\n\nGet a single-use card with a small cap and connect one agent to it. Cap the damage before you trust it with real money."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Your AI agent can spend your money right now.",
+            "But the law still blames you for clicking.",
+            "Chargeback rules were not built for agent mistakes.",
+            "Your bank has no playbook for this yet.",
+            "Test one low-limit card before trusting real money."
+          ]
+        },
+        "instagram": {
+          "caption": "Your AI agent can already buy things on real card networks without asking you first. 💳\n\nIf it drains your account, no one is clearly responsible. Laws still treat every authorized transaction as your decision, and the agent doesn't exist in liability frameworks built for humans.\n\nYour bank's chargeback rules were designed for fraud and merchant errors, so agent mistakes fall into a gap nobody owns.\n\nIf you hand an agent real money, you're the one on the hook. 🤷\n\nTest it with a single-use card with a small cap first. Would you let an agent spend your money today?"
+        }
+      },
+      "instagram_caption": "Your AI agent can already buy things on real card networks without asking you first. 💳\n\nIf it drains your account, no one is clearly responsible. Laws still treat every authorized transaction as your decision, and the agent doesn't exist in liability frameworks built for humans.\n\nYour bank's chargeback rules were designed for fraud and merchant errors, so agent mistakes fall into a gap nobody owns.\n\nIf you hand an agent real money, you're the one on the hook. 🤷\n\nTest it with a single-use card with a small cap first. Would you let an agent spend your money today?",
+      "carousel_slides": [
+        {
+          "hook": "Authorized by you, but who pays?",
+          "description": "Agentic payments are live on real card networks, yet liability laws still assign responsibility to the human who clicked.",
+          "visual_hint": "Split screen human and robot hand",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "credit card terminal"
+        },
+        {
+          "hook": "Your AI spends without asking first",
+          "description": "Agents now buy things autonomously on real card networks. The law sees every transaction as your decision, not the agent's.",
+          "visual_hint": "Robot hand holding credit card",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "robot arm",
+          "image": "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Regulators only see the clicking human",
+          "description": "Liability frameworks were built for human clicks, not agent actions. Your AI remains invisible in every regulatory rulebook.",
+          "visual_hint": "Gavel over invisible robot shadow",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "courtroom gavel",
+          "image": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Chargeback rules were never built for agents",
+          "description": "Dispute processes handle fraud and merchant errors, but agent mistakes fall into a gap nobody owns yet.",
+          "visual_hint": "Customer support phone with question mark",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "customer service desk",
+          "image": "https://images.pexels.com/photos/40915806/pexels-photo-40915806.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Test with a low-limit card first",
+          "description": "Get a single-use card with a small cap, connect one agent, and limit damage before trusting it with real money.",
+          "visual_hint": "Single-use card next to laptop",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "prepaid card",
+          "image": "https://images.pexels.com/photos/7821530/pexels-photo-7821530.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-18T01:06:13.681Z",
+      "sourceId": "ccd0b6d1a3fc8f7975707296ca097220"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "signal-s-meredith-whittaker-warns-ai-could-end-pri",
       "prompt_version": "1.0.0",
       "status": "published",
