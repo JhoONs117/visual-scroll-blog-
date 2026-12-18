@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "meta-s-massive-ai-data-center-is-putting-congress-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "pubDate": "2026-12-18T02:01:55.000Z",
+    "slides": [
+      "Can Meta's huge AI data center outrun Congress's new permitting law?",
+      "Congress passed a law to speed big energy projects",
+      "Meta's data center may be the first real test",
+      "Delays could raise power costs for nearby residents",
+      "Watch whether Meta's project wins fast-track approval"
+    ],
+    "thread_text": [
+      "1. The Fast-Track Gamble\n\nCongress passed a law to speed up big energy projects. Meta's massive data center may be the first real test of whether it works.",
+      "2. A New Permitting Law\n\nLawmakers designed the rules to cut years off approval timelines for major energy infrastructure. Developers now face a simpler path, if they can qualify.",
+      "3. First Real Test Case\n\nMeta's project is large enough to trigger the new fast-track process. If it stalls, the law's promise collapses in practice.",
+      "4. Who Pays for Delays\n\nSlow approvals could push higher power costs onto nearby residents. That makes the permit fight a local pocketbook issue, not just bureaucracy.",
+      "5. Watch the Approval Decision\n\nCheck whether Meta's project gets fast-tracked in the coming months. Ask your local utility what delays would mean for your bill."
+    ],
+    "video_script": [
+      "Congress passed a law to speed up energy projects.",
+      "Meta's huge data center could be the first test.",
+      "If it stalls, the law's promise collapses in practice.",
+      "Delays could raise power costs for nearby residents.",
+      "Watch whether Meta wins fast-track approval."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. The Fast-Track Gamble\n\nCongress passed a law to speed up big energy projects. Meta's massive data center may be the first real test of whether it works.",
+          "2. A New Permitting Law\n\nLawmakers designed the rules to cut years off approval timelines for major energy infrastructure. Developers now face a simpler path, if they can qualify.",
+          "3. First Real Test Case\n\nMeta's project is large enough to trigger the new fast-track process. If it stalls, the law's promise collapses in practice.",
+          "4. Who Pays for Delays\n\nSlow approvals could push higher power costs onto nearby residents. That makes the permit fight a local pocketbook issue, not just bureaucracy.",
+          "5. Watch the Approval Decision\n\nCheck whether Meta's project gets fast-tracked in the coming months. Ask your local utility what delays would mean for your bill."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Congress passed a law to speed up energy projects.",
+          "Meta's huge data center could be the first test.",
+          "If it stalls, the law's promise collapses in practice.",
+          "Delays could raise power costs for nearby residents.",
+          "Watch whether Meta wins fast-track approval."
+        ]
+      },
+      "instagram": {
+        "caption": "Slow approvals for a giant data center could land on your power bill.\n\nCongress passed a law to speed up big energy projects. Meta's massive AI data center may be the first real test of whether that fast-track path works. ⚡️\n\nIf the project stalls, delays could push higher electricity costs onto nearby residents. For anyone publishing or running AI tools, that means the infrastructure behind your work is now a local permitting fight. 🧾\n\nWatch whether Meta's project wins fast-track approval in the coming months — and ask your utility what delays would mean for your bill. 💡"
+      }
+    },
+    "instagram_caption": "Slow approvals for a giant data center could land on your power bill.\n\nCongress passed a law to speed up big energy projects. Meta's massive AI data center may be the first real test of whether that fast-track path works. ⚡️\n\nIf the project stalls, delays could push higher electricity costs onto nearby residents. For anyone publishing or running AI tools, that means the infrastructure behind your work is now a local permitting fight. 🧾\n\nWatch whether Meta's project wins fast-track approval in the coming months — and ask your utility what delays would mean for your bill. 💡",
+    "carousel_slides": [
+      {
+        "hook": "Will Meta's AI data center break permitting law?",
+        "description": "Meta's massive project may be the first real test of Congress's fast-track energy permitting law. If it stalls, the law's promise collapses.",
+        "visual_hint": "Massive data center under construction",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "data center construction"
+      },
+      {
+        "hook": "Congress just sped up energy permits",
+        "description": "Lawmakers designed rules to cut years off approval timelines for major energy infrastructure. Developers get a simpler path, if they qualify.",
+        "visual_hint": "Capitol building with energy infrastructure",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "US Capitol building",
+        "image": "https://images.pexels.com/photos/6580465/pexels-photo-6580465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Meta's project could be first test case",
+        "description": "Meta's data center is large enough to trigger the new fast-track process. If it stalls, the law's promise collapses in practice.",
+        "visual_hint": "Large data center exterior with power lines",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "data center exterior",
+        "image": "https://images.pexels.com/photos/11043713/pexels-photo-11043713.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Who pays for permitting delays?",
+        "description": "Slow approvals could push higher power costs onto nearby residents. The permit fight becomes a local pocketbook issue, not just bureaucracy.",
+        "visual_hint": "Resident looking at electricity bill",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "electricity bill",
+        "image": "https://images.pexels.com/photos/7926706/pexels-photo-7926706.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this: watch Meta's approval decision",
+        "description": "Check whether Meta's project gets fast-tracked in coming months. Ask your local utility what delays would mean for your bill.",
+        "visual_hint": "Utility worker inspecting power lines",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "power lines",
+        "image": "https://images.pexels.com/photos/39398551/pexels-photo-39398551.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-18T07:33:15.720Z",
+    "sourceId": "9a38f7538f226857cfecdaa26eb1f9c6"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "who-s-responsible-for-what-an-ai-agent-does-with-y",
     "prompt_version": "1.0.0",
     "status": "published",
