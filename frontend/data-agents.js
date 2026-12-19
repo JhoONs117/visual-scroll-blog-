@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "the-year-ai-got-better-and-the-backlash-got-worse",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "pubDate": "2026-12-19T15:00:00.000Z",
+      "slides": [
+        "AI improved — so why distrust it more?",
+        "Models now write, code, and reason reliably",
+        "But public trust fell as capability rose",
+        "Expect audits and disclosure in your AI contracts",
+        "Measure trust, not just performance, this year"
+      ],
+      "thread_text": [
+        "Trust Keeps Falling\n\nPublic trust in AI dropped last year even as models got more reliable at writing and coding. The gap between what AI can do and what people believe it can do is widening.",
+        "Capability Is Not Trust\n\nBenchmarks keep climbing, but users still hesitate to hand over real work. Reliability measured in tests doesn't automatically translate into confidence in production.",
+        "Contracts Are Catching Up\n\nBuyers now demand audit trails and disclosure clauses before signing AI deals. If your vendor can't document how the model behaves, the deal stalls.",
+        "Trust Becomes a Metric\n\nOrganizations are adding trust scores alongside performance dashboards. The question shifts from 'does it work?' to 'would you bet your business on it?'",
+        "Check One Real Output\n\nTake a live task your team uses AI for and ask three colleagues if they'd sign off on it unsupervised. If the answer is no, you have your trust baseline."
+      ],
+      "video_script": [
+        "AI got better. So why do people trust it less?",
+        "Models write, code, and reason more reliably than before.",
+        "Yet public trust fell as capability rose.",
+        "Expect audits and disclosure clauses in AI contracts.",
+        "Measure trust, not just performance, starting this year."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "Trust Keeps Falling\n\nPublic trust in AI dropped last year even as models got more reliable at writing and coding. The gap between what AI can do and what people believe it can do is widening.",
+            "Capability Is Not Trust\n\nBenchmarks keep climbing, but users still hesitate to hand over real work. Reliability measured in tests doesn't automatically translate into confidence in production.",
+            "Contracts Are Catching Up\n\nBuyers now demand audit trails and disclosure clauses before signing AI deals. If your vendor can't document how the model behaves, the deal stalls.",
+            "Trust Becomes a Metric\n\nOrganizations are adding trust scores alongside performance dashboards. The question shifts from 'does it work?' to 'would you bet your business on it?'",
+            "Check One Real Output\n\nTake a live task your team uses AI for and ask three colleagues if they'd sign off on it unsupervised. If the answer is no, you have your trust baseline."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "AI got better. So why do people trust it less?",
+            "Models write, code, and reason more reliably than before.",
+            "Yet public trust fell as capability rose.",
+            "Expect audits and disclosure clauses in AI contracts.",
+            "Measure trust, not just performance, starting this year."
+          ]
+        },
+        "instagram": {
+          "caption": "Models got better at writing and coding last year — and public trust in them dropped anyway. 📉\n\nBenchmarks keep climbing while people hesitate to hand over real work. Reliability in tests doesn't turn into confidence in production.\n\nSo buyers now demand audit trails and disclosure clauses before signing AI deals. If the vendor can't document how the model behaves, the deal stalls.\n\nTrust is becoming a metric on its own dashboard, next to performance. 🤔\n\nIf you publish or build with AI, expect someone to ask how the model behaves — not just how well it scores. 📋\n\nTake one live task your team runs through AI and ask three colleagues: would you sign off on this unsupervised? Their answer is your trust baseline. 👇"
+        }
+      },
+      "instagram_caption": "Models got better at writing and coding last year — and public trust in them dropped anyway. 📉\n\nBenchmarks keep climbing while people hesitate to hand over real work. Reliability in tests doesn't turn into confidence in production.\n\nSo buyers now demand audit trails and disclosure clauses before signing AI deals. If the vendor can't document how the model behaves, the deal stalls.\n\nTrust is becoming a metric on its own dashboard, next to performance. 🤔\n\nIf you publish or build with AI, expect someone to ask how the model behaves — not just how well it scores. 📋\n\nTake one live task your team runs through AI and ask three colleagues: would you sign off on this unsupervised? Their answer is your trust baseline. 👇",
+      "carousel_slides": [
+        {
+          "hook": "AI got better. Trust got worse.",
+          "description": "Models now write and code reliably, yet public trust fell. The gap between capability and confidence keeps widening.",
+          "visual_hint": "Split screen: confident robot, skeptical human face",
+          "layout_type": "hero",
+          "icon": "waves",
+          "image_query": "robot human face"
+        },
+        {
+          "hook": "Benchmarks climb, users hesitate.",
+          "description": "Test scores rise, but people still won't hand over real work. Reliability in tests doesn't equal production confidence.",
+          "visual_hint": "Rising line graph with hesitant hand below",
+          "layout_type": "right-focus",
+          "icon": "vibration",
+          "image_query": "line graph screen",
+          "image": "https://images.pexels.com/photos/8100056/pexels-photo-8100056.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Capability rose. Trust fell. Why?",
+          "description": "Public trust dropped last year even as AI improved. The perception gap is now a business risk.",
+          "visual_hint": "Two diverging arrows: one up, one down",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "diverging arrows chart",
+          "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "No audit trail? No deal.",
+          "description": "Buyers now demand disclosure clauses and audit trails before signing AI contracts. Vendors who can't document behavior lose deals.",
+          "visual_hint": "Contract with audit stamp and magnifying glass",
+          "layout_type": "human-hand",
+          "icon": "check",
+          "image_query": "contract signing document",
+          "image": "https://images.pexels.com/photos/8815843/pexels-photo-8815843.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this. Measure trust, not just performance.",
+          "description": "Take one live AI task and ask three colleagues if they'd sign off unsupervised. That's your trust baseline.",
+          "visual_hint": "Trust score dashboard with checkmark",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "dashboard screen office",
+          "image": "https://images.pexels.com/photos/35297914/pexels-photo-35297914.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-19T17:59:15.378Z",
+      "sourceId": "7266f9ca1ce32b2e7f56281993f12e5f"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "chatgpt-s-skydive-voice-control-is-now-on-windows",
       "prompt_version": "1.0.0",
       "status": "published",
