@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "chatgpt-s-skydive-voice-control-is-now-on-windows",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "pubDate": "2026-12-18T23:04:08.000Z",
+  "slides": [
+    "Can voice finally control ChatGPT on Windows?",
+    "Skydive adds spoken commands to the desktop app.",
+    "But it hears more than your prompts?",
+    "You can dictate prompts hands-free, without typing.",
+    "Test one task by voice today—then check the transcript."
+  ],
+  "thread_text": [
+    "1. It hears more than prompts\n\nSkydive has added spoken commands to ChatGPT's Windows desktop app, but its microphone doesn't stop listening when you do.",
+    "2. Voice finally hits desktop\n\nUntil recently, ChatGPT on Windows meant typing. Now a third-party add-on called Skydive lets you dictate prompts hands-free.",
+    "3. Dictation without the keyboard\n\nYou can fire off a prompt while your hands are busy or you're across the room. No typing, no switching windows.",
+    "4. Check your transcript first\n\nAfter a voice session, review what was captured. The app may have recorded ambient speech you didn't intend to send.",
+    "5. Test one task by voice\n\nPick a simple prompt, dictate it, then read the transcript. Does it capture what you meant—or something you'd rather it hadn't?"
+  ],
+  "video_script": [
+    "Can voice control ChatGPT on Windows now?",
+    "Skydive adds spoken commands to the desktop app.",
+    "But it may hear more than your prompts.",
+    "You can dictate hands-free without touching the keyboard.",
+    "Test one task by voice, then check the transcript."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. It hears more than prompts\n\nSkydive has added spoken commands to ChatGPT's Windows desktop app, but its microphone doesn't stop listening when you do.",
+        "2. Voice finally hits desktop\n\nUntil recently, ChatGPT on Windows meant typing. Now a third-party add-on called Skydive lets you dictate prompts hands-free.",
+        "3. Dictation without the keyboard\n\nYou can fire off a prompt while your hands are busy or you're across the room. No typing, no switching windows.",
+        "4. Check your transcript first\n\nAfter a voice session, review what was captured. The app may have recorded ambient speech you didn't intend to send.",
+        "5. Test one task by voice\n\nPick a simple prompt, dictate it, then read the transcript. Does it capture what you meant—or something you'd rather it hadn't?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Can voice control ChatGPT on Windows now?",
+        "Skydive adds spoken commands to the desktop app.",
+        "But it may hear more than your prompts.",
+        "You can dictate hands-free without touching the keyboard.",
+        "Test one task by voice, then check the transcript."
+      ]
+    },
+    "instagram": {
+      "caption": "You can now dictate prompts to ChatGPT on Windows without touching the keyboard. 🎙️\n\nSkydive, a third-party add-on, adds spoken commands to the desktop app.\n\nBut its microphone keeps listening after your prompt ends—it may pick up ambient speech you never meant to send. 👀\n\nIf you work hands-free, review your transcript after each session before anything goes out.\n\nTry one task by voice today, then read what was actually captured: does it match what you meant? 🤔"
+    }
+  },
+  "instagram_caption": "You can now dictate prompts to ChatGPT on Windows without touching the keyboard. 🎙️\n\nSkydive, a third-party add-on, adds spoken commands to the desktop app.\n\nBut its microphone keeps listening after your prompt ends—it may pick up ambient speech you never meant to send. 👀\n\nIf you work hands-free, review your transcript after each session before anything goes out.\n\nTry one task by voice today, then read what was actually captured: does it match what you meant? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "Is your mic recording more than prompts?",
+      "description": "Skydive adds voice commands to ChatGPT on Windows, but its microphone keeps listening after you stop speaking.",
+      "visual_hint": "Microphone glowing red on dark desktop",
+      "layout_type": "hero",
+      "icon": "waves",
+      "image_query": "microphone studio"
+    },
+    {
+      "hook": "Voice finally reaches the desktop app",
+      "description": "ChatGPT on Windows used to mean typing only. Skydive now lets you dictate prompts hands-free.",
+      "visual_hint": "Windows laptop with voice waveform overlay",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "laptop keyboard",
+      "image": "https://images.pexels.com/photos/15774453/pexels-photo-15774453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "It hears more than your prompts",
+      "description": "The microphone does not stop listening when you do, so ambient speech may be captured alongside your commands.",
+      "visual_hint": "Close-up of microphone sensor with sound waves",
+      "layout_type": "sensor-zoom",
+      "icon": "vibration",
+      "image_query": "microphone closeup",
+      "image": "https://images.pexels.com/photos/3962990/pexels-photo-3962990.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Dictate prompts without touching the keyboard",
+      "description": "You can fire off a prompt while your hands are busy or you are across the room, with no typing needed.",
+      "visual_hint": "Hand hovering away from keyboard, speaking",
+      "layout_type": "human-hand",
+      "icon": "check",
+      "image_query": "hand gesture",
+      "image": "https://images.pexels.com/photos/5821036/pexels-photo-5821036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Test one voice task, then check transcript",
+      "description": "Pick a simple prompt, dictate it, then read the transcript to see if it captured what you meant.",
+      "visual_hint": "Transcript text on screen with checkmark",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "text document screen",
+      "image": "https://images.pexels.com/photos/7983364/pexels-photo-7983364.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
+  "savedAt": "2026-12-19T07:15:11.156Z",
+  "sourceId": "5ab4ef7b6b1f14ea1b1364cd74f1ecf2"
+}
