@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "of-course-ai-can-t-make-gta-vi",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "pubDate": "2026-12-19T14:00:00.000Z",
+      "slides": [
+        "Why can't AI make GTA VI for Rockstar?",
+        "Rockstar needs a world where every NPC remembers you.",
+        "Yet AI now generates playable worlds in seconds.",
+        "Your modding tools improve faster than your studio's pipeline.",
+        "Ask one question: what makes a world feel authored?"
+      ],
+      "thread_text": [
+        "1. The Authored World Gap\n\nRockstar needs every NPC to remember your face and your choices, a memory system no model can hold yet. So the question isn't whether AI can build GTA VI. It's whether anyone can still author a world at that scale.",
+        "2. The Memory Problem\n\nA persistent NPC memory is not a texture. It's a database of relationships that must survive thousands of hours and millions of players. Today's models forget, drift, and contradict themselves. Rockstar is not waiting for a better generator. It's waiting for a better memory.",
+        "3. Seconds vs. Decades\n\nGenerative tools now spin up playable worlds in seconds, and each release narrows the gap to the ones studios spent a decade on. The bottleneck is no longer creation. It's curation: deciding which of those worlds deserves to exist.",
+        "4. The Modding Pipeline\n\nModders ship updates in days because their loop is short: build, test, publish, repeat. A studio's pipeline is a chain of approvals, legal reviews, and asset locks. The people with the fewest resources are iterating the fastest.",
+        "5. Who Authors the World?\n\nBefore you open your next mod or prototype, write one sentence: what makes this world feel authored to the player? If you can't answer it, you're generating worlds, not building them. What's your sentence?"
+      ],
+      "video_script": [
+        "Rockstar needs NPCs that remember every choice you made.",
+        "That means memory, not just generation. Today's models forget.",
+        "AI now builds playable worlds in seconds. Studios take years.",
+        "Modders ship faster than studios. Their loop is shorter.",
+        "Ask yourself: what makes a world feel authored?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. The Authored World Gap\n\nRockstar needs every NPC to remember your face and your choices, a memory system no model can hold yet. So the question isn't whether AI can build GTA VI. It's whether anyone can still author a world at that scale.",
+            "2. The Memory Problem\n\nA persistent NPC memory is not a texture. It's a database of relationships that must survive thousands of hours and millions of players. Today's models forget, drift, and contradict themselves. Rockstar is not waiting for a better generator. It's waiting for a better memory.",
+            "3. Seconds vs. Decades\n\nGenerative tools now spin up playable worlds in seconds, and each release narrows the gap to the ones studios spent a decade on. The bottleneck is no longer creation. It's curation: deciding which of those worlds deserves to exist.",
+            "4. The Modding Pipeline\n\nModders ship updates in days because their loop is short: build, test, publish, repeat. A studio's pipeline is a chain of approvals, legal reviews, and asset locks. The people with the fewest resources are iterating the fastest.",
+            "5. Who Authors the World?\n\nBefore you open your next mod or prototype, write one sentence: what makes this world feel authored to the player? If you can't answer it, you're generating worlds, not building them. What's your sentence?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Rockstar needs NPCs that remember every choice you made.",
+            "That means memory, not just generation. Today's models forget.",
+            "AI now builds playable worlds in seconds. Studios take years.",
+            "Modders ship faster than studios. Their loop is shorter.",
+            "Ask yourself: what makes a world feel authored?"
+          ]
+        },
+        "instagram": {
+          "caption": "A city where every single NPC remembers your face and your choices is what Rockstar needs for GTA VI — and no model can hold that memory yet.\n\nPersistent memory isn't a texture: it's a database of relationships that has to survive thousands of hours and millions of players. Today's models forget, drift, and contradict themselves.\n\nMeanwhile, modders ship updates in days while studio pipelines crawl through approvals and asset locks. The bottleneck isn't creation anymore — it's curation. 🧠\n\nSo before you open your next prototype: what makes a world feel authored? If you can't answer in one sentence, you're generating worlds, not building them. 🎮 What's your sentence?"
+        }
+      },
+      "instagram_caption": "A city where every single NPC remembers your face and your choices is what Rockstar needs for GTA VI — and no model can hold that memory yet.\n\nPersistent memory isn't a texture: it's a database of relationships that has to survive thousands of hours and millions of players. Today's models forget, drift, and contradict themselves.\n\nMeanwhile, modders ship updates in days while studio pipelines crawl through approvals and asset locks. The bottleneck isn't creation anymore — it's curation. 🧠\n\nSo before you open your next prototype: what makes a world feel authored? If you can't answer in one sentence, you're generating worlds, not building them. 🎮 What's your sentence?",
+      "carousel_slides": [
+        {
+          "hook": "AI builds worlds in seconds. Now what?",
+          "description": "Generative tools spin up playable worlds fast, but the bottleneck shifts from creation to curation. Deciding which worlds deserve to exist is now the real challenge.",
+          "visual_hint": "Split screen: chaotic generated worlds vs polished game landscape",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "video game landscape"
+        },
+        {
+          "hook": "Every NPC must remember your face",
+          "description": "Rockstar needs persistent NPC memory surviving thousands of hours and millions of players. Today's models forget, drift, and contradict themselves.",
+          "visual_hint": "Close-up of NPC face with memory data overlay",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "computer memory chip",
+          "image": "https://images.pexels.com/photos/4432037/pexels-photo-4432037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Creation is solved. Curation isn't.",
+          "description": "Generative tools now match decades of studio work in seconds. The bottleneck is no longer building worlds but deciding which ones deserve to exist.",
+          "visual_hint": "Infinite grid of generated worlds, one highlighted",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "server room",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Modders ship faster than studios",
+          "description": "Modders iterate in days with short build-test-publish loops. Studios face approval chains and legal reviews. Fewest resources, fastest iteration.",
+          "visual_hint": "Modder's cluttered desk vs corporate pipeline flowchart",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "person coding laptop",
+          "image": "https://images.pexels.com/photos/9553909/pexels-photo-9553909.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "What makes a world feel authored?",
+          "description": "Write one sentence: what makes this world feel authored to the player? Save this post and share your sentence in the comments.",
+          "visual_hint": "Blank notebook page with pen, question mark overlay",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "notebook pen desk",
+          "image": "https://images.pexels.com/photos/7657397/pexels-photo-7657397.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "savedAt": "2026-12-20T07:24:21.030Z",
+      "sourceId": "d66321bf5f6667d28829d8f5c1b41d4b"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "the-year-ai-got-better-and-the-backlash-got-worse",
       "prompt_version": "1.0.0",
       "status": "published",
