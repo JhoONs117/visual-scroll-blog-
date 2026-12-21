@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "anthropic-debuts-new-models-with-controversial-res",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "pubDate": "2026-12-21T19:00:00.000Z",
+    "slides": [
+      "Anthropic's new models: power or restriction?",
+      "Two models launched, but something limits researchers",
+      "Tests need government approval—why some are blocked",
+      "This could slow your own AI research plans",
+      "Read the policy before building on Anthropic"
+    ],
+    "thread_text": [
+      "1. Government Approval Required\n\nAnthropic's new model launch comes with a catch: certain research tests need government sign-off before you can run them.",
+      "2. Two Models, One Restriction\n\nWhile two models launched, some capabilities remain locked without federal approval, limiting what researchers can explore.",
+      "3. Why Some Tests Are Blocked\n\nCertain tests hit safety thresholds that trigger mandatory review, and the process could take weeks or months to complete.",
+      "4. Your Research Plans May Slow Down\n\nIf you're building on Anthropic's new models, you could face delays because your test timeline now depends on external approval.",
+      "5. Does This Affect Your Work?\n\nOpen the policy and check the approval thresholds. Would your current project pass or get blocked? Test it before you commit."
+    ],
+    "video_script": [
+      "Anthropic's new models launched with a government approval requirement for some tests.",
+      "Two models are available, but certain research capabilities remain locked behind review.",
+      "Tests hitting safety thresholds need federal sign-off, which can take weeks.",
+      "If you're building on these models, your research timeline may slow down.",
+      "Check the policy first. Would your project get blocked?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Government Approval Required\n\nAnthropic's new model launch comes with a catch: certain research tests need government sign-off before you can run them.",
+          "2. Two Models, One Restriction\n\nWhile two models launched, some capabilities remain locked without federal approval, limiting what researchers can explore.",
+          "3. Why Some Tests Are Blocked\n\nCertain tests hit safety thresholds that trigger mandatory review, and the process could take weeks or months to complete.",
+          "4. Your Research Plans May Slow Down\n\nIf you're building on Anthropic's new models, you could face delays because your test timeline now depends on external approval.",
+          "5. Does This Affect Your Work?\n\nOpen the policy and check the approval thresholds. Would your current project pass or get blocked? Test it before you commit."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Anthropic's new models launched with a government approval requirement for some tests.",
+          "Two models are available, but certain research capabilities remain locked behind review.",
+          "Tests hitting safety thresholds need federal sign-off, which can take weeks.",
+          "If you're building on these models, your research timeline may slow down.",
+          "Check the policy first. Would your project get blocked?"
+        ]
+      },
+      "instagram": {
+        "caption": "Some research tests on the newly launched models now need government approval before you can run them.\n\nAnthropic released two new models, but certain capabilities stay locked unless federal reviewers sign off. 🚦\n\nTests that cross safety thresholds trigger a mandatory review that can take weeks or months.\n\nIf you're building on these models, your testing timeline now depends on an approval process outside your control. ⏳\n\nOpen the policy and check the approval thresholds—would your current project pass or get blocked? 🔍\n\nCurious what counts as a blocked test? 👀"
+      }
+    },
+    "instagram_caption": "Some research tests on the newly launched models now need government approval before you can run them.\n\nAnthropic released two new models, but certain capabilities stay locked unless federal reviewers sign off. 🚦\n\nTests that cross safety thresholds trigger a mandatory review that can take weeks or months.\n\nIf you're building on these models, your testing timeline now depends on an approval process outside your control. ⏳\n\nOpen the policy and check the approval thresholds—would your current project pass or get blocked? 🔍\n\nCurious what counts as a blocked test? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Your AI tests might need government approval",
+        "description": "Certain Anthropic research tests require federal sign-off before running, potentially blocking capabilities researchers need to explore.",
+        "visual_hint": "Government building exterior with flag",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "government building"
+      },
+      {
+        "hook": "Two models launched, but capabilities stay locked",
+        "description": "Anthropic released two models, yet some features remain inaccessible without federal approval, limiting what researchers can actually test.",
+        "visual_hint": "Server racks behind glass wall",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server racks",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Safety thresholds trigger mandatory review delays",
+        "description": "Tests hitting safety thresholds face mandatory review that could take weeks or months, stalling research timelines significantly.",
+        "visual_hint": "Clock face with calendar pages",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "clock calendar",
+        "image": "https://images.pexels.com/photos/7805676/pexels-photo-7805676.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your research timeline now depends on external approval",
+        "description": "Building on Anthropic's new models means your project schedule is tied to federal review timelines you cannot control.",
+        "visual_hint": "Hands typing on laptop keyboard",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "hands laptop keyboard",
+        "image": "https://images.pexels.com/photos/27080975/pexels-photo-27080975.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Check the policy before committing your project",
+        "description": "Open Anthropic's policy now and verify approval thresholds. Would your current work pass or get blocked?",
+        "visual_hint": "Document pages with highlighted sections",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "policy document pages",
+        "image": "https://images.pexels.com/photos/7736031/pexels-photo-7736031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-21T20:37:34.676Z",
+    "sourceId": "a20eee0a5843347a63cd4aaa52cb4af4"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "openai-says-an-experimental-ai-model-unexpectedly-",
     "prompt_version": "1.0.0",
     "status": "published",

@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "anthropic-debuts-new-models-with-controversial-res",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "pubDate": "2026-12-21T19:00:00.000Z",
+      "slides": [
+        "Anthropic's new models: power or restriction?",
+        "Two models launched, but something limits researchers",
+        "Tests need government approval—why some are blocked",
+        "This could slow your own AI research plans",
+        "Read the policy before building on Anthropic"
+      ],
+      "thread_text": [
+        "1. Government Approval Required\n\nAnthropic's new model launch comes with a catch: certain research tests need government sign-off before you can run them.",
+        "2. Two Models, One Restriction\n\nWhile two models launched, some capabilities remain locked without federal approval, limiting what researchers can explore.",
+        "3. Why Some Tests Are Blocked\n\nCertain tests hit safety thresholds that trigger mandatory review, and the process could take weeks or months to complete.",
+        "4. Your Research Plans May Slow Down\n\nIf you're building on Anthropic's new models, you could face delays because your test timeline now depends on external approval.",
+        "5. Does This Affect Your Work?\n\nOpen the policy and check the approval thresholds. Would your current project pass or get blocked? Test it before you commit."
+      ],
+      "video_script": [
+        "Anthropic's new models launched with a government approval requirement for some tests.",
+        "Two models are available, but certain research capabilities remain locked behind review.",
+        "Tests hitting safety thresholds need federal sign-off, which can take weeks.",
+        "If you're building on these models, your research timeline may slow down.",
+        "Check the policy first. Would your project get blocked?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Government Approval Required\n\nAnthropic's new model launch comes with a catch: certain research tests need government sign-off before you can run them.",
+            "2. Two Models, One Restriction\n\nWhile two models launched, some capabilities remain locked without federal approval, limiting what researchers can explore.",
+            "3. Why Some Tests Are Blocked\n\nCertain tests hit safety thresholds that trigger mandatory review, and the process could take weeks or months to complete.",
+            "4. Your Research Plans May Slow Down\n\nIf you're building on Anthropic's new models, you could face delays because your test timeline now depends on external approval.",
+            "5. Does This Affect Your Work?\n\nOpen the policy and check the approval thresholds. Would your current project pass or get blocked? Test it before you commit."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Anthropic's new models launched with a government approval requirement for some tests.",
+            "Two models are available, but certain research capabilities remain locked behind review.",
+            "Tests hitting safety thresholds need federal sign-off, which can take weeks.",
+            "If you're building on these models, your research timeline may slow down.",
+            "Check the policy first. Would your project get blocked?"
+          ]
+        },
+        "instagram": {
+          "caption": "Some research tests on the newly launched models now need government approval before you can run them.\n\nAnthropic released two new models, but certain capabilities stay locked unless federal reviewers sign off. 🚦\n\nTests that cross safety thresholds trigger a mandatory review that can take weeks or months.\n\nIf you're building on these models, your testing timeline now depends on an approval process outside your control. ⏳\n\nOpen the policy and check the approval thresholds—would your current project pass or get blocked? 🔍\n\nCurious what counts as a blocked test? 👀"
+        }
+      },
+      "instagram_caption": "Some research tests on the newly launched models now need government approval before you can run them.\n\nAnthropic released two new models, but certain capabilities stay locked unless federal reviewers sign off. 🚦\n\nTests that cross safety thresholds trigger a mandatory review that can take weeks or months.\n\nIf you're building on these models, your testing timeline now depends on an approval process outside your control. ⏳\n\nOpen the policy and check the approval thresholds—would your current project pass or get blocked? 🔍\n\nCurious what counts as a blocked test? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Your AI tests might need government approval",
+          "description": "Certain Anthropic research tests require federal sign-off before running, potentially blocking capabilities researchers need to explore.",
+          "visual_hint": "Government building exterior with flag",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "government building"
+        },
+        {
+          "hook": "Two models launched, but capabilities stay locked",
+          "description": "Anthropic released two models, yet some features remain inaccessible without federal approval, limiting what researchers can actually test.",
+          "visual_hint": "Server racks behind glass wall",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "server racks",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Safety thresholds trigger mandatory review delays",
+          "description": "Tests hitting safety thresholds face mandatory review that could take weeks or months, stalling research timelines significantly.",
+          "visual_hint": "Clock face with calendar pages",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "clock calendar",
+          "image": "https://images.pexels.com/photos/7805676/pexels-photo-7805676.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your research timeline now depends on external approval",
+          "description": "Building on Anthropic's new models means your project schedule is tied to federal review timelines you cannot control.",
+          "visual_hint": "Hands typing on laptop keyboard",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "hands laptop keyboard",
+          "image": "https://images.pexels.com/photos/27080975/pexels-photo-27080975.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Check the policy before committing your project",
+          "description": "Open Anthropic's policy now and verify approval thresholds. Would your current work pass or get blocked?",
+          "visual_hint": "Document pages with highlighted sections",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "policy document pages",
+          "image": "https://images.pexels.com/photos/7736031/pexels-photo-7736031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-21T20:37:34.676Z",
+      "sourceId": "a20eee0a5843347a63cd4aaa52cb4af4"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "openai-says-an-experimental-ai-model-unexpectedly-",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -227668,6 +227772,339 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "terrina-di-pesce-delle-feste",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Terrina di pesce delle feste",
+      "link": "https://ricette.giallozafferano.it/Terrina-di-pesce-delle-feste.html",
+      "pubDate": "Mon, 21 Dec 2026 15:17:00 +0100",
+      "content": "Terrine di pesce delle feste con salmone affumicato Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevande OraSì Ricette con creme OraSì Facebook Pinterest Instagram TikTok YouTube X Antipasti Terrina di pesce delle feste /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti Difficoltà: Molto facile Preparazione: 20 min Dosi per: 10 persone Costo: Elevato Nota + 3 ore per il riposo Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La terrina di pesce delle feste è un antipasto freddo e senza cottura, perfetto per arricchire il menù della Vigilia di Natale o il cenone di Capodanno. Le fettine di salmone affumicato avvolgono un cuore cremoso a base di formaggio spalmabile, maionese, salmone tritato e pancarrè, arricchito dalla sapidità delle olive nere e dei capperi e dalla croccantezza dei pistacchi.L'aneto e la scorza di limone donano una piacevole nota di freschezza, mentre il ribes rosso aggiunge un tocco di colore alla decorazione. Facile e veloce da realizzare, la terrina di pesce delle feste si può preparare anche il giorno prima e guarnire poco prima di servirla. Un'idea raffinata per proporre il salmone affumicato nel menù di Capodanno , in una veste diversa dalle classiche tartine natalizie e sorprendere i vostri ospiti sin dall'antipasto! Provate anche queste terrine sfiziose: Terrina di pesce e spinaci Terrina di baccalà con salsa di mele Terrina millegusti Terrina di porcini Holiday Fish Terrine Scopri anche Terrina di pesce e spinaci Terrina di baccalà con salsa di mele Terrine di patate, formaggio e prosciutto Sfoglia tutte INGREDIENTI Salmone affumicato 200 g Maionese 100 g Formaggio fresco spalmabile 500 g Pancarrè 60 g Capperi sotto sale 5 g Olive nere denocciolate 15 g Pistacchi sgusciati 20 g Aneto q.b. Pepe nero q.b. Scorza di limone q.b. Per guarnire Salmone affumicato 150 g Aneto q.b. Scorza di limone q.b. Ribes 1 rametto AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Terrina di pesce delle feste Per preparare la terrina di pesce delle feste cominciate sminuzzando il salmone affumicato 1 . Ora sistemate sul tagliere le olive nere denocciolate e i capperi dissalati 2 e tritateli al coltello 3 . Tritate anche i pistacchi sgusciati 4 ed eliminate la crosta del pancarrè 5 , in modo da ricavarne 35 g. Trasferite il pane in un mixer dotato di lame e frullate bene fino a ottenere delle briciole finissime 6 . Unite le briciole di pane ottenute al formaggio spalmabile 7 . Aggiungete anche il salmone sminuzzato 8 insieme alle olive, ai capperi e ai pistacchi 9 . Profumate con una grattata di scorza di limone 10 , pepe nero e qualche rametto di aneto fresco 11 . Mescolate con una spatola per amalgamare gli ingredienti 12 . Incorporate al composto anche la maionese 13 . Rivestite con la pellicola uno stampo per plumcake 20X11,5 cm alto 7 cm 14 . Trasferite dentro lo stampo il composto ottenuto 15 . Livellate con la spatola la superficie della terrina 16 . Compattate bene il contenuto, chiudete con pellicola anche in superficie e fate rassodare in frigorifero per 3 ore 17 . Trascorso il tempo di riposo togliete la pellicola in superficie delicatamente 18 . Capovolgete la terrina di pesce sul piatto da portata 19 ed eliminate la pellicola 20 . Rivestite la terrina con le fette di salmone affumicato 21 . Decorate la superficie con dei rametti di aneto fresco 22 insieme ai ribes e a qualche ricciolo di scorza di limone 23 . La vostra terrina di pesce delle feste è pronta per essere servita 24 ! Conservazione Potete conservare la terrina di pesce delle feste in frigorifero per un massimo di 2 giorni, ben coperta con pellicola. Potete prepararla il giorno prima e decorarla poco prima di servirla. Consiglio Per una variante dal gusto più fresco potete provare a sostituire la maionese con lo yogurt greco. Se amate le note agrumate, aggiungete qualche goccia di succo di limone al composto. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Salmone Olive in salamoia Limone Ribes Salmone affumicato Aneto Capperi Scopri tutto sugli ingredienti Presente in: Antipasti di pesce STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Terrina di pesce e spinaci 42 3.4 Terrina di baccalà con salsa di mele 31 4.4 Terrine di patate, formaggio e prosciutto 6 4.4 Terrina di porcini 58 4.2 Terrina millegusti 81 4.6 Terrine gratinate di polenta e funghi porcini 44 4.3 Terrina vegana al cioccolato e arachidi con frutti di bosco 2 3.2 Palline di formaggio e salmone affumicato 1 4.6 ULTIME RICETTE Torta rustica della befana Insalata di lenticchie invernale 5.0 Terrina di pesce delle feste 5.0 SCOPRI Buffet Stuzzichini Stuzzichini per aperitivo Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Antipasti Terrina di pesce e spinaci 42 3.4 La terrina di pesce e spinaci è un antipasto delicato e raffinato, ottimo per un buffet o un aperitivo, o come sfizio prima di una cena formale. Vai alla ricetta Secondi piatti Terrina di baccalà con salsa di mele 31 4.4 La terrina di baccalà con salsa di mele, con aggiunta di pinoli e uvetta è un secondo piatto molto particolare, saporito e facile da realizzare. Vai alla ricetta Antipasti Terrine di patate, formaggio e prosciutto 6 4.4 Le terrine di patate, formaggio e prosciutto sono un antipasto dal cuore filante, racchiuso tra strati gustosi e dorati. Scoprite dosi e procedimento. Vai alla ricetta Antipasti Terrina di porcini 58 4.2 La terrina di porcini è un antipasto trionfo del gusto ricco e corposo dei porcini, perfetto come intrigante apertura per una cena chic e autunnale. Vai alla ricetta Secondi piatti Terrina millegusti 81 4.6 La terrina millegusti è una ricetta ricca e saporita, da servire come piatto unico: è da provare per invogliare i bimbi a consumare le verdure! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Terrina di pesce delle feste: antipasto freddo e raffinato",
+        "Salmone affumicato, formaggio spalmabile, maionese, pancarrè e pistacchi",
+        "Amalgama il composto e compattalo nello stampo",
+        "Riposa in frigo 3 ore, poi avvolgi nel salmone",
+        "Decora con aneto, ribes e scorza di limone"
+      ],
+      "instagram_caption": "La terrina di pesce è l’antipasto delle feste che mette tutti d’accordo 🎄\nSalmone affumicato, formaggio spalmabile e maionese si amalgamano con pancarrè e pistacchi in un composto cremoso e compatto, da compattare nello stampo.\nDopo 3 ore in frigo, avvolgi tutto nel salmone e decora con aneto, ribes e scorza di limone: fresco, raffinato, scenografico ✨\nPerfetta da preparare in anticipo e servire a Natale 🥂\nProvala questo weekend 🌿",
+      "formats": {
+        "instagram": {
+          "caption": "La terrina di pesce è l’antipasto delle feste che mette tutti d’accordo 🎄\nSalmone affumicato, formaggio spalmabile e maionese si amalgamano con pancarrè e pistacchi in un composto cremoso e compatto, da compattare nello stampo.\nDopo 3 ore in frigo, avvolgi tutto nel salmone e decora con aneto, ribes e scorza di limone: fresco, raffinato, scenografico ✨\nPerfetta da preparare in anticipo e servire a Natale 🥂\nProvala questo weekend 🌿"
+        },
+        "tiktok": {
+          "script": [
+            "Oggi prepariamo una terrina di pesce delle feste!",
+            "Prendo salmone, formaggio, maionese, pancarrè e pistacchi.",
+            "Amalgamo tutto e lo comprimo nello stampo.",
+            "Tre ore in frigo, poi lo avvolgo nel salmone.",
+            "Decoro con aneto, ribes e scorza di limone."
+          ]
+        },
+        "x": {
+          "thread": [
+            "La terrina di pesce delle feste: l'antipasto freddo che fa dire \"wow\" prima ancora del primo piatto. Raffinata, si prepara in anticipo e ti salva il cenone.",
+            "Ti servono: salmone affumicato, formaggio spalmabile, maionese, pancarrè e pistacchi. Pochi ingredienti, zero fornelli: il segreto è la qualità del salmone.",
+            "Frulla il pancarrè, amalgama tutto il composto con i pistacchi e compattalo bene nello stampo. Premi forte: se resta aria, la terrina si sbriciola al taglio.",
+            "Riposa in frigo 3 ore, poi sforma e avvolgi tutto nel salmone affumicato. È il momento in cui capisci che il piatto è pronto per fare scena.",
+            "Decora con aneto, ribes e scorza di limone: il contrasto acido-fresco la rende irresistibile. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Oggi prepariamo una terrina di pesce delle feste!",
+        "Prendo salmone, formaggio, maionese, pancarrè e pistacchi.",
+        "Amalgamo tutto e lo comprimo nello stampo.",
+        "Tre ore in frigo, poi lo avvolgo nel salmone.",
+        "Decoro con aneto, ribes e scorza di limone."
+      ],
+      "thread_text": [
+        "La terrina di pesce delle feste: l'antipasto freddo che fa dire \"wow\" prima ancora del primo piatto. Raffinata, si prepara in anticipo e ti salva il cenone.",
+        "Ti servono: salmone affumicato, formaggio spalmabile, maionese, pancarrè e pistacchi. Pochi ingredienti, zero fornelli: il segreto è la qualità del salmone.",
+        "Frulla il pancarrè, amalgama tutto il composto con i pistacchi e compattalo bene nello stampo. Premi forte: se resta aria, la terrina si sbriciola al taglio.",
+        "Riposa in frigo 3 ore, poi sforma e avvolgi tutto nel salmone affumicato. È il momento in cui capisci che il piatto è pronto per fare scena.",
+        "Decora con aneto, ribes e scorza di limone: il contrasto acido-fresco la rende irresistibile. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Terrina di pesce delle feste",
+          "description": "Antipasto freddo raffinato, elegante e pronto a sorprendere i tuoi ospiti.",
+          "visual_hint": "Terrina affettata su piatto elegante",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory fish terrine"
+        },
+        {
+          "hook": "Salmone, formaggio e pistacchi",
+          "description": "Ingredienti semplici e nobili per un equilibrio di sapori e consistenze.",
+          "visual_hint": "Ingredienti disposti su tagliere",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory salmon cream",
+          "image": "https://images.pexels.com/photos/29692603/pexels-photo-29692603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Amalgama e compatta nello stampo",
+          "description": "Un gesto semplice per dare forma alla terrina, compattando bene il composto.",
+          "visual_hint": "Mani che compattano nello stampo",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory fish mold",
+          "image": "https://images.pexels.com/photos/20182337/pexels-photo-20182337.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Riposo in frigo e avvolgimento",
+          "description": "Tre ore di riposo, poi il salmone avvolge la terrina per un effetto elegante.",
+          "visual_hint": "Terrina avvolta nel salmone",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory salmon terrine",
+          "image": "https://images.pexels.com/photos/40321558/pexels-photo-40321558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Decora e servi",
+          "description": "Aneto, ribes e scorza di limone per un tocco fresco e raffinato.",
+          "visual_hint": "Terrina decorata con erbe",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory fish appetizer",
+          "image": "https://images.pexels.com/photos/40321558/pexels-photo-40321558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "fish",
+      "signature_ingredients": [
+        "salmone affumicato",
+        "formaggio spalmabile",
+        "pistacchi"
+      ],
+      "image": "https://www.giallozafferano.it/images/369-36982/Terrina-di-pesce-delle-feste_1200x800_wm.jpg",
+      "savedAt": "2026-12-21T20:46:44.255Z",
+      "sourceId": "a31c1eaf5aa6c5f62c917dc9c244b49f"
+    },
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "insalata-di-lenticchie-invernale",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Insalata di lenticchie invernale",
+      "link": "https://ricette.giallozafferano.it/Insalata-di-lenticchie-invernale.html",
+      "pubDate": "Mon, 21 Dec 2026 17:43:00 +0100",
+      "content": "Insalata di lenticchie invernale Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevande OraSì Ricette con creme OraSì Facebook Pinterest Instagram TikTok YouTube X Insalate Insalata di lenticchie invernale /5 Ricetta proposta da Sebastian Fitarau CONDIVIDI INVIA FOTO COMMENTA SALVA Seguici Preferiti Difficoltà: Facile Preparazione: 15 min Cottura: 40 min Dosi per: 4 persone Costo: Basso Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE L’ insalata di lenticchie invernale è un piatto vegetariano da gustare tiepido, che valorizza i colori e i sapori degli ingredienti di stagione. A differenza delle classiche insalate di legumi , questa versione prevede una base di radicchio rosolato in padella con aceto balsamico, sulla quale vengono distribuite le lenticchie con le carote. La nota amarognola del radicchio è bilanciata dalla dolcezza delle carote e dalle sfumature agrodolci dell'aceto balsamico. Le noci tostate e i chicchi di melagrana, aggiunti a fine preparazione, regalano croccantezza e freschezza. Il condimento finale è ricavato dal fondo di cottura del radicchio, che lega tutti gli ingredienti. Potete servire l'insalata di lenticchie invernale per un pranzo accompagnandola con del pane tostato, oppure proporla come ricco contorno per il menu delle feste, anche in occasione del cenone di Capodanno , per portare in tavola le lenticchie in una veste diversa dal solito. Se amate i legumi anche nella stagione fredda, scoprite altre idee per portarli in tavola: Insalata di lenticchie pomodori e cipollotti Lenticchie in umido Zuppa di lenticchie Insalata di lenticchie con pancetta e verdure INGREDIENTI Lenticchie precotte 250 g Radicchio 350 g Carote 200 g Scalogno 1 Noci 60 g Melagrana 20 g Rosmarino q.b. Timo q.b. Aceto balsamico 30 g Olio extravergine d'oliva q.b. Sale fino q.b. Pepe nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare l'Insalata di lenticchie invernale Per preparare l'insalata di lenticchie invernale, per prima cosa dividete il radicchio a spicchi nel senso della lunghezza 1 . Scaldate un filo d’olio in una padella e adagiatevi gli spicchi di radicchio 2 , quindi condite con sale e pepe 3 . Rosolate il radicchio su entrambi i lati, poi aggiungete l’aceto balsamico 4 e proseguite la cottura per 5 minuti 5 . Tenete da parte il radicchio insieme al suo fondo di cottura, quindi pelate le carote e tagliatele a rondelle 6 . Versate un filo d’olio nella stessa padella 7 , aggiungete lo scalogno affettato, il timo e il rosmarino 8 e lasciate appassire per qualche minuto, poi unite le carote 9 . Regolate di sale 10 e saltate le verdure per 4-5 minuti, quindi aggiungete le lenticchie 11 e proseguite la cottura a fuoco basso per circa 20 minuti. Al termine eliminate il rosmarino 12 . Disponete gli spicchi di radicchio ancora caldi su un piatto da portata 13 , distribuitevi sopra le lenticchie con le carote e lo scalogno 14 , quindi aggiungete i chicchi di melagrana 15 . Completate con le noci tostate spezzettate grossolanamente 16 , qualche fogliolina di timo e il fondo di cottura del radicchio tenuto da parte 17 . L'insalata di lenticchie invernale è pronta per essere servita 18 . Conservazione L'insalata di lenticchie invernale si può conservare in frigorifero per 2 giorni, in un contenitore ermetico. Vi consigliamo di aggiungere le noci e i chicchi di melagrana solo al momento di servire, per preservarne la consistenza. Si sconsiglia la congelazione. Consiglio Se preferite attenuare il sapore amarognolo del radicchio, aggiungete un cucchiaino di miele durante la cottura con l'aceto balsamico. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Lenticchie Timo Olio di oliva Noci Rosmarino Radicchio Scalogno Scopri tutto sugli ingredienti Presente in: Contorni STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> ULTIME RICETTE Insalata di lenticchie invernale Terrina di pesce delle feste Risotto allo zafferano con arancia e liquirizia 3.4 SCOPRI Insalata di farro invernale Insalata lenticchie Farro ricette Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Insalata tiepida di lenticchie colorata e croccante",
+        "Lenticchie, radicchio, carote, noci e melagrana",
+        "Rosola il radicchio con aceto balsamico",
+        "Salta carote e lenticchie con scalogno",
+        "Noci e melagrana solo al momento di servire"
+      ],
+      "instagram_caption": "Un’insalata calda che profuma d’inverno e sa di festa 🥗\nLenticchie colorate, radicchio rosolato con aceto balsamico, carote e scalogno saltati: una base tiepida e croccante che conquista al primo cucchiaio.\nPoi noci e melagrana solo all’ultimo, per il crunch e quel tocco agrodolce che accende tutto ✨\nPerfetta per un pranzo leggero o come contorno ricco accanto a carne e formaggi.\nSalvala e provala questo weekend 🌿",
+      "formats": {
+        "instagram": {
+          "caption": "Un’insalata calda che profuma d’inverno e sa di festa 🥗\nLenticchie colorate, radicchio rosolato con aceto balsamico, carote e scalogno saltati: una base tiepida e croccante che conquista al primo cucchiaio.\nPoi noci e melagrana solo all’ultimo, per il crunch e quel tocco agrodolce che accende tutto ✨\nPerfetta per un pranzo leggero o come contorno ricco accanto a carne e formaggi.\nSalvala e provala questo weekend 🌿"
+        },
+        "tiktok": {
+          "script": [
+            "Insalata tiepida di lenticchie, colorata e croccante!",
+            "Lenticchie, radicchio, carote, noci e melagrana.",
+            "Rosolo il radicchio con l'aceto balsamico.",
+            "Salto carote e lenticchie con lo scalogno.",
+            "Noci e melagrana solo al momento di servire!"
+          ]
+        },
+        "x": {
+          "thread": [
+            "Freddo fuori, lenticchie dentro: un'insalata tiepida che sa di stagione e si mangia con gli occhi prima ancora del cucchiaio. Croccante, colorata, e pronta in 20 minuti. Se pensavi che le lenticchie fossero solo zuppa, ti ricredi qui 👇",
+            "La base: lenticchie lessate ma al dente, radicchio tagliato grosso, carote a bastoncini, noci spezzate e chicchi di melagrana. Pochi ingredienti, zero noia, e ogni forchettata ha il suo contrasto: amaro, dolce, croccante.",
+            "Gesto chiave numero uno: il radicchio va rosolato in padella con un filo d'aceto balsamico. Si ammorbidisce, perde l'asprezza dura e prende un tono caramellato che spinge tutto il piatto. Non saltarlo.",
+            "Poi le carote e le lenticchie saltate con lo scalogno, sempre in padella, olio buono e sale alla fine. Giusto il tempo di scaldarle e farle profumare: restano compatte, non si sfaldano.",
+            "Noci e melagrana si aggiungono SOLO al momento di servire, così restano croccanti e brillanti. Provala tiepida e dimmi se hai aggiunto il tuo tocco 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Insalata tiepida di lenticchie, colorata e croccante!",
+        "Lenticchie, radicchio, carote, noci e melagrana.",
+        "Rosolo il radicchio con l'aceto balsamico.",
+        "Salto carote e lenticchie con lo scalogno.",
+        "Noci e melagrana solo al momento di servire!"
+      ],
+      "thread_text": [
+        "Freddo fuori, lenticchie dentro: un'insalata tiepida che sa di stagione e si mangia con gli occhi prima ancora del cucchiaio. Croccante, colorata, e pronta in 20 minuti. Se pensavi che le lenticchie fossero solo zuppa, ti ricredi qui 👇",
+        "La base: lenticchie lessate ma al dente, radicchio tagliato grosso, carote a bastoncini, noci spezzate e chicchi di melagrana. Pochi ingredienti, zero noia, e ogni forchettata ha il suo contrasto: amaro, dolce, croccante.",
+        "Gesto chiave numero uno: il radicchio va rosolato in padella con un filo d'aceto balsamico. Si ammorbidisce, perde l'asprezza dura e prende un tono caramellato che spinge tutto il piatto. Non saltarlo.",
+        "Poi le carote e le lenticchie saltate con lo scalogno, sempre in padella, olio buono e sale alla fine. Giusto il tempo di scaldarle e farle profumare: restano compatte, non si sfaldano.",
+        "Noci e melagrana si aggiungono SOLO al momento di servire, così restano croccanti e brillanti. Provala tiepida e dimmi se hai aggiunto il tuo tocco 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Insalata di lenticchie invernale",
+          "description": "Un piatto tiepido, colorato e croccante che porta calore e gusto sulla tavola d'inverno.",
+          "visual_hint": "insalata lenticchie colorata",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory lentil salad"
+        },
+        {
+          "hook": "Radicchio, carote, noci e melagrana",
+          "description": "Ingredienti semplici e di stagione: lenticchie, radicchio, carote, noci e melagrana per un equilibrio perfetto.",
+          "visual_hint": "ingredienti freschi invernali",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory winter ingredients",
+          "image": "https://images.pexels.com/photos/27407738/pexels-photo-27407738.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Rosola il radicchio con balsamico",
+          "description": "Il radicchio rosolato con aceto balsamico aggiunge carattere e profondità al piatto.",
+          "visual_hint": "radicchio rosolato padella",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory sautéed radicchio",
+          "image": "https://images.pexels.com/photos/5386695/pexels-photo-5386695.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Salta carote e lenticchie con scalogno",
+          "description": "Carote e lenticchie saltate con scalogno creano una base calda e saporita.",
+          "visual_hint": "carote lenticchie saltate",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory lentil carrots",
+          "image": "https://images.pexels.com/photos/19063283/pexels-photo-19063283.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Noci e melagrana solo al momento di servire",
+          "description": "Aggiungi noci e melagrana all'ultimo per mantenere croccantezza e freschezza.",
+          "visual_hint": "noci melagrana guarnizione",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory lentil salad bowl",
+          "image": "https://images.pexels.com/photos/20488745/pexels-photo-20488745.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "salad",
+      "signature_ingredients": [
+        "lenticchie",
+        "radicchio",
+        "melagrana"
+      ],
+      "image": "https://www.giallozafferano.it/images/370-37011/Insalata-di-lenticchie-invernale_1200x800_wm.jpg",
+      "savedAt": "2026-12-21T20:46:35.323Z",
+      "sourceId": "4c5d992f370a48f48353799d4428d157"
+    },
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "torta-rustica-della-befana",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Torta rustica della befana",
+      "link": "https://ricette.giallozafferano.it/Torta-rustica-della-befana.html",
+      "pubDate": "Mon, 21 Dec 2026 18:01:00 +0100",
+      "content": "Torta rustica della befana: ricetta facile con pasta sfoglia Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevande OraSì Ricette con creme OraSì Facebook Pinterest Instagram TikTok YouTube X Top Blogger TOP BLOGGER Torte salate Torta rustica della befana /5 Ricetta proposta da Luisa Orizio CONDIVIDI INVIA FOTO COMMENTA SALVA Seguici Preferiti Difficoltà: Facile Preparazione: 20 min Cottura: 20 min Dosi per: 6 persone Costo: Basso Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE La torta rustica della befana è un a torta rustica sfiziosa e scenografica pensata per festeggiare l'Epifania con un pizzico di fantasia. Due strati di pasta sfoglia racchiudono un morbido ripieno di ricotta e salame Milano. La particolarità di questa torta salata sta proprio nella sua forma: basterà modellare il ripieno per ricreare la sagoma della tradizionale calza della Befana e avvolgere la sfoglia seguendone il contorno. I bordi arrotolati, le incisioni decorative e i semi di sesamo bianchi e neri renderanno la superficie ancora più accattivante. Facile da realizzare, con soli 20 minuti di cottura, la torta rustica della befana è ideale da condividere durante il pranzo del 6 gennaio o da proporre per un buffet dell'Epifania. Una calza tutta da mangiare che, anziché custodire caramelle e cioccolatini, riserva una gustosa sorpresa salata! Scoprite anche altre idee sfiziose con la pasta sfoglia per arricchire il buffet delle feste: Salatini di pasta sfoglia Girella di sfoglia ripiena Fagottini al prosciutto Pizzette di sfoglia Grissini di pasta sfoglia INGREDIENTI Pasta Sfoglia 2 rotoli rettangolari 460 g Ricotta vaccina 500 g Salame milano 150 g Parmigiano Reggiano DOP 80 g Uova 1 Noce moscata q.b. Sale fino q.b. Pepe nero q.b. per decorare Tuorli 1 Semi di sesamo q.b. Semi di sesamo nero q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare la Torta rustica della befana Per preparare la torta rustica della befana, per prima cosa tritate finemente il salame Milano al coltello 1 . Versate la ricotta ben scolata in una ciotola, aggiungete il Parmigiano Reggiano DOP grattugiato 2 e l'uovo 3 . Insaporite con sale e pepe 4 , mescolate e profumate con la noce moscata grattugiata 5 . Unite anche il salame tritato 6 . Mescolate ancora per ottenere un composto omogeneo 7 . Srotolate il primo rotolo di pasta sfoglia direttamente sulla leccarda, mantenendo la carta forno che l'avvolge 8 , quindi distribuite il ripieno 9 . Con l'aiuto di una spatola modellate il ripieno in modo da ottenere la sagoma di una calza, lasciando liberi i bordi 10 . Ricoprite con il secondo rotolo di pasta sfoglia 11 . Fate aderire bene i due strati di sfoglia intorno al ripieno, facendo fuoriuscire l'aria, quindi intagliate la pasta in corrispondenza dell'incavo tra il piede e il gambale della calza 12 . Ripiegate i lembi delle due sfoglie 13 e arrotolateli verso l'interno, lungo tutto il perimetro della calza, così da sigillare bene il ripieno 14 . Pressate i bordi con i rebbi di una forchetta 15 . Con un coltellino praticate delle leggere incisioni decorative sulla superficie, creando il risvolto della calza e un motivo a rombi 16 , poi bucherellate la sfoglia con una forchetta 17 . Spennellate tutta la superficie con il tuorlo sbattuto 18 . Decorate con i semi di sesamo (bianchi sul risvolto e neri su tutto il resto) 19 e cuocete in forno ventilato preriscaldato a 200° per circa 20 minuti, fino a doratura 20 . Sfornate e lasciate intiepidire leggermente prima di servire la vostra torta rustica della befana 21 ! Conservazione La torta rustica della befana si può conservare in frigorifero per un massimo di 2 giorni, in un contenitore ermetico. Si consiglia di scaldarla in forno prima di servirla, per restituire friabilità alla pasta sfoglia. Consiglio Potete personalizzare il ripieno sostituendo il salame Milano con prosciutto cotto o speck. Per una versione vegetariana, invece, potete utilizzare degli spinaci precedentemente cotti e ben strizzati. In ogni caso, assicuratevi che la ricotta sia ben asciutta per evitare che la pasta sfoglia si inumidisca durante la cottura. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Sesamo Uovo Ricotta Parmigiano Reggiano Scopri tutto sugli ingredienti Presente in: Ricette sfiziose , Ricette al forno STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> ULTIME RICETTE Torta rustica della befana Insalata di lenticchie invernale Terrina di pesce delle feste SCOPRI Torta rustica ricotta e spinaci Torta della befana Torta rustica con verdure Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Una calza della Befana di pasta sfoglia",
+        "Sfoglia, ricotta, salame Milano, parmigiano, uovo",
+        "Modella il ripieno a forma di calza",
+        "Cuoci in forno ventilato a 200° per 20 minuti",
+        "Sesamo bianco e nero: decora la superficie"
+      ],
+      "instagram_caption": "La Befana quest’anno porta una calza che si mangia 🧦✨\nPasta sfoglia croccante, ripieno cremoso di ricotta, salame Milano, parmigiano e uovo, modellato a forma di calza.\n\nIn forno ventilato a 200° per 20 minuti, poi una spolverata di sesamo bianco e nero per un tocco rustico e scenografico.\n\nProvala questo weekend e fammi sapere se è stata una vera dolce sorpresa! 👩‍🍳❤️",
+      "formats": {
+        "instagram": {
+          "caption": "La Befana quest’anno porta una calza che si mangia 🧦✨\nPasta sfoglia croccante, ripieno cremoso di ricotta, salame Milano, parmigiano e uovo, modellato a forma di calza.\n\nIn forno ventilato a 200° per 20 minuti, poi una spolverata di sesamo bianco e nero per un tocco rustico e scenografico.\n\nProvala questo weekend e fammi sapere se è stata una vera dolce sorpresa! 👩‍🍳❤️"
+        },
+        "tiktok": {
+          "script": [
+            "Stendo la sfoglia e taglio una calza",
+            "Metto ricotta, salame, parmigiano e uovo",
+            "Modello il ripieno a forma di calza",
+            "Cuocio in forno ventilato a 200 gradi per 20 minuti",
+            "Decoro con sesamo bianco e nero"
+          ]
+        },
+        "x": {
+          "thread": [
+            "La Befana quest'anno non porta carbone: porta una calza di pasta sfoglia ripiena. Una torta rustica che sa di festa e di cucina di casa. 🧦",
+            "Ti serve: pasta sfoglia, ricotta, salame Milano, parmigiano e un uovo. Pochi ingredienti, quelli che hai già in frigo. Il segreto è il ripieno: cremoso, saporito, mai banale.",
+            "Il gesto chiave: modella il ripieno a forma di calza sulla sfoglia. Non serve essere precisissimi, anzi: più è rustica, meglio è. Chiudi i bordi e via.",
+            "Forno ventilato a 200° per 20 minuti. La sfoglia deve diventare dorata e croccante, il ripieno caldo e compatto. Non aprirlo prima: resisti.",
+            "Trucco finale: sesamo bianco e nero sulla superficie, per un contrasto che fa già festa. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Stendo la sfoglia e taglio una calza",
+        "Metto ricotta, salame, parmigiano e uovo",
+        "Modello il ripieno a forma di calza",
+        "Cuocio in forno ventilato a 200 gradi per 20 minuti",
+        "Decoro con sesamo bianco e nero"
+      ],
+      "thread_text": [
+        "La Befana quest'anno non porta carbone: porta una calza di pasta sfoglia ripiena. Una torta rustica che sa di festa e di cucina di casa. 🧦",
+        "Ti serve: pasta sfoglia, ricotta, salame Milano, parmigiano e un uovo. Pochi ingredienti, quelli che hai già in frigo. Il segreto è il ripieno: cremoso, saporito, mai banale.",
+        "Il gesto chiave: modella il ripieno a forma di calza sulla sfoglia. Non serve essere precisissimi, anzi: più è rustica, meglio è. Chiudi i bordi e via.",
+        "Forno ventilato a 200° per 20 minuti. La sfoglia deve diventare dorata e croccante, il ripieno caldo e compatto. Non aprirlo prima: resisti.",
+        "Trucco finale: sesamo bianco e nero sulla superficie, per un contrasto che fa già festa. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Torta rustica della Befana",
+          "description": "Una calza salata di sfoglia croccante e ripieno morbido, perfetta per la festa della Befana.",
+          "visual_hint": "Calza salata dorata su tavolo",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory puff pastry stocking"
+        },
+        {
+          "hook": "Ricotta, salame e parmigiano",
+          "description": "Il ripieno cremoso unisce ricotta fresca, salame Milano e parmigiano per un sapore ricco e avvolgente.",
+          "visual_hint": "Ciotola con ripieno cremoso",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory ricotta filling",
+          "image": "https://images.pexels.com/photos/27305276/pexels-photo-27305276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Modella il ripieno a calza",
+          "description": "Dai forma al ripieno seguendo il contorno di una calza, per un effetto scenografico e festoso.",
+          "visual_hint": "Mani modellano ripieno a calza",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory stocking shape",
+          "image": "https://images.pexels.com/photos/6061886/pexels-photo-6061886.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Forno ventilato 200° per 20 minuti",
+          "description": "Inforna finché la sfoglia diventa dorata e croccante, con il ripieno caldo e ben compatto.",
+          "visual_hint": "Calza salata in forno",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory tart baking",
+          "image": "https://images.pexels.com/photos/27098499/pexels-photo-27098499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Sesamo bianco e nero",
+          "description": "Decora la superficie con sesamo bianco e nero per un tocco finale croccante e elegante.",
+          "visual_hint": "Sesamo su calza dorata",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory sesame pastry",
+          "image": "https://images.pexels.com/photos/19499046/pexels-photo-19499046.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "generic",
+      "signature_ingredients": [
+        "pasta sfoglia",
+        "ricotta",
+        "salame Milano"
+      ],
+      "image": "https://www.giallozafferano.it/images/370-37009/Torta-rustica-della-befana_1200x800_wm.jpg",
+      "savedAt": "2026-12-21T20:46:25.868Z",
+      "sourceId": "50f6853e807ca50b45f7841a36326e77"
+    },
     {
       "schema_version": 2,
       "agent": "food",
