@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "nilay-patel-answers-your-questions-about-bill-gate",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "pubDate": "2026-12-21T15:00:00.000Z",
+    "slides": [
+      "Why Nilay Patel took your questions on Gates and Musk",
+      "He hosts Decoder, covering tech's biggest power struggles",
+      "His answer on Musk's AI rhetoric surprised listeners",
+      "You can apply his framing to judge today's AI claims",
+      "Ask one sharper question next time a founder promises change"
+    ],
+    "thread_text": [
+      "1. Why this answer stunned listeners\n\nWhen Decoder's host answered a question about Gates and Musk, he drew a hard line between what a founder says AI will do and what it actually does. The framing went viral for a reason.",
+      "2. Who really holds the power\n\nNilay Patel built Decoder around a simple premise: every AI product decision is a power decision. Who gets to ship, who gets to block, and who gets to set the terms.",
+      "3. The rhetoric vs. the record\n\nMusk's public comments on AI don't match the choices his companies actually made, Patel argued. Listen closely and you'll hear the gap — the claims that sound bold but don't survive a timeline.",
+      "4. A test for every AI pitch\n\nTrack the claim, the timeline, and the decision-maker. If a founder's promise can't be placed against those three, it's a vibe, not a strategy — and Patel's framing makes it obvious.",
+      "5. One question for next time\n\nWhen a founder says \"this changes everything,\" ask what they'd have to give up if they were wrong. If there's no answer, you already have your answer."
+    ],
+    "video_script": [
+      "Nilay Patel answered a question about Gates and Musk.",
+      "His reply made listeners stop and listen again.",
+      "Decode the claim, the timeline, and who decides.",
+      "Apply that test to today's AI promises.",
+      "Ask one sharper question when a founder promises change."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Why this answer stunned listeners\n\nWhen Decoder's host answered a question about Gates and Musk, he drew a hard line between what a founder says AI will do and what it actually does. The framing went viral for a reason.",
+          "2. Who really holds the power\n\nNilay Patel built Decoder around a simple premise: every AI product decision is a power decision. Who gets to ship, who gets to block, and who gets to set the terms.",
+          "3. The rhetoric vs. the record\n\nMusk's public comments on AI don't match the choices his companies actually made, Patel argued. Listen closely and you'll hear the gap — the claims that sound bold but don't survive a timeline.",
+          "4. A test for every AI pitch\n\nTrack the claim, the timeline, and the decision-maker. If a founder's promise can't be placed against those three, it's a vibe, not a strategy — and Patel's framing makes it obvious.",
+          "5. One question for next time\n\nWhen a founder says \"this changes everything,\" ask what they'd have to give up if they were wrong. If there's no answer, you already have your answer."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Nilay Patel answered a question about Gates and Musk.",
+          "His reply made listeners stop and listen again.",
+          "Decode the claim, the timeline, and who decides.",
+          "Apply that test to today's AI promises.",
+          "Ask one sharper question when a founder promises change."
+        ]
+      },
+      "instagram": {
+        "caption": "A tech podcast host just drew a hard line between what founders say AI will do and what it actually does — and listeners weren't expecting it.\n\nNilay Patel, who hosts Decoder, took questions on Bill Gates and Elon Musk and argued Musk's public AI comments don't match his companies' actual choices. ⚡\n\nHis test: track the claim, the timeline, and the decision-maker. If a promise can't be placed against those three, it's a vibe, not a strategy. 🧭\n\nThe next time a founder promises you something, you'll have a way to check if it's real before you believe it.\n\nWhen someone says \"this changes everything,\" what would they have to give up if they were wrong? 🤔"
+      }
+    },
+    "instagram_caption": "A tech podcast host just drew a hard line between what founders say AI will do and what it actually does — and listeners weren't expecting it.\n\nNilay Patel, who hosts Decoder, took questions on Bill Gates and Elon Musk and argued Musk's public AI comments don't match his companies' actual choices. ⚡\n\nHis test: track the claim, the timeline, and the decision-maker. If a promise can't be placed against those three, it's a vibe, not a strategy. 🧭\n\nThe next time a founder promises you something, you'll have a way to check if it's real before you believe it.\n\nWhen someone says \"this changes everything,\" what would they have to give up if they were wrong? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Why did Musk's AI answer stun listeners?",
+        "description": "Patel drew a hard line between what founders say AI will do and what it actually does.",
+        "visual_hint": "Bold quote over dark studio backdrop",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "podcast microphone studio"
+      },
+      {
+        "hook": "Who really holds the power?",
+        "description": "Patel built Decoder on one premise: every AI product decision is a power decision about who ships, blocks, and sets terms.",
+        "visual_hint": "Split image of tech executive and server rack",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server room",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The rhetoric doesn't match the record",
+        "description": "Musk's public AI comments clash with his companies' actual choices. Listen closely and the gap between bold claims and timelines becomes audible.",
+        "visual_hint": "Timeline overlay with claim vs. decision gap",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "Elon Musk",
+        "image": "https://images.pexels.com/photos/34774343/pexels-photo-34774343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "A test for every AI pitch",
+        "description": "Track the claim, the timeline, and the decision-maker. Without all three, it's a vibe, not a strategy — Patel's framing makes it obvious.",
+        "visual_hint": "Hand holding phone with three-check framework",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "stock market chart",
+        "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before your next founder pitch",
+        "description": "Next time a founder says 'this changes everything,' ask what they'd give up if wrong. Comment your sharpest question.",
+        "visual_hint": "Bold CTA card with comment prompt",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "people walking street",
+        "image": "https://images.pexels.com/photos/18302592/pexels-photo-18302592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-22T02:57:22.401Z",
+    "sourceId": "c6eb2fab1df4cc674874f127dea8a050"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "anthropic-debuts-new-models-with-controversial-res",
     "prompt_version": "1.0.0",
     "status": "published",

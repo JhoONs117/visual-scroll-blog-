@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "nilay-patel-answers-your-questions-about-bill-gate",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "pubDate": "2026-12-21T15:00:00.000Z",
+      "slides": [
+        "Why Nilay Patel took your questions on Gates and Musk",
+        "He hosts Decoder, covering tech's biggest power struggles",
+        "His answer on Musk's AI rhetoric surprised listeners",
+        "You can apply his framing to judge today's AI claims",
+        "Ask one sharper question next time a founder promises change"
+      ],
+      "thread_text": [
+        "1. Why this answer stunned listeners\n\nWhen Decoder's host answered a question about Gates and Musk, he drew a hard line between what a founder says AI will do and what it actually does. The framing went viral for a reason.",
+        "2. Who really holds the power\n\nNilay Patel built Decoder around a simple premise: every AI product decision is a power decision. Who gets to ship, who gets to block, and who gets to set the terms.",
+        "3. The rhetoric vs. the record\n\nMusk's public comments on AI don't match the choices his companies actually made, Patel argued. Listen closely and you'll hear the gap — the claims that sound bold but don't survive a timeline.",
+        "4. A test for every AI pitch\n\nTrack the claim, the timeline, and the decision-maker. If a founder's promise can't be placed against those three, it's a vibe, not a strategy — and Patel's framing makes it obvious.",
+        "5. One question for next time\n\nWhen a founder says \"this changes everything,\" ask what they'd have to give up if they were wrong. If there's no answer, you already have your answer."
+      ],
+      "video_script": [
+        "Nilay Patel answered a question about Gates and Musk.",
+        "His reply made listeners stop and listen again.",
+        "Decode the claim, the timeline, and who decides.",
+        "Apply that test to today's AI promises.",
+        "Ask one sharper question when a founder promises change."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Why this answer stunned listeners\n\nWhen Decoder's host answered a question about Gates and Musk, he drew a hard line between what a founder says AI will do and what it actually does. The framing went viral for a reason.",
+            "2. Who really holds the power\n\nNilay Patel built Decoder around a simple premise: every AI product decision is a power decision. Who gets to ship, who gets to block, and who gets to set the terms.",
+            "3. The rhetoric vs. the record\n\nMusk's public comments on AI don't match the choices his companies actually made, Patel argued. Listen closely and you'll hear the gap — the claims that sound bold but don't survive a timeline.",
+            "4. A test for every AI pitch\n\nTrack the claim, the timeline, and the decision-maker. If a founder's promise can't be placed against those three, it's a vibe, not a strategy — and Patel's framing makes it obvious.",
+            "5. One question for next time\n\nWhen a founder says \"this changes everything,\" ask what they'd have to give up if they were wrong. If there's no answer, you already have your answer."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Nilay Patel answered a question about Gates and Musk.",
+            "His reply made listeners stop and listen again.",
+            "Decode the claim, the timeline, and who decides.",
+            "Apply that test to today's AI promises.",
+            "Ask one sharper question when a founder promises change."
+          ]
+        },
+        "instagram": {
+          "caption": "A tech podcast host just drew a hard line between what founders say AI will do and what it actually does — and listeners weren't expecting it.\n\nNilay Patel, who hosts Decoder, took questions on Bill Gates and Elon Musk and argued Musk's public AI comments don't match his companies' actual choices. ⚡\n\nHis test: track the claim, the timeline, and the decision-maker. If a promise can't be placed against those three, it's a vibe, not a strategy. 🧭\n\nThe next time a founder promises you something, you'll have a way to check if it's real before you believe it.\n\nWhen someone says \"this changes everything,\" what would they have to give up if they were wrong? 🤔"
+        }
+      },
+      "instagram_caption": "A tech podcast host just drew a hard line between what founders say AI will do and what it actually does — and listeners weren't expecting it.\n\nNilay Patel, who hosts Decoder, took questions on Bill Gates and Elon Musk and argued Musk's public AI comments don't match his companies' actual choices. ⚡\n\nHis test: track the claim, the timeline, and the decision-maker. If a promise can't be placed against those three, it's a vibe, not a strategy. 🧭\n\nThe next time a founder promises you something, you'll have a way to check if it's real before you believe it.\n\nWhen someone says \"this changes everything,\" what would they have to give up if they were wrong? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Why did Musk's AI answer stun listeners?",
+          "description": "Patel drew a hard line between what founders say AI will do and what it actually does.",
+          "visual_hint": "Bold quote over dark studio backdrop",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "podcast microphone studio"
+        },
+        {
+          "hook": "Who really holds the power?",
+          "description": "Patel built Decoder on one premise: every AI product decision is a power decision about who ships, blocks, and sets terms.",
+          "visual_hint": "Split image of tech executive and server rack",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "server room",
+          "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The rhetoric doesn't match the record",
+          "description": "Musk's public AI comments clash with his companies' actual choices. Listen closely and the gap between bold claims and timelines becomes audible.",
+          "visual_hint": "Timeline overlay with claim vs. decision gap",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "Elon Musk",
+          "image": "https://images.pexels.com/photos/34774343/pexels-photo-34774343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "A test for every AI pitch",
+          "description": "Track the claim, the timeline, and the decision-maker. Without all three, it's a vibe, not a strategy — Patel's framing makes it obvious.",
+          "visual_hint": "Hand holding phone with three-check framework",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "stock market chart",
+          "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this before your next founder pitch",
+          "description": "Next time a founder says 'this changes everything,' ask what they'd give up if wrong. Comment your sharpest question.",
+          "visual_hint": "Bold CTA card with comment prompt",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "people walking street",
+          "image": "https://images.pexels.com/photos/18302592/pexels-photo-18302592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-22T02:57:22.401Z",
+      "sourceId": "c6eb2fab1df4cc674874f127dea8a050"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "anthropic-debuts-new-models-with-controversial-res",
       "prompt_version": "1.0.0",
       "status": "published",
@@ -227772,6 +227876,117 @@ window.AGENTS = {
     }
   ],
   "food": [
+    {
+      "schema_version": 2,
+      "agent": "food",
+      "slug": "risotto-allo-zafferano-con-arancia-e-liquirizia",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Risotto allo zafferano con arancia e liquirizia",
+      "link": "https://ricette.giallozafferano.it/Risotto-allo-zafferano-con-arancia-e-liquirizia.html",
+      "pubDate": "Mon, 21 Dec 2026 10:56:00 +0100",
+      "content": "Risotto allo zafferano con arancia e liquirizia Le Ricette di GialloZafferano.it Ricette Tutte le ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Chiedi Accedi Home Ricette Antipasti Primi piatti Secondi piatti Dolci Lievitati Piatti unici Scopri anche Ultime ricette Benessere Ricette veloci Chef Enciclopedia ingredienti GialloZafferano Ristoranti GZ Daily Servizi Crea il tuo blog Shopping Magazine In edicola Collaborazioni Pasta con Rummo Salumi con Citterio Ricette con Pavesini Alici e sgombro con Rizzoli Frutta e verdura con MD Ricette con Philadelphia Zafferano 3 Cuochi Idee con Paneangeli Ricette con RossoGargano In cucina con Olio Coricelli Ricette con le patate Nestlé Il Latte Condensato Le pinse con Pinsami Frolle e sfoglie con Buitoni Ricette con il salmone Bimby: il tuo aiuto in cucina SempreFresco Pizza fatta in casa con Ariete Dolci cremosi con OraSì Ricette con bevande OraSì Ricette con creme OraSì Facebook Pinterest Instagram TikTok YouTube X Primi piatti Riso e Cereali Risotto allo zafferano con arancia e liquirizia /5 CONDIVIDI INVIA FOTO COMMENTA en de es fr nl br SALVA Seguici Preferiti 483,3 Calorie per porzione Energia Kcal 483,3 Carboidrati g 66,9 &nbsp;&nbsp;di cui zuccheri g 1,6 Proteine g 10,2 Grassi g 18,8 &nbsp;&nbsp;di cui saturi g 9 Fibre g 2,8 Colesterolo mg 35,4 Sodio mg 286,6 Dati forniti da Attenzione. I valori nutrizionali e i dati di apporto calorico sono forniti da Edamam a scopo meramente informativo, e rappresentano una stima basata sugli ingredienti e sul metodo di preparazione della ricetta. Il calcolo delle calorie è indicativo e non sostituisce in alcun modo il parere del proprio medico curante e/o di specialisti. I riferimenti relativi ai regimi alimentari specifici (es. senza glutine, vegetariano, vegano, senza lattosio) hanno valore indicativo: verifica sempre che gli ingredienti utilizzati siano effettivamente compatibili con le tue esigenze. In caso di dubbi, è consigliabile consultare uno specialista. Vegetariano Difficoltà: Facile Preparazione: 15 min Cottura: 22 min Dosi per: 4 persone Ascolta la ricetta Ascolta su Spreaker. Preferisci ascoltare il riassunto audio? Abbiamo scelto una voce realizzata con strumenti avanzati IA per rendere i nostri contenuti accessibili a tutti PRESENTAZIONE Il risotto allo zafferano con arancia e liquirizia è un primo piatto dai sapori insoliti e accattivanti, perfetto per sorprendere i vostri ospiti con un abbinamento che osa con gusto e stuzzica la curiosità. Al profumo dello zafferano si affianca la nota agrumata dell’arancia, di cui utilizzerete sia il succo sia la scorza, mentre la sferzata aromatica conferita dalla liquirizia aggiunge un tocco deciso a ogni assaggio. La mantecatura con burro e Parmigiano completa questo risotto cremoso , creando una base avvolgente che accoglie ed esalta i diversi aromi. Portatelo in tavola per una cena speciale o un pranzo in compagnia: se cercate un risotto diverso dal solito, questa ricetta saprà conquistarvi fin dalla prima forchettata. Ecco altre varianti sfiziose del risotto allo zafferano : Risotto allo zafferano e pancetta Risotto allo zafferano con taleggio e pancetta Risotto salsiccia e zafferano Risotto zafferano e funghi Saffron Risotto with Orange and Licorice Scopri anche Risotto giallo all'arancia Risotto allo zafferano e pancetta Risotto all'arancia Sfoglia tutte INGREDIENTI 483,3 Calorie per porzione Riso Carnaroli 320 g Zafferano (2 bustine da 0,15 g) 0,3 g Scorza d'arancia 1 Succo d'arancia 20 g Liquirizia in polvere 0,2 g Scalogno 50 g Olio extravergine d'oliva 20 g Parmigiano Reggiano DOP 50 g Brodo vegetale 1 l Burro 50 g Sale fino q.b. AGGIUNGI ALLA LISTA DELLA SPESA Preparazione Come preparare il Risotto allo zafferano con arancia e liquirizia Per preparare il risotto allo zafferano con arancia e liquirizia, iniziate tritando finemente lo scalogno 1 . Trasferitelo in una casseruola con l’olio di oliva 2 e lasciatelo stufare a fuoco dolce per circa 5 minuti. Unite il riso 3 e fatelo tostare per 2-3 minuti, mescolando. Bagnate con un mestolo di brodo caldo 4 e proseguite la cottura aggiungendo altro brodo poco per volta, man mano che viene assorbito: occorreranno circa 15 minuti. Regolate di sale 5 . Nel frattempo grattugiate la scorza dell’arancia, evitando la parte bianca, e tenetela da parte 6 . Spremete l’arancia per ricavarne il succo 7 . Quando mancano circa 5 minuti al termine della cottura del riso, versate lo zafferano in una ciotolina con poca acqua tiepida 8 e mescolate per scioglierlo completamente 9 . Aggiungete al risotto lo zafferano sciolto 10 , poi versate 20 g di succo d’arancia 11 . Mescolate bene per amalgamare gli ingredienti 12 e portate a termine la cottura, unendo ancora poco brodo caldo se necessario. Spegnete il fuoco e aggiungete il formaggio grattugiato 13 , il burro freddo a pezzetti 14 e la scorza d’arancia grattugiata 15 . Mantecate fuori dal fuoco, mescolando fino a ottenere un risotto cremoso e ben amalgamato 16 . Distribuitelo nei piatti e completate ogni porzione con una spolverata di liquirizia in polvere 17 . Servite il vostro risotto allo zafferano con arancia e liquirizia ben caldo 18 . Conservazione Si consiglia di consumare subito il risotto allo zafferano con arancia e liquirizia. Consiglio Dosate la liquirizia con attenzione e distribuitela in modo uniforme sui piatti: il suo aroma intenso deve accompagnare lo zafferano e l’arancia senza coprirli. Iscriviti al canale WhatsApp e attiva le notifiche Scopri di più sugli ingredienti Zafferano Olio di oliva Burro Liquirizia Scalogno Parmigiano Reggiano Scopri tutto sugli ingredienti STAMPA /5 CONDIVIDI INVIA FOTO COMMENTA Seguici Preferiti SALVA Hai domande? Vuoi un consiglio sulla ricetta? Scrivi a GialloZafferano. --> RICETTE CORRELATE Risotto giallo all'arancia 3.0 Risotto allo zafferano e pancetta 8 4.8 Risotto all'arancia 160 4.4 Risotto allo zafferano con taleggio e pancetta 1 5.0 Risotto salsiccia e zafferano 5 4.5 Risotto ai porcini e zafferano 66 4.3 Benessere Risotto alla birra, zafferano e Grana Padano 4 4.6 Torta all'arancia 334 4.2 ULTIME RICETTE Torta rustica della befana 5.0 Benessere Insalata di lenticchie invernale 5.0 Terrina di pesce delle feste 5.0 SCOPRI Risotto all arancia Risotto zucchine e zafferano Risotto alla liquirizia Scarica l'App Iscriviti alla Newsletter Iscriviti GialloZafferano Seguici Facebook Instagram TikTok Youtube Info Chi siamo Accedi Registrati Gruppo Mondadori Scopri Crea un blog In edicola Shopping Ultime ricette &copy; 2026 Mondadori Digital S.p.A. P.IVA 14371170961 Condizioni d'uso Informativa Privacy Privacy Policy Cookie Policy Opzioni cookie Disclaimer Codice Etico Gruppo Mondadori Le Ricette di GialloZafferano.it Ricette correlate Primi piatti Risotto giallo all'arancia 3.0 Il risotto giallo all'arancia è una profumata variante del tipico piatto milanese, altrettanto cremosa e saporita. Ecco la ricetta per&hellip; Vai alla ricetta Primi piatti Risotto allo zafferano e pancetta 8 4.8 Il risotto allo zafferano e pancetta è una variante del classico risotto giallo con un tocco di sapore in più! Scoprite qui dosi, ricetta e consigli. Vai alla ricetta Primi piatti Risotto all'arancia 160 4.4 Il risotto all'arancia è un primo piatto semplice, fresco e delicato, adatto per una cenetta romantica e perfetto per i vegetariani. Vai alla ricetta Primi piatti Risotto allo zafferano con taleggio e pancetta 1 5.0 Il risotto allo zafferano con taleggio e pancetta è un primo piatto saporito e super cremoso grazie alla mantecatura con il formaggio! Qui la ricetta. Vai alla ricetta Primi piatti Risotto salsiccia e zafferano 5 4.5 Il risotto salsiccia e zafferano è un primo piatto irresistibile, super cremoso e saporito. Scopri questa facile ricetta per prepararlo a casa! Vai alla ricetta Newsletter Annulla Email Ho letto e compreso la Privacy Policy Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. Conferma Accedi gratis a servizi e contenuti esclusivi Salva le tue ricette preferite Compila la tua lista della spesa Commenta e ottieni il nostro aiuto Condividi le tue abilità Accedi a Scuola e Corsi di cucina Sfoglia le riviste GialloZafferano Ricevi la Newsletter settimanale Registrati o accedi per creare i tuoi ricettari personalizzati. per pubblicare le foto delle tue ricette. per compilare la tua lista della spesa. per inviare alla redazione i tuoi commenti. Altri vantaggi Continua con Google Continua con Facebook Continua con Apple Oppure Continua Continua Bentornato! Stai accedendo come La tua email Modifica Inserisci password Password dimenticata? Accedi Reimposta la password Ti invieremo un'email per reimpostare la tua password. Inserisci la tua email Invia la richiesta Torna ad accedi Ti abbiamo inviato l’email Controlla la tua posta in arrivo, se non la vedi prova in posta indesiderata (Spam) o in “Promozioni”. Chiudi Aggiornamento Termini e Condizioni Gentile Utente, le nostre Condizioni e Termini d'Uso del sito sono state modificate. Le nuove Condizioni e Termini d'Uso sono entrate in vigore dal 6 Giugno 2022. Ti preghiamo di prenderne visione a questo link ed accettarle per potere proseguire con l'utilizzo del sito e ad usufruire dei servizi offerti. Informativa* Dichiaro di aver preso visione delle Condizioni e Termini d'Uso del sito Prosegui Attiva la Newsletter I migliori contenuti di GialloZafferano direttamente nella tua Email. Acconsento all’utilizzo di pixel di tracciamento nella newsletter, per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne. No grazie Attiva Nuova Chiedi alla nostra assistente virtuale basata sull'AI Servizio di Mondadori Digital S.p.A su modello IA di ChatGPT. Versione BETA soggetta a possibili imprecisioni o interruzioni. Aggiornamento Informativa privacy Mondadori Digital S.p.A. ha aggiornato l' Informativa Privacy . Ti invitiamo a consultarla. Ricevi questo avviso perché hai acconsentito alla ricezione di comunicazioni commerciali e promozionali. Per continuare a ricevere comunicazioni commerciali e promozionali clicca qui . Puoi gestire i tuoi dati in qualsiasi momento scrivendo ai contatti indicati nell'Informativa Privacy o accedendo alla sezione del tuo account. Restiamo in contatto? Voglio ricevere nuove ricette, aggiornamenti e promozioni da Mondadori Digital S.p.A. - finalità di marketing diretto Leggi di più Consapevole che il consenso è libero e revocabile in ogni momento, acconsento a ricevere comunicazioni tramite e-mail di natura informativa e/o promozionale in merito a prodotti e servizi di Mondadori Digital S.p.A. e all’utilizzo di pixel di tracciamento nelle suddette comunicazioni per finalità di rilevazione del tasso di apertura individuale, del livello di interazione, e per finalità di ottimizzazione delle campagne Si No Prosegui",
+      "slides": [
+        "Risotto cremoso zafferano arancia liquirizia",
+        "Riso, zafferano, arancia, liquirizia, Parmigiano",
+        "Tosta il riso e sfuma con brodo caldo",
+        "Manteca con burro, Parmigiano e scorza d'arancia",
+        "Liquirizia in polvere uniforme su ogni piatto"
+      ],
+      "instagram_caption": "Zafferano, arancia e liquirizia: il risotto che non ti aspetti ✨\nHo tostato il riso e l'ho sfumato con brodo caldo, poi mantecato con burro, Parmigiano e una grattata di scorza d'arancia.\nIl tocco finale? Liquirizia in polvere distribuita uniforme su ogni piatto, per un contrasto dolce-amaro che sorprende al primo assaggio 🍊\nCremoso, profumato, elegante: perfetto per una cena speciale.\nSalva la ricetta e provala questo weekend 🌿",
+      "formats": {
+        "instagram": {
+          "caption": "Zafferano, arancia e liquirizia: il risotto che non ti aspetti ✨\nHo tostato il riso e l'ho sfumato con brodo caldo, poi mantecato con burro, Parmigiano e una grattata di scorza d'arancia.\nIl tocco finale? Liquirizia in polvere distribuita uniforme su ogni piatto, per un contrasto dolce-amaro che sorprende al primo assaggio 🍊\nCremoso, profumato, elegante: perfetto per una cena speciale.\nSalva la ricetta e provala questo weekend 🌿"
+        },
+        "tiktok": {
+          "script": [
+            "Risotto cremoso zafferano arancia liquirizia, che bomba!",
+            "Prendo riso, zafferano, arancia, liquirizia e Parmigiano.",
+            "Tosto il riso e sfumo con brodo caldo.",
+            "Manteco con burro, Parmigiano e scorza d'arancia.",
+            "Liquirizia in polvere uniforme su ogni piatto."
+          ]
+        },
+        "x": {
+          "thread": [
+            "Lo zafferano non è mai stato così audace: risotto cremoso con arancia e liquirizia. Un contrasto che ti spiazza al primo cucchiaio e ti conquista al secondo. Ecco come si fa. 👇",
+            "Ti servono: riso Carnaroli, zafferano in pistilli, arancia (scorza e succo), liquirizia in polvere, Parmigiano. Pochi ingredienti, ma ognuno deve fare la sua parte. Niente scorciatoie.",
+            "Tosta il riso a secco finché scricchiola, poi sfuma con brodo caldo poco alla volta. Lo zafferano va aggiunto a metà cottura: il riso lo assorbe e diventa oro. Mantieni sempre umido.",
+            "Fuori dal fuoco, manteca con burro freddo, Parmigiano e una generosa scorza d'arancia. Frusta energicamente: l'onda deve farsi vedere. È lì che nasce la cremosità.",
+            "Impiatta e completa con liquirizia in polvere uniforme su ogni piatto: appena un velo, per un finale amaro che esalta l'arancia. Provala e dimmi com'è andata 👇"
+          ]
+        }
+      },
+      "video_script": [
+        "Risotto cremoso zafferano arancia liquirizia, che bomba!",
+        "Prendo riso, zafferano, arancia, liquirizia e Parmigiano.",
+        "Tosto il riso e sfumo con brodo caldo.",
+        "Manteco con burro, Parmigiano e scorza d'arancia.",
+        "Liquirizia in polvere uniforme su ogni piatto."
+      ],
+      "thread_text": [
+        "Lo zafferano non è mai stato così audace: risotto cremoso con arancia e liquirizia. Un contrasto che ti spiazza al primo cucchiaio e ti conquista al secondo. Ecco come si fa. 👇",
+        "Ti servono: riso Carnaroli, zafferano in pistilli, arancia (scorza e succo), liquirizia in polvere, Parmigiano. Pochi ingredienti, ma ognuno deve fare la sua parte. Niente scorciatoie.",
+        "Tosta il riso a secco finché scricchiola, poi sfuma con brodo caldo poco alla volta. Lo zafferano va aggiunto a metà cottura: il riso lo assorbe e diventa oro. Mantieni sempre umido.",
+        "Fuori dal fuoco, manteca con burro freddo, Parmigiano e una generosa scorza d'arancia. Frusta energicamente: l'onda deve farsi vedere. È lì che nasce la cremosità.",
+        "Impiatta e completa con liquirizia in polvere uniforme su ogni piatto: appena un velo, per un finale amaro che esalta l'arancia. Provala e dimmi com'è andata 👇"
+      ],
+      "carousel_slides": [
+        {
+          "hook": "Risotto zafferano arancia liquirizia cremoso",
+          "description": "Un risotto cremoso e profumato, con note agrumate e un finale di liquirizia.",
+          "visual_hint": "risotto giallo in piatto",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "savory saffron risotto"
+        },
+        {
+          "hook": "Zafferano arancia liquirizia ingredienti essenziali",
+          "description": "Riso, zafferano, arancia e liquirizia: pochi ingredienti per un equilibrio perfetto.",
+          "visual_hint": "ingredienti disposti sul piano",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "savory saffron ingredients",
+          "image": "https://images.pexels.com/photos/4198431/pexels-photo-4198431.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Tosta il riso e sfuma con brodo",
+          "description": "La tostatura e la sfumatura con brodo caldo sono il segreto della cremosità.",
+          "visual_hint": "riso tostato in padella",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "savory risotto cooking",
+          "image": "https://images.pexels.com/photos/7883782/pexels-photo-7883782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Manteca con burro Parmigiano scorza arancia",
+          "description": "Mantecatura finale con burro, Parmigiano e scorza d'arancia per un risotto morbido.",
+          "visual_hint": "mantecatura risotto con burro",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "savory risotto mantecatura",
+          "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Liquirizia in polvere su ogni piatto",
+          "description": "Spolvera la liquirizia in polvere in modo uniforme e servi subito.",
+          "visual_hint": "liquirizia spolverata sul risotto",
+          "layout_type": "cta-final",
+          "icon": "check",
+          "image_query": "savory licorice risotto",
+          "image": "https://images.pexels.com/photos/24289215/pexels-photo-24289215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "dish_type": "generic",
+      "signature_ingredients": [
+        "zafferano",
+        "arancia",
+        "liquirizia"
+      ],
+      "image": "https://www.giallozafferano.it/images/368-36840/Risotto-allo-zafferano-con-arancia-e-liquirizia_1200x800_wm.jpg",
+      "savedAt": "2026-12-22T03:06:11.221Z",
+      "sourceId": "38c5b494f81f2dd9518c294587d5a599"
+    },
     {
       "schema_version": 2,
       "agent": "food",
