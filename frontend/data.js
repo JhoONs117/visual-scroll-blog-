@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "instinct-is-the-first-ai-agent-given-access-to-ama",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "slides": [
+      "What if instinct could access Amazon listings directly?",
+      "It reads live product data inside your account",
+      "But no agent has been allowed to alter prices",
+      "Instinct can draft listing edits you approve manually",
+      "Audit what instinct sees before it proposes anything"
+    ],
+    "thread_text": [
+      "1. Nobody Let It Touch Prices\n\nInstinct reads live product data straight from your Amazon account — listings, stock, margins. It sees everything your team sees.",
+      "2. Read-Only For A Reason\n\nFor years every agent has been locked out of editing listings. One wrong price change can wipe out margin before you notice.",
+      "3. When Drafts Replace Edits\n\nInstinct now proposes listing edits based on what it reads. Every change waits for a human click before it goes live.",
+      "4. Who Sees What It Sees\n\nYour team can audit exactly what Instinct reads before it proposes anything. No hidden data sources, no black box.",
+      "5. Would You Approve This?\n\nTake one listing and ask: would I approve an edit the AI drafts from my live data? If the answer is no, your access setup needs a look this week."
+    ],
+    "video_script": [
+      "What if instinct read your Amazon data directly?",
+      "It sees live listings, stock, and margins in your account.",
+      "But no agent has ever been allowed to change prices.",
+      "Instinct drafts edits. You approve them manually, one click.",
+      "Audit what it sees before it proposes anything."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Nobody Let It Touch Prices\n\nInstinct reads live product data straight from your Amazon account — listings, stock, margins. It sees everything your team sees.",
+          "2. Read-Only For A Reason\n\nFor years every agent has been locked out of editing listings. One wrong price change can wipe out margin before you notice.",
+          "3. When Drafts Replace Edits\n\nInstinct now proposes listing edits based on what it reads. Every change waits for a human click before it goes live.",
+          "4. Who Sees What It Sees\n\nYour team can audit exactly what Instinct reads before it proposes anything. No hidden data sources, no black box.",
+          "5. Would You Approve This?\n\nTake one listing and ask: would I approve an edit the AI drafts from my live data? If the answer is no, your access setup needs a look this week."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "What if instinct read your Amazon data directly?",
+          "It sees live listings, stock, and margins in your account.",
+          "But no agent has ever been allowed to change prices.",
+          "Instinct drafts edits. You approve them manually, one click.",
+          "Audit what it sees before it proposes anything."
+        ]
+      },
+      "instagram": {
+        "caption": "An AI agent can now read your Amazon listings — stock, margins, prices — straight from your seller account. 👀\n\nInstinct is the first agent given access to live listing data. It can't change any price: every edit it drafts waits for a human to approve it.\n\nYour team can also audit exactly what it reads before it proposes anything.\n\nIf you sell on Amazon, your next listing edit may start as an AI draft sitting in your approval queue.\n\nWould you approve an edit drafted from your own live data? ✅"
+      }
+    },
+    "instagram_caption": "An AI agent can now read your Amazon listings — stock, margins, prices — straight from your seller account. 👀\n\nInstinct is the first agent given access to live listing data. It can't change any price: every edit it drafts waits for a human to approve it.\n\nYour team can also audit exactly what it reads before it proposes anything.\n\nIf you sell on Amazon, your next listing edit may start as an AI draft sitting in your approval queue.\n\nWould you approve an edit drafted from your own live data? ✅",
+    "carousel_slides": [
+      {
+        "hook": "What if AI could touch your prices?",
+        "description": "No AI agent has been allowed to alter Amazon prices—one wrong change can wipe out margin before you notice.",
+        "visual_hint": "Glowing price tag over Amazon dashboard",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "price tag closeup"
+      },
+      {
+        "hook": "Instinct reads your live Amazon data",
+        "description": "It pulls listings, stock, and margins directly from your account—seeing exactly what your team sees, in real time.",
+        "visual_hint": "Live data dashboard with metrics",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "server room data",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Read-only until humans approve",
+        "description": "Every listing edit Instinct drafts waits for a manual click before going live—no autonomous price changes, ever.",
+        "visual_hint": "Lock icon over listing edit screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "digital lock screen",
+        "image": "https://images.pexels.com/photos/11857283/pexels-photo-11857283.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit what Instinct sees first",
+        "description": "Your team can inspect every data source Instinct reads before it proposes anything—no black box, no hidden inputs.",
+        "visual_hint": "Magnifying glass over audit log",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "audit document review",
+        "image": "https://images.pexels.com/photos/6929022/pexels-photo-6929022.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before your next price edit",
+        "description": "Take one listing and ask: would I approve an AI edit from my live data? Check your access setup this week.",
+        "visual_hint": "Checklist with approval button highlighted",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "checklist approval document",
+        "image": "https://images.pexels.com/photos/8470801/pexels-photo-8470801.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-22T10:55:34.783Z",
+    "sourceId": "95d29348536142cdae72dfd032139341"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "nilay-patel-answers-your-questions-about-bill-gate",
     "prompt_version": "1.0.0",
     "status": "published",
