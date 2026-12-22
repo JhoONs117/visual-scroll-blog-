@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "google-admits-ai-search-is-making-far-fewer-people",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "pubDate": "2026-12-22T13:27:18.000Z",
+      "slides": [
+        "Google admits AI search is shrinking web traffic—what happens next?",
+        "Its AI answers now satisfy queries without any click.",
+        "Yet Google still earns ad revenue from those answers.",
+        "Publishers must now build audiences beyond search entirely.",
+        "Ask yourself: where does your business rank without Google?"
+      ],
+      "thread_text": [
+        "1. Google Just Admitted It\n\nAI search answers now satisfy queries with zero clicks. Google keeps the ad revenue from those answers. Publishers keep the traffic loss.",
+        "2. The Click Economy Is Ending\n\nFor two decades, ranking meant traffic. Now the answer appears before anyone reaches your site, and the visit never happens.",
+        "3. You Pay Twice, Actually\n\nYour content feeds the AI that answers the question. Then that answer keeps the reader on Google's page, not yours.",
+        "4. Build Beyond Search\n\nEmail lists, communities, direct relationships. Publishers who own their audience no longer depend on a platform that keeps the answer.",
+        "5. Where Do You Rank Everywhere Else?\n\nOpen ChatGPT or Perplexity and ask about your business. If you are not there, that is your next project — this week."
+      ],
+      "video_script": [
+        "Google just admitted AI search is cutting web traffic.",
+        "The answer appears before anyone ever clicks your site.",
+        "Google still earns ad money from those answers.",
+        "Publishers must now build audiences beyond search entirely.",
+        "Ask yourself: where does your business rank without Google?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google Just Admitted It\n\nAI search answers now satisfy queries with zero clicks. Google keeps the ad revenue from those answers. Publishers keep the traffic loss.",
+            "2. The Click Economy Is Ending\n\nFor two decades, ranking meant traffic. Now the answer appears before anyone reaches your site, and the visit never happens.",
+            "3. You Pay Twice, Actually\n\nYour content feeds the AI that answers the question. Then that answer keeps the reader on Google's page, not yours.",
+            "4. Build Beyond Search\n\nEmail lists, communities, direct relationships. Publishers who own their audience no longer depend on a platform that keeps the answer.",
+            "5. Where Do You Rank Everywhere Else?\n\nOpen ChatGPT or Perplexity and ask about your business. If you are not there, that is your next project — this week."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google just admitted AI search is cutting web traffic.",
+            "The answer appears before anyone ever clicks your site.",
+            "Google still earns ad money from those answers.",
+            "Publishers must now build audiences beyond search entirely.",
+            "Ask yourself: where does your business rank without Google?"
+          ]
+        },
+        "instagram": {
+          "caption": "Fewer people are clicking through to websites, and Google just confirmed it.\n\nIts AI answers now satisfy the query before anyone reaches your page.\n\nGoogle still earns ad revenue from those answers, while publishers absorb the traffic loss.\n\nIf you create content, your search traffic is quietly shrinking and the visit may never happen.\n\nWhere would your business rank if Google stopped sending you clicks tomorrow? 👀"
+        }
+      },
+      "instagram_caption": "Fewer people are clicking through to websites, and Google just confirmed it.\n\nIts AI answers now satisfy the query before anyone reaches your page.\n\nGoogle still earns ad revenue from those answers, while publishers absorb the traffic loss.\n\nIf you create content, your search traffic is quietly shrinking and the visit may never happen.\n\nWhere would your business rank if Google stopped sending you clicks tomorrow? 👀",
+      "carousel_slides": [
+        {
+          "hook": "Google profits while your traffic disappears?",
+          "description": "AI search answers satisfy queries with zero clicks, yet Google still earns ad revenue from those answers. Publishers absorb the loss.",
+          "visual_hint": "Split screen: Google logo vs empty website",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "Google logo"
+        },
+        {
+          "hook": "The click economy is ending fast",
+          "description": "For two decades ranking meant traffic. Now the answer appears before anyone reaches your site, so the visit never happens.",
+          "visual_hint": "Fading cursor over search results",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "search engine results",
+          "image": "https://images.pexels.com/photos/18096281/pexels-photo-18096281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "You pay twice for AI answers",
+          "description": "Your content feeds the AI that answers the question, then that answer keeps the reader on Google's page instead of yours.",
+          "visual_hint": "Content feeding into AI chat bubble",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "AI chatbot screen",
+          "image": "https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Build beyond search now",
+          "description": "Email lists, communities, and direct relationships let publishers own their audience and stop depending on a platform that keeps the answer.",
+          "visual_hint": "Hand holding phone with email list",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "email inbox screen",
+          "image": "https://images.pexels.com/photos/3850252/pexels-photo-3850252.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this: where do you rank?",
+          "description": "Open ChatGPT or Perplexity and ask about your business. If you are not there, that is your next project this week.",
+          "visual_hint": "Person typing on laptop with ChatGPT",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "laptop ChatGPT screen",
+          "image": "https://images.pexels.com/photos/16037282/pexels-photo-16037282.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-22T18:32:33.154Z",
+      "sourceId": "3218bf9a8cc5835272f3139649fcf870"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "instinct-is-the-first-ai-agent-given-access-to-ama",
       "prompt_version": "1.0.0",
       "status": "published",
