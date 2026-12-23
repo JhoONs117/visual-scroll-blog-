@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "mathematicians-challenge-openai-to-show-its-receip",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "pubDate": "2026-12-22T19:43:10.000Z",
+    "slides": [
+      "Mathematicians to OpenAI: prove the math claims.",
+      "A challenge demands verifiable evidence, not announcements.",
+      "The benchmark scores may rest on unpublished data.",
+      "Researchers now audit AI math claims before citing them.",
+      "Before citing AI math, demand the receipts."
+    ],
+    "thread_text": [
+      "1. They Published AI Math Claims\n\nMathematicians and researchers are now pushing back: OpenAI's math results need proof, not press releases. The core issue: unpublished data backing the scores.",
+      "2. A Challenge for Verifiable Evidence\n\nThe demand is simple — show the receipts. Announcements aren't enough anymore when benchmark scores can't be independently checked against open data.",
+      "3. Benchmark Scores Rest on Hidden Data\n\nIf the underlying datasets aren't public, those impressive numbers can't be reproduced. That's a problem when research teams start citing these results in their own work.",
+      "4. Audits Are Becoming Standard Practice\n\nResearchers now verify AI math claims before citing them. The shift is quiet but real: published scores without transparent data are being flagged or ignored.",
+      "5. Demand the Receipts Before You Cite\n\nNext time you see an AI math benchmark, ask: where's the data? If you can't check it, don't cite it. Start with the next paper you read."
+    ],
+    "video_script": [
+      "Mathematicians are calling out OpenAI's math claims.",
+      "They want proof, not announcements, behind the scores.",
+      "Benchmark numbers may rest on unpublished data.",
+      "Researchers now audit AI math claims before citing them.",
+      "Before you cite AI math, demand the receipts."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. They Published AI Math Claims\n\nMathematicians and researchers are now pushing back: OpenAI's math results need proof, not press releases. The core issue: unpublished data backing the scores.",
+          "2. A Challenge for Verifiable Evidence\n\nThe demand is simple — show the receipts. Announcements aren't enough anymore when benchmark scores can't be independently checked against open data.",
+          "3. Benchmark Scores Rest on Hidden Data\n\nIf the underlying datasets aren't public, those impressive numbers can't be reproduced. That's a problem when research teams start citing these results in their own work.",
+          "4. Audits Are Becoming Standard Practice\n\nResearchers now verify AI math claims before citing them. The shift is quiet but real: published scores without transparent data are being flagged or ignored.",
+          "5. Demand the Receipts Before You Cite\n\nNext time you see an AI math benchmark, ask: where's the data? If you can't check it, don't cite it. Start with the next paper you read."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Mathematicians are calling out OpenAI's math claims.",
+          "They want proof, not announcements, behind the scores.",
+          "Benchmark numbers may rest on unpublished data.",
+          "Researchers now audit AI math claims before citing them.",
+          "Before you cite AI math, demand the receipts."
+        ]
+      },
+      "instagram": {
+        "caption": "If you cite an AI math benchmark, you might be citing numbers nobody outside the company can check. 📊\n\nMathematicians are formally challenging OpenAI to prove its math claims with verifiable evidence, not announcements. The benchmark scores may rest on unpublished data that independent researchers can't reproduce.\n\nThis matters because those scores are already circulating in papers and research work.\n\nIf you publish or cite research, audit AI math claims before they go into your work — starting with the next paper you read. 🔍\n\nBefore you cite the next benchmark, ask: where's the data, and can you actually check it? 🧮"
+      }
+    },
+    "instagram_caption": "If you cite an AI math benchmark, you might be citing numbers nobody outside the company can check. 📊\n\nMathematicians are formally challenging OpenAI to prove its math claims with verifiable evidence, not announcements. The benchmark scores may rest on unpublished data that independent researchers can't reproduce.\n\nThis matters because those scores are already circulating in papers and research work.\n\nIf you publish or cite research, audit AI math claims before they go into your work — starting with the next paper you read. 🔍\n\nBefore you cite the next benchmark, ask: where's the data, and can you actually check it? 🧮",
+    "carousel_slides": [
+      {
+        "hook": "Can you prove those math scores?",
+        "description": "OpenAI's math benchmarks may rely on unpublished data, so researchers cannot independently verify the impressive numbers.",
+        "visual_hint": "Glowing math equations on dark screen",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "mathematics equations blackboard"
+      },
+      {
+        "hook": "Show the receipts, not press releases",
+        "description": "Mathematicians now demand verifiable evidence for AI math claims, because announcements alone can't be checked against open data.",
+        "visual_hint": "Researcher holding printed data sheets",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "research documents desk",
+        "image": "https://images.pexels.com/photos/8036339/pexels-photo-8036339.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Hidden data means unreproducible scores",
+        "description": "If benchmark datasets stay private, those headline numbers can't be reproduced, undermining trust when teams cite them.",
+        "visual_hint": "Locked server rack with blinking lights",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "server room racks",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audits are becoming standard practice",
+        "description": "Researchers now verify AI math claims before citing them, flagging or ignoring scores that lack transparent data.",
+        "visual_hint": "Hand checking figures on a laptop",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "laptop data analysis",
+        "image": "https://images.pexels.com/photos/7693254/pexels-photo-7693254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before you cite AI math",
+        "description": "Next time you see an AI math benchmark, ask where the data is—if you can't check it, don't cite it.",
+        "visual_hint": "Bookmark icon over research paper",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "academic paper stack",
+        "image": "https://images.pexels.com/photos/12561284/pexels-photo-12561284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-23T00:04:28.046Z",
+    "sourceId": "5dc85070648b3ab4be0eebf468593cd2"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "google-admits-ai-search-is-making-far-fewer-people",
     "prompt_version": "1.0.0",
     "status": "published",
