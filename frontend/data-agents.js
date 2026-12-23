@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "friend-s-ai-pendant-is-now-999-per-month",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "pubDate": "2026-12-23T14:03:21.000Z",
+      "slides": [
+        "Why does Friend's AI pendant cost $999 monthly?",
+        "The pendant listens and responds to your day",
+        "But almost none of the hardware cost is the reason",
+        "You would pay more than your phone bill for it",
+        "Ask: what would this actually replace in your day?"
+      ],
+      "thread_text": [
+        "1. $999 a month for this?\n\nFriend's AI pendant asks for more than your rent. The hardware isn't why – it's something far stranger.",
+        "2. Always listening, always responding\n\nThe pendant tracks your day's conversations, then talks back. A constant companion, recording everything you say.",
+        "3. The parts cost next to nothing\n\nA microphone and a battery, maybe $20 total. The real price tag is the AI running behind it, not what you wear.",
+        "4. Pricier than your phone bill\n\nYou already pay for a phone that does more. This pendant gives you one feature for ten times the cost of your data plan.",
+        "5. What would it actually replace?\n\nBefore you consider it, list one task in your day this would take over. If you can't name one, you already have your answer."
+      ],
+      "video_script": [
+        "One thousand dollars a month for a pendant?",
+        "It listens to your whole day and talks back.",
+        "But the hardware itself costs almost nothing.",
+        "You'd pay ten times your phone bill for this.",
+        "What would this actually replace in your day?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. $999 a month for this?\n\nFriend's AI pendant asks for more than your rent. The hardware isn't why – it's something far stranger.",
+            "2. Always listening, always responding\n\nThe pendant tracks your day's conversations, then talks back. A constant companion, recording everything you say.",
+            "3. The parts cost next to nothing\n\nA microphone and a battery, maybe $20 total. The real price tag is the AI running behind it, not what you wear.",
+            "4. Pricier than your phone bill\n\nYou already pay for a phone that does more. This pendant gives you one feature for ten times the cost of your data plan.",
+            "5. What would it actually replace?\n\nBefore you consider it, list one task in your day this would take over. If you can't name one, you already have your answer."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "One thousand dollars a month for a pendant?",
+            "It listens to your whole day and talks back.",
+            "But the hardware itself costs almost nothing.",
+            "You'd pay ten times your phone bill for this.",
+            "What would this actually replace in your day?"
+          ]
+        },
+        "instagram": {
+          "caption": "$999 a month for a pendant that listens to your day — more than your phone bill. 🎧\n\nFriend's AI pendant tracks your conversations and talks back, but the hardware is just a mic and a battery — maybe $20 of parts. The real cost is the AI running behind it. 💸\n\nYour phone already does more for a fraction of the price.\n\nIf you create or publish content, this is a reminder to check what you actually pay for before adding another subscription to your day.\n\nWhat's one task this pendant would replace for you? If you can't name one, you already have your answer. 🤔"
+        }
+      },
+      "instagram_caption": "$999 a month for a pendant that listens to your day — more than your phone bill. 🎧\n\nFriend's AI pendant tracks your conversations and talks back, but the hardware is just a mic and a battery — maybe $20 of parts. The real cost is the AI running behind it. 💸\n\nYour phone already does more for a fraction of the price.\n\nIf you create or publish content, this is a reminder to check what you actually pay for before adding another subscription to your day.\n\nWhat's one task this pendant would replace for you? If you can't name one, you already have your answer. 🤔",
+      "carousel_slides": [
+        {
+          "hook": "$999 a month. Is the hardware the reason?",
+          "description": "The costly part is likely the AI behind the pendant, not the device you wear.",
+          "visual_hint": "Broken pendant with price tag",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "electronics repair shop"
+        },
+        {
+          "hook": "It listens to your whole day",
+          "description": "This AI pendant records your conversations and responds in real time, keeping a constant companion.",
+          "visual_hint": "Pendant clipped to collar",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "microphone closeup",
+          "image": "https://images.pexels.com/photos/3962990/pexels-photo-3962990.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "The parts cost nearly nothing",
+          "description": "A mic and battery total about $20; the real expense is the AI running behind it.",
+          "visual_hint": "Exploded view of pendant",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "circuit board macro",
+          "image": "https://images.pexels.com/photos/33798614/pexels-photo-33798614.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "More pricey than your phone bill",
+          "description": "A phone already does more for far less, while this pendant offers one feature at extreme cost.",
+          "visual_hint": "Pendant next to phone bill",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone bill desk",
+          "image": "https://images.pexels.com/photos/8927648/pexels-photo-8927648.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this before you buy one",
+          "description": "List one daily task the pendant would replace; if you cannot, you have your answer.",
+          "visual_hint": "Hand writing a checklist",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "checklist notebook pen",
+          "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-23T22:26:21.729Z",
+      "sourceId": "11a56e4fa4e48a654ed3413274869cd8"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "anthropic-s-ai-models-could-get-better-at-evading-",
       "prompt_version": "1.0.0",
       "status": "published",
