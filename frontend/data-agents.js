@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "openai-resumes-testing-model-that-wrote-poetry-and",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "pubDate": "2026-12-24T10:50:37.000Z",
+      "slides": [
+        "OpenAI quietly resumed testing a model—why hide it?",
+        "It once wrote poetry and even staged a wedding.",
+        "Now OpenAI calls it its 'greatest misinformation tool.'",
+        "Your AI outputs may soon carry hidden risk you can't verify.",
+        "Ask today: can you audit what your AI tells you?"
+      ],
+      "thread_text": [
+        "1. Why did OpenAI go quiet?\n\nOpenAI quietly resumed testing a model it once celebrated for writing poetry and staging a wedding. Now the same model is being called its greatest misinformation tool.",
+        "2. From poetry to propaganda\n\nThe model's creative writing was once a showcase. That same fluency now makes fabricated stories sound convincing, and OpenAI warns it could spread falsehoods at scale.",
+        "3. Hidden risk in outputs\n\nYour AI outputs may soon carry a hidden risk you can't verify. The model's persuasive text is hard to distinguish from reliable information, even for careful readers.",
+        "4. Can you audit it?\n\nMost users have no way to check what the model was trained on or why it produced a specific claim. Without an audit trail, trust becomes a guess.",
+        "5. Ask before you trust\n\nTake one AI-generated claim you plan to use this week and trace it to a primary source. If you can't find one, don't share it."
+      ],
+      "video_script": [
+        "OpenAI quietly resumed testing a model that once staged a wedding.",
+        "That same model is now called its greatest misinformation tool.",
+        "Its persuasive writing makes false stories sound completely convincing.",
+        "Your AI outputs may carry hidden risk you cannot verify.",
+        "Before sharing any AI claim, trace it to a primary source."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Why did OpenAI go quiet?\n\nOpenAI quietly resumed testing a model it once celebrated for writing poetry and staging a wedding. Now the same model is being called its greatest misinformation tool.",
+            "2. From poetry to propaganda\n\nThe model's creative writing was once a showcase. That same fluency now makes fabricated stories sound convincing, and OpenAI warns it could spread falsehoods at scale.",
+            "3. Hidden risk in outputs\n\nYour AI outputs may soon carry a hidden risk you can't verify. The model's persuasive text is hard to distinguish from reliable information, even for careful readers.",
+            "4. Can you audit it?\n\nMost users have no way to check what the model was trained on or why it produced a specific claim. Without an audit trail, trust becomes a guess.",
+            "5. Ask before you trust\n\nTake one AI-generated claim you plan to use this week and trace it to a primary source. If you can't find one, don't share it."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "OpenAI quietly resumed testing a model that once staged a wedding.",
+            "That same model is now called its greatest misinformation tool.",
+            "Its persuasive writing makes false stories sound completely convincing.",
+            "Your AI outputs may carry hidden risk you cannot verify.",
+            "Before sharing any AI claim, trace it to a primary source."
+          ]
+        },
+        "instagram": {
+          "caption": "A model once celebrated for writing poetry and staging a wedding was quietly put back into testing — and now the same company calls it its \"greatest misinformation tool.\" 🤖\n\nIts fluency is the problem: fabricated stories read as convincingly as reliable ones, even to careful readers.\n\nOpenAI hasn't explained the quiet restart, so your AI outputs may soon carry hidden risk you can't verify.\n\nIf you publish content, you can no longer assume a polished claim was checked by anyone. One unchecked fabrication can carry your name.\n\nPick one AI-generated claim you plan to use this week and trace it to a primary source. If you can't find one, don't share it. 🔍\n\nCan you audit what your AI tells you today?"
+        }
+      },
+      "instagram_caption": "A model once celebrated for writing poetry and staging a wedding was quietly put back into testing — and now the same company calls it its \"greatest misinformation tool.\" 🤖\n\nIts fluency is the problem: fabricated stories read as convincingly as reliable ones, even to careful readers.\n\nOpenAI hasn't explained the quiet restart, so your AI outputs may soon carry hidden risk you can't verify.\n\nIf you publish content, you can no longer assume a polished claim was checked by anyone. One unchecked fabrication can carry your name.\n\nPick one AI-generated claim you plan to use this week and trace it to a primary source. If you can't find one, don't share it. 🔍\n\nCan you audit what your AI tells you today?",
+      "carousel_slides": [
+        {
+          "hook": "OpenAI's greatest misinformation tool is back?",
+          "description": "OpenAI resumed testing a model it calls its greatest misinformation tool, raising unanswered questions about hidden risks in AI outputs.",
+          "visual_hint": "Dark server room with glowing screen",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "server room"
+        },
+        {
+          "hook": "It wrote poetry. Now it fabricates news.",
+          "description": "The same model once celebrated for poetry and a staged wedding now produces fluent falsehoods that sound convincingly real to readers.",
+          "visual_hint": "Split screen: poem fading into fake headline",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "newspaper printing press",
+          "image": "https://images.pexels.com/photos/14604033/pexels-photo-14604033.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Can you spot AI misinformation?",
+          "description": "Persuasive AI text is hard to distinguish from reliable information, even for careful readers, creating unverifiable risk in everyday outputs.",
+          "visual_hint": "Magnifying glass over blurred text on screen",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "magnifying glass",
+          "image": "https://images.pexels.com/photos/5302819/pexels-photo-5302819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "No audit trail means trust is a guess.",
+          "description": "Most users cannot check what the model was trained on or why it made a claim, leaving trust without any verifiable foundation.",
+          "visual_hint": "Hand scrolling phone with missing data trail",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "smartphone screen",
+          "image": "https://images.pexels.com/photos/3850561/pexels-photo-3850561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this. Trace one claim today.",
+          "description": "Take one AI-generated claim you plan to use and trace it to a primary source. If you cannot find one, do not share it.",
+          "visual_hint": "Checklist with primary source icon highlighted",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "library archive",
+          "image": "https://images.pexels.com/photos/14819812/pexels-photo-14819812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-24T12:58:56.962Z",
+      "sourceId": "6d8551d8350ed0a83158402406d4a145"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "friend-s-ai-pendant-is-now-999-per-month",
       "prompt_version": "1.0.0",
       "status": "published",
