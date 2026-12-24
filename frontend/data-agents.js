@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "meta-employees-knew-ai-answers-might-drive-traffic",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "pubDate": "2026-12-24T13:08:03.000Z",
+      "slides": [
+        "Meta staff knew AI answers could drain publishers — did they act?",
+        "Internal documents show concerns raised before launch",
+        "Yet Meta shipped the feature anyway, betting on engagement",
+        "Publishers now face declining referrals they can't reverse",
+        "Audit your traffic sources before the next AI rollout"
+      ],
+      "thread_text": [
+        "Meta's AI was already flagged\n\nInternal documents show staff raised concerns about AI answers draining publisher traffic before the feature shipped.",
+        "Concerns didn't stop the launch\n\nMeta bet that engagement would outweigh the damage. The feature went live anyway.",
+        "Referrals keep falling\n\nPublishers are watching traffic from Meta decline with no way to recover what's already lost.",
+        "Nobody reversed the decision\n\nOnce the feature shipped, the concerns were documented but the rollout moved forward.",
+        "Audit your traffic this week\n\nCheck what percentage of your referrals come from Meta AI surfaces. If you can't measure it, you can't replace it."
+      ],
+      "video_script": [
+        "Meta staff flagged the risk before launch.",
+        "Internal documents show real concerns about publishers.",
+        "Meta shipped it anyway, betting on engagement.",
+        "Publishers now see referrals dropping with no fix.",
+        "Audit your traffic sources before the next rollout."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "Meta's AI was already flagged\n\nInternal documents show staff raised concerns about AI answers draining publisher traffic before the feature shipped.",
+            "Concerns didn't stop the launch\n\nMeta bet that engagement would outweigh the damage. The feature went live anyway.",
+            "Referrals keep falling\n\nPublishers are watching traffic from Meta decline with no way to recover what's already lost.",
+            "Nobody reversed the decision\n\nOnce the feature shipped, the concerns were documented but the rollout moved forward.",
+            "Audit your traffic this week\n\nCheck what percentage of your referrals come from Meta AI surfaces. If you can't measure it, you can't replace it."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Meta staff flagged the risk before launch.",
+            "Internal documents show real concerns about publishers.",
+            "Meta shipped it anyway, betting on engagement.",
+            "Publishers now see referrals dropping with no fix.",
+            "Audit your traffic sources before the next rollout."
+          ]
+        },
+        "instagram": {
+          "caption": "Your referral traffic from Meta can drop and you won't get it back. 📉\n\nInternal documents show Meta staff raised concerns that AI answers could drain traffic away from publishers — before the feature launched.\n\nMeta shipped it anyway, betting engagement would outweigh the damage.\n\nPublishers are now watching referrals decline with no way to recover what's already lost.\n\nIf you publish content, check what share of your traffic comes from Meta surfaces this week. 📊\n\nIf you can't measure it, you can't replace it. 🔍\n\nHow much of your referral traffic comes from Meta — and do you actually know the number? 🤔"
+        }
+      },
+      "instagram_caption": "Your referral traffic from Meta can drop and you won't get it back. 📉\n\nInternal documents show Meta staff raised concerns that AI answers could drain traffic away from publishers — before the feature launched.\n\nMeta shipped it anyway, betting engagement would outweigh the damage.\n\nPublishers are now watching referrals decline with no way to recover what's already lost.\n\nIf you publish content, check what share of your traffic comes from Meta surfaces this week. 📊\n\nIf you can't measure it, you can't replace it. 🔍\n\nHow much of your referral traffic comes from Meta — and do you actually know the number? 🤔",
+      "carousel_slides": [
+        {
+          "hook": "Did Meta ship AI knowing it hurt publishers?",
+          "description": "Internal documents show staff flagged concerns about AI answers draining publisher traffic before the feature launched.",
+          "visual_hint": "Split screen: Meta logo vs declining traffic graph",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "server room"
+        },
+        {
+          "hook": "Concerns were documented. Launch happened anyway.",
+          "description": "Meta's internal warnings about publisher traffic loss didn't stop the rollout — engagement bets outweighed the damage.",
+          "visual_hint": "Highlighted internal memo with warning icons",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "office documents",
+          "image": "https://images.pexels.com/photos/3927131/pexels-photo-3927131.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Publishers watch referrals vanish with no recovery",
+          "description": "Traffic from Meta AI surfaces keeps declining, and publishers have no way to reverse what's already lost.",
+          "visual_hint": "Downward traffic chart with publisher logos fading",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "stock market chart",
+          "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Nobody reversed the decision after launch",
+          "description": "Once shipped, documented concerns were ignored as the rollout moved forward — leaving publishers to absorb the fallout.",
+          "visual_hint": "Hand pointing at 'approved' stamp on memo",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "office workers",
+          "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Audit your traffic before the next AI rollout",
+          "description": "Check what percentage of your referrals come from Meta AI surfaces. If you can't measure it, you can't replace it. Save this.",
+          "visual_hint": "Checklist with traffic sources and Meta logo",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "laptop analytics",
+          "image": "https://images.pexels.com/photos/5717766/pexels-photo-5717766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "savedAt": "2026-12-24T23:50:58.126Z",
+      "sourceId": "5249816c3beead876ea18898bc2efa01"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "openai-resumes-testing-model-that-wrote-poetry-and",
       "prompt_version": "1.0.0",
       "status": "published",
