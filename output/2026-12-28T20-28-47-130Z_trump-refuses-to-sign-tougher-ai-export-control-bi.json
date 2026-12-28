@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "trump-refuses-to-sign-tougher-ai-export-control-bi",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "pubDate": "2026-12-28T15:13:10.000Z",
+  "slides": [
+    "Trump won't sign the AI export control bill — so what happens?",
+    "Unsigning isn't vetoing: it becomes law anyway",
+    "But why refuse credit while letting it pass?",
+    "Companies face tighter export rules without a signing ceremony",
+    "Watch what agencies enforce, not what he signs"
+  ],
+  "thread_text": [
+    "1. He won't sign it\n\nThe AI export control bill becomes law anyway. Refusing a signature does not stop a bill — only a veto can. Trump just let it pass without a veto.",
+    "2. No veto, no stamp\n\nA president who does nothing for ten days lets the bill become law by default. The refusal is symbolic — the rules are real.",
+    "3. Why dodge the credit?\n\nSupporting export controls against China is politically awkward for his trade narrative. Better to let it pass silently than defend it on stage.",
+    "4. Companies already affected\n\nExporters face tighter rules on AI hardware shipments today — regardless of whether a signing ceremony ever happens. Compliance teams are already updating screening lists.",
+    "5. Check the agencies\n\nAsk your legal team which enforcement body now owns the rule. If you ship AI hardware, confirm your export classifications this week."
+  ],
+  "video_script": [
+    "Trump won't sign the AI export control bill.",
+    "But refusing a signature doesn't stop it becoming law.",
+    "Only a veto would — he just let it pass.",
+    "Companies face tighter export rules starting now, no ceremony needed.",
+    "Check with your legal team which agency enforces this."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. He won't sign it\n\nThe AI export control bill becomes law anyway. Refusing a signature does not stop a bill — only a veto can. Trump just let it pass without a veto.",
+        "2. No veto, no stamp\n\nA president who does nothing for ten days lets the bill become law by default. The refusal is symbolic — the rules are real.",
+        "3. Why dodge the credit?\n\nSupporting export controls against China is politically awkward for his trade narrative. Better to let it pass silently than defend it on stage.",
+        "4. Companies already affected\n\nExporters face tighter rules on AI hardware shipments today — regardless of whether a signing ceremony ever happens. Compliance teams are already updating screening lists.",
+        "5. Check the agencies\n\nAsk your legal team which enforcement body now owns the rule. If you ship AI hardware, confirm your export classifications this week."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Trump won't sign the AI export control bill.",
+        "But refusing a signature doesn't stop it becoming law.",
+        "Only a veto would — he just let it pass.",
+        "Companies face tighter export rules starting now, no ceremony needed.",
+        "Check with your legal team which agency enforces this."
+      ]
+    },
+    "instagram": {
+      "caption": "If you ship AI hardware, your export rules just got tighter — even though nobody signed the bill. 📦\n\nTrump refused to sign the AI export control bill, but refusing a signature isn't a veto. The bill becomes law anyway.\n\nHe skipped the credit while letting the rules pass — the restrictions are real, the ceremony isn't. ⚖️\n\nCompliance teams are already updating screening lists today. If your work touches AI hardware shipments, check your export classifications this week. 🔍\n\nWhich agency now enforces the rule — and have you asked your legal team yet? 👀"
+    }
+  },
+  "instagram_caption": "If you ship AI hardware, your export rules just got tighter — even though nobody signed the bill. 📦\n\nTrump refused to sign the AI export control bill, but refusing a signature isn't a veto. The bill becomes law anyway.\n\nHe skipped the credit while letting the rules pass — the restrictions are real, the ceremony isn't. ⚖️\n\nCompliance teams are already updating screening lists today. If your work touches AI hardware shipments, check your export classifications this week. 🔍\n\nWhich agency now enforces the rule — and have you asked your legal team yet? 👀",
+  "carousel_slides": [
+    {
+      "hook": "Why refuse credit for a law you let pass?",
+      "description": "Trump won't sign the AI export control bill, but it becomes law anyway without a veto.",
+      "visual_hint": "Presidential desk with unsigned document",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "White House desk"
+    },
+    {
+      "hook": "No signature, no veto — law anyway",
+      "description": "A president who does nothing for ten days lets the bill become law by default. The refusal is symbolic.",
+      "visual_hint": "Calendar counting ten days",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "calendar pages",
+      "image": "https://images.pexels.com/photos/29509484/pexels-photo-29509484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Supporting export controls is politically awkward",
+      "description": "Backing export controls against China clashes with his trade narrative, so he lets it pass silently.",
+      "visual_hint": "Trade ships at port",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "cargo port",
+      "image": "https://images.pexels.com/photos/12570881/pexels-photo-12570881.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Companies face tighter rules today",
+      "description": "Exporters face stricter AI hardware shipment rules now, regardless of any signing ceremony. Compliance teams are updating screening lists.",
+      "visual_hint": "Compliance team reviewing documents",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "office workers documents",
+      "image": "https://images.pexels.com/photos/12902904/pexels-photo-12902904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this — check your export classifications",
+      "description": "Ask your legal team which agency now enforces the rule and confirm your export classifications this week.",
+      "visual_hint": "Legal team meeting",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "office meeting",
+      "image": "https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-28T20:28:54.114Z",
+  "sourceId": "bb69dc8111a6c08e65b3c3e91dc20e52"
+}

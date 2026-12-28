@@ -2,6 +2,214 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "the-year-ai-broke-our-faith-in-the-written-world",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "pubDate": "2026-12-28T12:30:00.000Z",
+    "slides": [
+      "Did AI just break our trust in writing?",
+      "Deepfakes now mimic anyone's voice in seconds",
+      "But forged text spares no one from suspicion",
+      "Contracts and emails now require verification",
+      "Check sources before you hit send"
+    ],
+    "thread_text": [
+      "1. Can you trust your own ears?\n\nA 30-second clip was enough to clone a CEO's voice and trigger a $243,000 transfer. No studio, no team — just a sample pulled from a podcast.",
+      "2. Anyone's voice, in seconds\n\nConsumer tools now need only a few seconds of audio to produce a convincing imitation. The barrier to entry is no longer skill — it's a link to your public speech.",
+      "3. Now text is suspect too\n\nVoice was the obvious target. But the same models write flawless emails, proposals, and legal drafts — so readers have started doubting everything, including the honest stuff.",
+      "4. Signatures stopped meaning much\n\nBank transfers and vendor contracts now arrive with verification requests attached. Companies are adding callback codes and identity checks to ordinary correspondence.",
+      "5. Verify before you send\n\nBefore forwarding a voice note or approving an invoice, call the person on a number you already have. Would your current process catch a fake?"
+    ],
+    "video_script": [
+      "Someone used thirty seconds of audio to steal a fortune.",
+      "Cloning any voice now takes seconds, not studios.",
+      "The same tools write perfect emails, so trust erodes.",
+      "Contracts and transfers now demand verification before anyone acts.",
+      "Call the person back before you hit send."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Can you trust your own ears?\n\nA 30-second clip was enough to clone a CEO's voice and trigger a $243,000 transfer. No studio, no team — just a sample pulled from a podcast.",
+          "2. Anyone's voice, in seconds\n\nConsumer tools now need only a few seconds of audio to produce a convincing imitation. The barrier to entry is no longer skill — it's a link to your public speech.",
+          "3. Now text is suspect too\n\nVoice was the obvious target. But the same models write flawless emails, proposals, and legal drafts — so readers have started doubting everything, including the honest stuff.",
+          "4. Signatures stopped meaning much\n\nBank transfers and vendor contracts now arrive with verification requests attached. Companies are adding callback codes and identity checks to ordinary correspondence.",
+          "5. Verify before you send\n\nBefore forwarding a voice note or approving an invoice, call the person on a number you already have. Would your current process catch a fake?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Someone used thirty seconds of audio to steal a fortune.",
+          "Cloning any voice now takes seconds, not studios.",
+          "The same tools write perfect emails, so trust erodes.",
+          "Contracts and transfers now demand verification before anyone acts.",
+          "Call the person back before you hit send."
+        ]
+      },
+      "instagram": {
+        "caption": "A thirty-second clip of a CEO's voice was enough to trigger a $243,000 bank transfer. 🎙️\n\nConsumer tools now clone anyone's voice from a few seconds of audio, so the barrier isn't skill anymore — it's just a link to your public speech.\n\nAnd text is suspect too: the same models write flawless emails and legal drafts, so readers have started doubting everything, including the honest stuff. 📄\n\nContracts and invoices now arrive with callback codes and identity checks attached.\n\nBefore you forward a voice note or approve a payment, call the person on a number you already have. ☎️\n\nWould your current process catch a fake? 🔍"
+      }
+    },
+    "instagram_caption": "A thirty-second clip of a CEO's voice was enough to trigger a $243,000 bank transfer. 🎙️\n\nConsumer tools now clone anyone's voice from a few seconds of audio, so the barrier isn't skill anymore — it's just a link to your public speech.\n\nAnd text is suspect too: the same models write flawless emails and legal drafts, so readers have started doubting everything, including the honest stuff. 📄\n\nContracts and invoices now arrive with callback codes and identity checks attached.\n\nBefore you forward a voice note or approve a payment, call the person on a number you already have. ☎️\n\nWould your current process catch a fake? 🔍",
+    "carousel_slides": [
+      {
+        "hook": "Can you trust anything you read?",
+        "description": "AI now writes flawless emails and legal drafts, making readers doubt every message — even the honest ones.",
+        "visual_hint": "Glitchy handwritten letter dissolving into pixels",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "handwritten letter"
+      },
+      {
+        "hook": "Your voice cloned in seconds",
+        "description": "A 30-second podcast clip cloned a CEO's voice, triggering a $243,000 fraudulent transfer with no studio needed.",
+        "visual_hint": "Smartphone recording a voice waveform",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "voice recording",
+        "image": "https://images.pexels.com/photos/41555615/pexels-photo-41555615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Text is now equally suspect",
+        "description": "The same AI models produce perfect proposals and contracts, so readers now question every document they receive.",
+        "visual_hint": "Suspicious eye scanning a document",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "legal contract",
+        "image": "https://images.pexels.com/photos/4968569/pexels-photo-4968569.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Signatures no longer mean much",
+        "description": "Bank transfers and vendor contracts now arrive with verification requests, callback codes, and identity checks attached.",
+        "visual_hint": "Hand holding pen over contract",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "bank transfer",
+        "image": "https://images.pexels.com/photos/6862457/pexels-photo-6862457.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this. Verify before you send.",
+        "description": "Before approving any invoice or voice note, call the person on a number you already have.",
+        "visual_hint": "Finger pressing verify button on phone",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "phone call",
+        "image": "https://images.pexels.com/photos/4240533/pexels-photo-4240533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-28T20:29:01.491Z",
+    "sourceId": "1fb4d40c18fb94fbde40a00485aee63e"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "trump-refuses-to-sign-tougher-ai-export-control-bi",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "pubDate": "2026-12-28T15:13:10.000Z",
+    "slides": [
+      "Trump won't sign the AI export control bill — so what happens?",
+      "Unsigning isn't vetoing: it becomes law anyway",
+      "But why refuse credit while letting it pass?",
+      "Companies face tighter export rules without a signing ceremony",
+      "Watch what agencies enforce, not what he signs"
+    ],
+    "thread_text": [
+      "1. He won't sign it\n\nThe AI export control bill becomes law anyway. Refusing a signature does not stop a bill — only a veto can. Trump just let it pass without a veto.",
+      "2. No veto, no stamp\n\nA president who does nothing for ten days lets the bill become law by default. The refusal is symbolic — the rules are real.",
+      "3. Why dodge the credit?\n\nSupporting export controls against China is politically awkward for his trade narrative. Better to let it pass silently than defend it on stage.",
+      "4. Companies already affected\n\nExporters face tighter rules on AI hardware shipments today — regardless of whether a signing ceremony ever happens. Compliance teams are already updating screening lists.",
+      "5. Check the agencies\n\nAsk your legal team which enforcement body now owns the rule. If you ship AI hardware, confirm your export classifications this week."
+    ],
+    "video_script": [
+      "Trump won't sign the AI export control bill.",
+      "But refusing a signature doesn't stop it becoming law.",
+      "Only a veto would — he just let it pass.",
+      "Companies face tighter export rules starting now, no ceremony needed.",
+      "Check with your legal team which agency enforces this."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. He won't sign it\n\nThe AI export control bill becomes law anyway. Refusing a signature does not stop a bill — only a veto can. Trump just let it pass without a veto.",
+          "2. No veto, no stamp\n\nA president who does nothing for ten days lets the bill become law by default. The refusal is symbolic — the rules are real.",
+          "3. Why dodge the credit?\n\nSupporting export controls against China is politically awkward for his trade narrative. Better to let it pass silently than defend it on stage.",
+          "4. Companies already affected\n\nExporters face tighter rules on AI hardware shipments today — regardless of whether a signing ceremony ever happens. Compliance teams are already updating screening lists.",
+          "5. Check the agencies\n\nAsk your legal team which enforcement body now owns the rule. If you ship AI hardware, confirm your export classifications this week."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Trump won't sign the AI export control bill.",
+          "But refusing a signature doesn't stop it becoming law.",
+          "Only a veto would — he just let it pass.",
+          "Companies face tighter export rules starting now, no ceremony needed.",
+          "Check with your legal team which agency enforces this."
+        ]
+      },
+      "instagram": {
+        "caption": "If you ship AI hardware, your export rules just got tighter — even though nobody signed the bill. 📦\n\nTrump refused to sign the AI export control bill, but refusing a signature isn't a veto. The bill becomes law anyway.\n\nHe skipped the credit while letting the rules pass — the restrictions are real, the ceremony isn't. ⚖️\n\nCompliance teams are already updating screening lists today. If your work touches AI hardware shipments, check your export classifications this week. 🔍\n\nWhich agency now enforces the rule — and have you asked your legal team yet? 👀"
+      }
+    },
+    "instagram_caption": "If you ship AI hardware, your export rules just got tighter — even though nobody signed the bill. 📦\n\nTrump refused to sign the AI export control bill, but refusing a signature isn't a veto. The bill becomes law anyway.\n\nHe skipped the credit while letting the rules pass — the restrictions are real, the ceremony isn't. ⚖️\n\nCompliance teams are already updating screening lists today. If your work touches AI hardware shipments, check your export classifications this week. 🔍\n\nWhich agency now enforces the rule — and have you asked your legal team yet? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Why refuse credit for a law you let pass?",
+        "description": "Trump won't sign the AI export control bill, but it becomes law anyway without a veto.",
+        "visual_hint": "Presidential desk with unsigned document",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "White House desk"
+      },
+      {
+        "hook": "No signature, no veto — law anyway",
+        "description": "A president who does nothing for ten days lets the bill become law by default. The refusal is symbolic.",
+        "visual_hint": "Calendar counting ten days",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "calendar pages",
+        "image": "https://images.pexels.com/photos/29509484/pexels-photo-29509484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Supporting export controls is politically awkward",
+        "description": "Backing export controls against China clashes with his trade narrative, so he lets it pass silently.",
+        "visual_hint": "Trade ships at port",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "cargo port",
+        "image": "https://images.pexels.com/photos/12570881/pexels-photo-12570881.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Companies face tighter rules today",
+        "description": "Exporters face stricter AI hardware shipment rules now, regardless of any signing ceremony. Compliance teams are updating screening lists.",
+        "visual_hint": "Compliance team reviewing documents",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "office workers documents",
+        "image": "https://images.pexels.com/photos/12902904/pexels-photo-12902904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this — check your export classifications",
+        "description": "Ask your legal team which agency now enforces the rule and confirm your export classifications this week.",
+        "visual_hint": "Legal team meeting",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "office meeting",
+        "image": "https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-28T20:28:54.114Z",
+    "sourceId": "bb69dc8111a6c08e65b3c3e91dc20e52"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "meta-employees-knew-ai-answers-might-drive-traffic",
     "prompt_version": "1.0.0",
     "status": "published",

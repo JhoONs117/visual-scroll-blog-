@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "the-year-ai-broke-our-faith-in-the-written-world",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "The year AI broke our faith in the written world",
+  "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "pubDate": "2026-12-28T12:30:00.000Z",
+  "slides": [
+    "Did AI just break our trust in writing?",
+    "Deepfakes now mimic anyone's voice in seconds",
+    "But forged text spares no one from suspicion",
+    "Contracts and emails now require verification",
+    "Check sources before you hit send"
+  ],
+  "thread_text": [
+    "1. Can you trust your own ears?\n\nA 30-second clip was enough to clone a CEO's voice and trigger a $243,000 transfer. No studio, no team — just a sample pulled from a podcast.",
+    "2. Anyone's voice, in seconds\n\nConsumer tools now need only a few seconds of audio to produce a convincing imitation. The barrier to entry is no longer skill — it's a link to your public speech.",
+    "3. Now text is suspect too\n\nVoice was the obvious target. But the same models write flawless emails, proposals, and legal drafts — so readers have started doubting everything, including the honest stuff.",
+    "4. Signatures stopped meaning much\n\nBank transfers and vendor contracts now arrive with verification requests attached. Companies are adding callback codes and identity checks to ordinary correspondence.",
+    "5. Verify before you send\n\nBefore forwarding a voice note or approving an invoice, call the person on a number you already have. Would your current process catch a fake?"
+  ],
+  "video_script": [
+    "Someone used thirty seconds of audio to steal a fortune.",
+    "Cloning any voice now takes seconds, not studios.",
+    "The same tools write perfect emails, so trust erodes.",
+    "Contracts and transfers now demand verification before anyone acts.",
+    "Call the person back before you hit send."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Can you trust your own ears?\n\nA 30-second clip was enough to clone a CEO's voice and trigger a $243,000 transfer. No studio, no team — just a sample pulled from a podcast.",
+        "2. Anyone's voice, in seconds\n\nConsumer tools now need only a few seconds of audio to produce a convincing imitation. The barrier to entry is no longer skill — it's a link to your public speech.",
+        "3. Now text is suspect too\n\nVoice was the obvious target. But the same models write flawless emails, proposals, and legal drafts — so readers have started doubting everything, including the honest stuff.",
+        "4. Signatures stopped meaning much\n\nBank transfers and vendor contracts now arrive with verification requests attached. Companies are adding callback codes and identity checks to ordinary correspondence.",
+        "5. Verify before you send\n\nBefore forwarding a voice note or approving an invoice, call the person on a number you already have. Would your current process catch a fake?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Someone used thirty seconds of audio to steal a fortune.",
+        "Cloning any voice now takes seconds, not studios.",
+        "The same tools write perfect emails, so trust erodes.",
+        "Contracts and transfers now demand verification before anyone acts.",
+        "Call the person back before you hit send."
+      ]
+    },
+    "instagram": {
+      "caption": "A thirty-second clip of a CEO's voice was enough to trigger a $243,000 bank transfer. 🎙️\n\nConsumer tools now clone anyone's voice from a few seconds of audio, so the barrier isn't skill anymore — it's just a link to your public speech.\n\nAnd text is suspect too: the same models write flawless emails and legal drafts, so readers have started doubting everything, including the honest stuff. 📄\n\nContracts and invoices now arrive with callback codes and identity checks attached.\n\nBefore you forward a voice note or approve a payment, call the person on a number you already have. ☎️\n\nWould your current process catch a fake? 🔍"
+    }
+  },
+  "instagram_caption": "A thirty-second clip of a CEO's voice was enough to trigger a $243,000 bank transfer. 🎙️\n\nConsumer tools now clone anyone's voice from a few seconds of audio, so the barrier isn't skill anymore — it's just a link to your public speech.\n\nAnd text is suspect too: the same models write flawless emails and legal drafts, so readers have started doubting everything, including the honest stuff. 📄\n\nContracts and invoices now arrive with callback codes and identity checks attached.\n\nBefore you forward a voice note or approve a payment, call the person on a number you already have. ☎️\n\nWould your current process catch a fake? 🔍",
+  "carousel_slides": [
+    {
+      "hook": "Can you trust anything you read?",
+      "description": "AI now writes flawless emails and legal drafts, making readers doubt every message — even the honest ones.",
+      "visual_hint": "Glitchy handwritten letter dissolving into pixels",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "handwritten letter"
+    },
+    {
+      "hook": "Your voice cloned in seconds",
+      "description": "A 30-second podcast clip cloned a CEO's voice, triggering a $243,000 fraudulent transfer with no studio needed.",
+      "visual_hint": "Smartphone recording a voice waveform",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "voice recording",
+      "image": "https://images.pexels.com/photos/41555615/pexels-photo-41555615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Text is now equally suspect",
+      "description": "The same AI models produce perfect proposals and contracts, so readers now question every document they receive.",
+      "visual_hint": "Suspicious eye scanning a document",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "legal contract",
+      "image": "https://images.pexels.com/photos/4968569/pexels-photo-4968569.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Signatures no longer mean much",
+      "description": "Bank transfers and vendor contracts now arrive with verification requests, callback codes, and identity checks attached.",
+      "visual_hint": "Hand holding pen over contract",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "bank transfer",
+      "image": "https://images.pexels.com/photos/6862457/pexels-photo-6862457.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this. Verify before you send.",
+      "description": "Before approving any invoice or voice note, call the person on a number you already have.",
+      "visual_hint": "Finger pressing verify button on phone",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "phone call",
+      "image": "https://images.pexels.com/photos/4240533/pexels-photo-4240533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-28T20:29:01.491Z",
+  "sourceId": "1fb4d40c18fb94fbde40a00485aee63e"
+}
