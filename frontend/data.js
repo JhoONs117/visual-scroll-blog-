@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "i-m-ready-to-hand-my-inbox-over-to-ai",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "I’m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "pubDate": "2026-12-28T13:00:00.000Z",
+    "slides": [
+      "Handing your inbox to AI: what could go wrong?",
+      "Most assistants only label and sort your mail",
+      "But some now draft, send, and chase replies",
+      "You must grant account access and train it first",
+      "Pick one folder, test it this week"
+    ],
+    "thread_text": [
+      "1. Your inbox, on autopilot\n\nSome AI assistants don't just sort mail — they draft, send, and chase replies for you. That means your outbox can act without you.",
+      "2. Most stop at sorting\n\nThe majority of assistants only label and file messages. Full autonomy starts when the tool writes and sends on your behalf.",
+      "3. The hidden price tag\n\nBefore any of that works, you hand over account access and train it on your email. That's a real security and privacy decision, not a setup step.",
+      "4. The reply you didn't write\n\nOnce it's chasing threads, a wrong tone or a missed context lands in someone else's inbox under your name. You may not see it until they reply.",
+      "5. One folder, one week\n\nPick a single low-stakes folder and let an assistant handle it for seven days. Then check every draft it made — would you have sent them?"
+    ],
+    "video_script": [
+      "Some AI assistants now draft, send, and chase replies for you.",
+      "Most tools only label and sort your mail.",
+      "Full autonomy requires account access and training first.",
+      "A wrong tone can land in someone's inbox under your name.",
+      "Pick one folder and test it this week."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Your inbox, on autopilot\n\nSome AI assistants don't just sort mail — they draft, send, and chase replies for you. That means your outbox can act without you.",
+          "2. Most stop at sorting\n\nThe majority of assistants only label and file messages. Full autonomy starts when the tool writes and sends on your behalf.",
+          "3. The hidden price tag\n\nBefore any of that works, you hand over account access and train it on your email. That's a real security and privacy decision, not a setup step.",
+          "4. The reply you didn't write\n\nOnce it's chasing threads, a wrong tone or a missed context lands in someone else's inbox under your name. You may not see it until they reply.",
+          "5. One folder, one week\n\nPick a single low-stakes folder and let an assistant handle it for seven days. Then check every draft it made — would you have sent them?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Some AI assistants now draft, send, and chase replies for you.",
+          "Most tools only label and sort your mail.",
+          "Full autonomy requires account access and training first.",
+          "A wrong tone can land in someone's inbox under your name.",
+          "Pick one folder and test it this week."
+        ]
+      },
+      "instagram": {
+        "caption": "Your outbox can now send emails while you sleep — that's the part people miss. 😅\n\nSome AI email assistants don't stop at sorting. They draft, send, and chase replies on your behalf.\n\nBefore that works, you hand over account access and train it on your email. That's a security and privacy decision, not a setup step.\n\nIf it catches the wrong tone or misses context, the reply lands in someone's inbox under your name — and you may not see it until they answer. 📬\n\nPick one low-stakes folder this week. Let the tool handle it for seven days, then check every draft it made. Would you have sent them? 🤔"
+      }
+    },
+    "instagram_caption": "Your outbox can now send emails while you sleep — that's the part people miss. 😅\n\nSome AI email assistants don't stop at sorting. They draft, send, and chase replies on your behalf.\n\nBefore that works, you hand over account access and train it on your email. That's a security and privacy decision, not a setup step.\n\nIf it catches the wrong tone or misses context, the reply lands in someone's inbox under your name — and you may not see it until they answer. 📬\n\nPick one low-stakes folder this week. Let the tool handle it for seven days, then check every draft it made. Would you have sent them? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "Would you let AI send your emails?",
+        "description": "Modern assistants draft, send, and chase replies, so your outbox acts without you.",
+        "visual_hint": "Glowing email interface on dark screen",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "email inbox screen"
+      },
+      {
+        "hook": "Most AI barely sorts your mail",
+        "description": "The majority only label and file messages. True autonomy starts when tools write and send for you.",
+        "visual_hint": "Split screen sorting versus sending",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "automated conveyor mail",
+        "image": "https://images.pexels.com/photos/5532658/pexels-photo-5532658.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your account access is the real price",
+        "description": "Before autonomy works, you grant account access and train the tool on your email, a real privacy decision.",
+        "visual_hint": "Locked server with access handshake",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "data center server",
+        "image": "https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "A wrong reply lands under your name",
+        "description": "Once it chases threads, a wrong tone or missed context reaches someone else's inbox before you notice.",
+        "visual_hint": "Sent email with red warning icon",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "hand holding smartphone",
+        "image": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Test one folder this week — save this",
+        "description": "Pick a single low-stakes folder, let AI handle it for seven days, then check every draft it made.",
+        "visual_hint": "Calendar week with checked folder",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "folder desk calendar",
+        "image": "https://images.pexels.com/photos/8970659/pexels-photo-8970659.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-29T04:04:46.699Z",
+    "sourceId": "7d928031c30a9ac0760e2ce0419d2acc"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "the-year-ai-broke-our-faith-in-the-written-world",
     "prompt_version": "1.0.0",
     "status": "published",
