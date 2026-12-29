@@ -2,6 +2,110 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "playstation-has-been-training-ai-on-your-personal-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "pubDate": "2026-12-29T13:57:14.000Z",
+    "slides": [
+      "PlayStation has been training AI on your data. Since when?",
+      "Sony quietly changed its terms of service last year",
+      "Most players never noticed the opt-out deadline passed",
+      "Your account settings may decide whether you can object now",
+      "Check your account privacy settings before it is too late"
+    ],
+    "thread_text": [
+      "5. Your privacy clock is ticking\n\nSony updated its terms of service last year, and the window for most players to object closed before anyone even noticed. Now it comes down to a checkbox buried in your account settings.",
+      "4. Who controls your data?\n\nSony has been training AI on PlayStation data since the last terms update, which most players scrolled past without reading. The opt-out deadline passed quietly, and nothing was said about it.",
+      "3. The quiet deadline shift\n\nSony changed its terms in full compliance, but without a single notification. If you didn't actively decline, you likely agreed to the new terms by default.",
+      "2. Time is running out\n\nYour current account settings decide whether you can still object to Sony's AI training, and only some regions allow it. The actual deadline? It already depends on whether you were informed in time.",
+      "1. Check your settings now\n\nOpen your PlayStation account privacy settings and see if the AI data option is still toggled on. If it is, look for the opt-out and complete it today. If it's gone, your window may have closed."
+    ],
+    "video_script": [
+      "Sony quietly updated its terms last year.",
+      "The opt-out deadline passed without most players noticing.",
+      "Your PlayStation account settings still control your options.",
+      "Has your time to object already run out?",
+      "Check your privacy settings right now before it's too late."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "5. Your privacy clock is ticking\n\nSony updated its terms of service last year, and the window for most players to object closed before anyone even noticed. Now it comes down to a checkbox buried in your account settings.",
+          "4. Who controls your data?\n\nSony has been training AI on PlayStation data since the last terms update, which most players scrolled past without reading. The opt-out deadline passed quietly, and nothing was said about it.",
+          "3. The quiet deadline shift\n\nSony changed its terms in full compliance, but without a single notification. If you didn't actively decline, you likely agreed to the new terms by default.",
+          "2. Time is running out\n\nYour current account settings decide whether you can still object to Sony's AI training, and only some regions allow it. The actual deadline? It already depends on whether you were informed in time.",
+          "1. Check your settings now\n\nOpen your PlayStation account privacy settings and see if the AI data option is still toggled on. If it is, look for the opt-out and complete it today. If it's gone, your window may have closed."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Sony quietly updated its terms last year.",
+          "The opt-out deadline passed without most players noticing.",
+          "Your PlayStation account settings still control your options.",
+          "Has your time to object already run out?",
+          "Check your privacy settings right now before it's too late."
+        ]
+      },
+      "instagram": {
+        "caption": "Your PlayStation data has been feeding AI training for months — and the opt-out window closed before most players noticed. 🎮\n\nSony quietly updated its terms of service last year. No notification, no warning — you agreed by default unless you actively declined.\n\nNow a single checkbox in your account settings decides whether you can still object, and only in some regions.\n\nIf you publish content or store files on PlayStation, that data may already be part of the training set. 🔒\n\nOpen your privacy settings now: is the AI data option still on — or is the choice already gone? 👀"
+      }
+    },
+    "instagram_caption": "Your PlayStation data has been feeding AI training for months — and the opt-out window closed before most players noticed. 🎮\n\nSony quietly updated its terms of service last year. No notification, no warning — you agreed by default unless you actively declined.\n\nNow a single checkbox in your account settings decides whether you can still object, and only in some regions.\n\nIf you publish content or store files on PlayStation, that data may already be part of the training set. 🔒\n\nOpen your privacy settings now: is the AI data option still on — or is the choice already gone? 👀",
+    "carousel_slides": [
+      {
+        "hook": "Did you miss Sony's opt-out deadline?",
+        "description": "Sony updated PlayStation's terms last year, allowing AI training on your data. Most players never noticed the objection window closed.",
+        "visual_hint": "Deadline calendar with hidden checkbox",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "PlayStation console"
+      },
+      {
+        "hook": "Sony changed the rules quietly",
+        "description": "Sony changed its terms of service without notifying most players. By default, you likely agreed to AI training.",
+        "visual_hint": "Terms of service scroll with cursor",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "terms of service",
+        "image": "https://images.pexels.com/photos/8470836/pexels-photo-8470836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "The opt-out window already closed",
+        "description": "The deadline to object to AI training passed quietly. Welcome to the era of silent consent.",
+        "visual_hint": "Closed clock over settings menu",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "clock ticking",
+        "image": "https://images.pexels.com/photos/39053792/pexels-photo-39053792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your region decides if you can object",
+        "description": "Account settings determine if you can still object to Sony's AI training. Only some regions allow it.",
+        "visual_hint": "Hand hovering over privacy toggle",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "privacy settings",
+        "image": "https://images.pexels.com/photos/41507266/pexels-photo-41507266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before your window closes",
+        "description": "Open PlayStation privacy settings and check the AI data option. Opt out today if it's still on.",
+        "visual_hint": "Finger tapping opt-out checkbox",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "PlayStation account",
+        "image": "https://images.pexels.com/photos/36398873/pexels-photo-36398873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-29T21:58:12.231Z",
+    "sourceId": "353659255172638cfddbd396e79f3436"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "i-m-ready-to-hand-my-inbox-over-to-ai",
     "prompt_version": "1.0.0",
     "status": "published",
