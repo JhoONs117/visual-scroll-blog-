@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "google-pulls-yet-another-pixel-ai-feature-that-it-",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "pubDate": "2026-12-30T11:00:48.000Z",
+      "slides": [
+        "Google pulled another Pixel AI feature. Why keep hyping?",
+        "It was announced prominently at the Pixel launch",
+        "Users report it never worked at all",
+        "If you bought Pixel for AI, check what remains",
+        "Test the features you paid for, today"
+      ],
+      "thread_text": [
+        "1. Google hyped it anyway\n\nA Pixel AI feature was prominently announced at the Pixel launch. Months later, users report it never worked at all. If you bought the phone for those features, keep reading.",
+        "2. Announcements aren't delivery\n\nGoogle pulled this AI feature after months of silence. The launch stage looked polished, but the shipped product didn't match the pitch. A pattern is forming.",
+        "3. Your phone is changing\n\nFeatures you paid for can be removed or delayed after purchase. The Pixel you bought on day one may not be the Pixel you hold today. Check what's actually live on your device.",
+        "4. The cost of missing features\n\nIf AI tools were the reason you chose Pixel, every broken feature is money you already spent. Meanwhile, competitors ship working alternatives. You deserve to know which promises held.",
+        "5. Check your settings now\n\nOpen your Pixel settings and list which AI features actually work today. If one is missing, contact support or return the device if you can. Are you getting what you paid for?"
+      ],
+      "video_script": [
+        "Google announced this Pixel AI feature prominently at launch.",
+        "Users say it never worked at all.",
+        "Now Google pulled it, and nobody explained why.",
+        "If you bought Pixel for AI, check what remains.",
+        "Test the features you paid for, today."
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Google hyped it anyway\n\nA Pixel AI feature was prominently announced at the Pixel launch. Months later, users report it never worked at all. If you bought the phone for those features, keep reading.",
+            "2. Announcements aren't delivery\n\nGoogle pulled this AI feature after months of silence. The launch stage looked polished, but the shipped product didn't match the pitch. A pattern is forming.",
+            "3. Your phone is changing\n\nFeatures you paid for can be removed or delayed after purchase. The Pixel you bought on day one may not be the Pixel you hold today. Check what's actually live on your device.",
+            "4. The cost of missing features\n\nIf AI tools were the reason you chose Pixel, every broken feature is money you already spent. Meanwhile, competitors ship working alternatives. You deserve to know which promises held.",
+            "5. Check your settings now\n\nOpen your Pixel settings and list which AI features actually work today. If one is missing, contact support or return the device if you can. Are you getting what you paid for?"
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Google announced this Pixel AI feature prominently at launch.",
+            "Users say it never worked at all.",
+            "Now Google pulled it, and nobody explained why.",
+            "If you bought Pixel for AI, check what remains.",
+            "Test the features you paid for, today."
+          ]
+        },
+        "instagram": {
+          "caption": "The AI feature you saw on the Pixel launch stage is now gone. Months of silence, then a quiet removal.\n\nGoogle announced it prominently, users say it never worked at all. 🤔 The pitch and the shipped product didn't match — again.\n\nIf you bought the phone for those tools, you already paid for something that isn't there.\n\nOpen your settings and list which AI features work today 🔍. If one is missing, contact support or return the device while you still can.\n\nAre you actually getting what you paid for? 📱"
+        }
+      },
+      "instagram_caption": "The AI feature you saw on the Pixel launch stage is now gone. Months of silence, then a quiet removal.\n\nGoogle announced it prominently, users say it never worked at all. 🤔 The pitch and the shipped product didn't match — again.\n\nIf you bought the phone for those tools, you already paid for something that isn't there.\n\nOpen your settings and list which AI features work today 🔍. If one is missing, contact support or return the device while you still can.\n\nAre you actually getting what you paid for? 📱",
+      "carousel_slides": [
+        {
+          "hook": "Paid for AI that never worked?",
+          "description": "Google hyped a Pixel AI feature at launch, then pulled it after users reported it never worked at all.",
+          "visual_hint": "Pixel phone on dark launch stage",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "smartphone launch event"
+        },
+        {
+          "hook": "Announcements are not delivery",
+          "description": "The feature was showcased prominently at the Pixel event, but the shipped product didn't match the polished pitch.",
+          "visual_hint": "Presenter beside glowing product slide",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "keynote presentation screen",
+          "image": "https://images.pexels.com/photos/34774347/pexels-photo-34774347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Users say it never worked",
+          "description": "Months after launch, owners report the AI tool never functioned, and Google quietly removed it without explanation.",
+          "visual_hint": "Close-up of phone settings menu",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "smartphone settings screen",
+          "image": "https://images.pexels.com/photos/34258664/pexels-photo-34258664.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your phone is changing after purchase",
+          "description": "Features you paid for can be delayed or removed post-purchase, so the Pixel you bought may not be the one you hold.",
+          "visual_hint": "Hand holding Pixel, screen dimmed",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "hand holding smartphone",
+          "image": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this — check your Pixel today",
+          "description": "Open settings, list which AI features actually work, and contact support or return the device if one is missing.",
+          "visual_hint": "Phone settings checklist with checkmarks",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "smartphone checklist screen",
+          "image": "https://images.pexels.com/photos/8962442/pexels-photo-8962442.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
+      "savedAt": "2026-12-30T11:27:31.141Z",
+      "sourceId": "ea7c0c461ea19cc5b9aa5a214fe5633c"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "meta-s-ai-chief-called-humans-stupid-and-predicted",
       "prompt_version": "1.0.0",
       "status": "published",
