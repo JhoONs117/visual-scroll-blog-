@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "nvidia-funded-an-explosion-of-ai-companies-now-it-",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "pubDate": "2026-12-30T13:00:00.000Z",
+  "slides": [
+    "Nvidia built an empire of AI startups — now what?",
+    "It funded dozens of startups through its own venture arm.",
+    "Many depend entirely on Nvidia chips to build their products.",
+    "Startups that can't buy GPUs may face harder choices.",
+    "Ask yourself: is your AI stack built on dependency?"
+  ],
+  "thread_text": [
+    "1. Whose chips power your AI?\n\nNvidia's venture arm has funded dozens of AI startups. Many of them build their products almost entirely on Nvidia hardware.",
+    "2. The investor is also the supplier\n\nThat means Nvidia profits when it writes the check and again when the startup buys the chips. The dependency is structural, not accidental.",
+    "3. What happens when GPUs run dry?\n\nStartups that can't secure supply face a harder choice: pay more, wait longer, or redesign their product around different hardware.",
+    "4. Locked into one stack\n\nSwitching away from Nvidia means rewriting code and retraining models. For a small team, that cost can be existential.",
+    "5. Audit your own stack\n\nOpen your infrastructure roadmap and list every layer that depends on a single vendor. If a supplier vanished tomorrow, which layer breaks first?"
+  ],
+  "video_script": [
+    "Nvidia funds AI startups, and those startups buy Nvidia chips.",
+    "That's a loop where the investor is also the supplier.",
+    "Many startups depend entirely on those chips to build.",
+    "If supply tightens, they pay more or redesign everything.",
+    "Check your own stack: what breaks if one vendor disappears?"
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Whose chips power your AI?\n\nNvidia's venture arm has funded dozens of AI startups. Many of them build their products almost entirely on Nvidia hardware.",
+        "2. The investor is also the supplier\n\nThat means Nvidia profits when it writes the check and again when the startup buys the chips. The dependency is structural, not accidental.",
+        "3. What happens when GPUs run dry?\n\nStartups that can't secure supply face a harder choice: pay more, wait longer, or redesign their product around different hardware.",
+        "4. Locked into one stack\n\nSwitching away from Nvidia means rewriting code and retraining models. For a small team, that cost can be existential.",
+        "5. Audit your own stack\n\nOpen your infrastructure roadmap and list every layer that depends on a single vendor. If a supplier vanished tomorrow, which layer breaks first?"
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Nvidia funds AI startups, and those startups buy Nvidia chips.",
+        "That's a loop where the investor is also the supplier.",
+        "Many startups depend entirely on those chips to build.",
+        "If supply tightens, they pay more or redesign everything.",
+        "Check your own stack: what breaks if one vendor disappears?"
+      ]
+    },
+    "instagram": {
+      "caption": "Dozens of AI startups were bankrolled by the same company whose chips they can't build without.\n\nNvidia's venture arm wrote checks to these startups, then sold them the hardware they run on. 💰 The investor is also the supplier.\n\nIf GPU supply tightens, these teams face a real choice: pay more, wait longer, or rewrite their product for different hardware.\n\nThat cost isn't abstract — it hits the tools and apps you use daily, often built by teams too small to absorb a rewrite. 🔧\n\nOpen your own stack and list every layer tied to one vendor. Which piece breaks first if that supplier walks away tomorrow? 🤔"
+    }
+  },
+  "instagram_caption": "Dozens of AI startups were bankrolled by the same company whose chips they can't build without.\n\nNvidia's venture arm wrote checks to these startups, then sold them the hardware they run on. 💰 The investor is also the supplier.\n\nIf GPU supply tightens, these teams face a real choice: pay more, wait longer, or rewrite their product for different hardware.\n\nThat cost isn't abstract — it hits the tools and apps you use daily, often built by teams too small to absorb a rewrite. 🔧\n\nOpen your own stack and list every layer tied to one vendor. Which piece breaks first if that supplier walks away tomorrow? 🤔",
+  "carousel_slides": [
+    {
+      "hook": "What if your GPU supplier owns your investor?",
+      "description": "Nvidia's venture arm funds AI startups that build almost entirely on Nvidia chips, creating structural dependency.",
+      "visual_hint": "Dark data center corridor with glowing GPUs",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "data center server"
+    },
+    {
+      "hook": "The investor is also the supplier",
+      "description": "Nvidia profits when writing checks and again when startups buy its chips. The dependency is structural, not accidental.",
+      "visual_hint": "Two hands exchanging check and hardware",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "business handshake office",
+      "image": "https://images.pexels.com/photos/12903031/pexels-photo-12903031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "What happens when GPUs run dry?",
+      "description": "Startups unable to secure supply must pay more, wait longer, or redesign products around different hardware entirely.",
+      "visual_hint": "Empty GPU shelves in warehouse",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "empty warehouse shelves",
+      "image": "https://images.pexels.com/photos/14474007/pexels-photo-14474007.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Locked into one stack?",
+      "description": "Switching away from Nvidia means rewriting code and retraining models. For small teams, that cost can be existential.",
+      "visual_hint": "Developer hands typing on keyboard",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "programmer typing keyboard",
+      "image": "https://images.pexels.com/photos/6805148/pexels-photo-6805148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Audit your stack — save this today",
+      "description": "List every infrastructure layer depending on a single vendor. If that supplier vanished tomorrow, which layer breaks first?",
+      "visual_hint": "Infrastructure diagram on whiteboard",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "whiteboard diagram office",
+      "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-30T18:53:33.060Z",
+  "sourceId": "2801703e3292f843a1392dca93c467a4"
+}

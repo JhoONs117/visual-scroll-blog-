@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "google-s-gemini-ai-code-breach-is-being-investigat",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "pubDate": "2026-12-30T14:28:47.000Z",
+  "slides": [
+    "FBI now investigating Google's Gemini code breach—why?",
+    "An attacker accessed Gemini's internal source code",
+    "The breach likely came through an employee's credentials",
+    "Expect tighter code access controls and audits soon",
+    "Audit your own AI code access before the FBI calls"
+  ],
+  "thread_text": [
+    "FBI Knocks On Google's Door\n\nSomeone got inside Gemini's internal source code, and now the Bureau is investigating how. The breach likely traced back to an employee's credentials.",
+    "One Login Was All It Took\n\nNo zero-day exploit, no nation-state hacking tool. Just a set of credentials that should never have had that level of access in the first place.",
+    "Access Controls Are About to Tighten\n\nExpect mandatory code audits and stricter permission layers across AI development teams. What was optional last quarter is becoming policy.",
+    "Your AI Code Is Next\n\nIf a company Google's size got caught with credential gaps, smaller teams are even more exposed. The FBI investigation is already setting the precedent.",
+    "Run This Check Today\n\nList every person who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it before someone else finds the gap first."
+  ],
+  "video_script": [
+    "The FBI is now investigating Google's Gemini code breach.",
+    "An attacker accessed Gemini's internal source code directly.",
+    "The entry point was likely an employee's credentials.",
+    "Expect tighter code access controls and audits coming soon.",
+    "Audit your own AI code access before the FBI calls."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "FBI Knocks On Google's Door\n\nSomeone got inside Gemini's internal source code, and now the Bureau is investigating how. The breach likely traced back to an employee's credentials.",
+        "One Login Was All It Took\n\nNo zero-day exploit, no nation-state hacking tool. Just a set of credentials that should never have had that level of access in the first place.",
+        "Access Controls Are About to Tighten\n\nExpect mandatory code audits and stricter permission layers across AI development teams. What was optional last quarter is becoming policy.",
+        "Your AI Code Is Next\n\nIf a company Google's size got caught with credential gaps, smaller teams are even more exposed. The FBI investigation is already setting the precedent.",
+        "Run This Check Today\n\nList every person who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it before someone else finds the gap first."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "The FBI is now investigating Google's Gemini code breach.",
+        "An attacker accessed Gemini's internal source code directly.",
+        "The entry point was likely an employee's credentials.",
+        "Expect tighter code access controls and audits coming soon.",
+        "Audit your own AI code access before the FBI calls."
+      ]
+    },
+    "instagram": {
+      "caption": "Someone got into Gemini's internal source code, and the FBI is now investigating how.\n\nThe likely entry point wasn't a sophisticated hack — it was an employee's credentials with access they probably shouldn't have had. 🔍\n\nNo zero-day, no nation-state tooling. Just one login with too much permission.\n\nIf a company Google's size can be caught with credential gaps, smaller teams building or shipping AI tools are more exposed than they think.\n\nExpect stricter code access controls and mandatory audits across AI teams soon — what was optional last quarter becomes policy. 🔐\n\nList everyone who can push to your AI codebase today, then revoke access for anyone who doesn't need it. 🛠️\n\nDo you actually know who has write access to your AI code right now? 👀"
+    }
+  },
+  "instagram_caption": "Someone got into Gemini's internal source code, and the FBI is now investigating how.\n\nThe likely entry point wasn't a sophisticated hack — it was an employee's credentials with access they probably shouldn't have had. 🔍\n\nNo zero-day, no nation-state tooling. Just one login with too much permission.\n\nIf a company Google's size can be caught with credential gaps, smaller teams building or shipping AI tools are more exposed than they think.\n\nExpect stricter code access controls and mandatory audits across AI teams soon — what was optional last quarter becomes policy. 🔐\n\nList everyone who can push to your AI codebase today, then revoke access for anyone who doesn't need it. 🛠️\n\nDo you actually know who has write access to your AI code right now? 👀",
+  "carousel_slides": [
+    {
+      "hook": "One login broke Google's Gemini code",
+      "description": "A single set of employee credentials exposed Gemini's internal source code. The FBI is now investigating how access was granted.",
+      "visual_hint": "FBI seal over dark server racks",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "server room"
+    },
+    {
+      "hook": "No zero-day. Just stolen credentials.",
+      "description": "The attacker didn't need a sophisticated exploit. They used credentials that should never have had that level of access.",
+      "visual_hint": "Hand typing on glowing keyboard",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "keyboard typing",
+      "image": "https://images.pexels.com/photos/6143822/pexels-photo-6143822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "AI code audits are becoming mandatory",
+      "description": "Google's breach is forcing stricter permission layers and mandatory code audits across AI development teams. Yesterday's optional is today's policy.",
+      "visual_hint": "Code audit checklist on screen",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "code monitor",
+      "image": "https://images.pexels.com/photos/9553905/pexels-photo-9553905.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Your AI code access is next",
+      "description": "If Google had credential gaps, smaller teams are more exposed. This FBI investigation sets the precedent for enforcement.",
+      "visual_hint": "Developer reviewing access permissions",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "office workers",
+      "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this. Audit your AI access today.",
+      "description": "List everyone who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it now.",
+      "visual_hint": "Access list with red revoke marks",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "network security",
+      "image": "https://images.pexels.com/photos/5408005/pexels-photo-5408005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-30T18:53:26.535Z",
+  "sourceId": "faf6d908292ab3e389def097edcf9ca6"
+}

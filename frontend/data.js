@@ -2,6 +2,318 @@ window.ARTICLES = [
   {
     "schema_version": 2,
     "agent": "ai-news",
+    "slug": "the-year-ai-hacked-it-all",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "The year AI hacked it all",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "pubDate": "2026-12-30T12:00:00.000Z",
+    "slides": [
+      "Who hacked 2024's biggest AI systems?",
+      "Attackers now use models against other models",
+      "Defenders can't hire fast enough",
+      "Audit your AI exposure this quarter, not next",
+      "Assume your models are targets, not tools"
+    ],
+    "thread_text": [
+      "1. Who hacked the big AI systems?\n\nSecurity teams traced last year's largest breaches to attackers who used one model to probe another. The tool that was supposed to protect them became the entry point.",
+      "2. Models attacking models\n\nAttackers no longer write exploits by hand. They point a model at your model and let it search for weaknesses at machine speed, around the clock.",
+      "3. Defenders can't hire fast enough\n\nSecurity budgets grew, but the people who understand model behavior did not. Teams are running audits with half the headcount they need.",
+      "4. Audit now, not next quarter\n\nThe exposure is already live. Waiting for the next budget cycle means the attackers get another quarter of uninterrupted access.",
+      "5. Assume your models are targets\n\nOpen one of your production prompts today and try to make the model leak its instructions. If it works, you've found your first gap."
+    ],
+    "video_script": [
+      "Last year, attackers used one AI model to hack another.",
+      "They don't write exploits anymore. They point models at models.",
+      "Security teams can't hire fast enough to keep up.",
+      "Audit your AI exposure this quarter, not next.",
+      "Assume your models are targets, not tools."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Who hacked the big AI systems?\n\nSecurity teams traced last year's largest breaches to attackers who used one model to probe another. The tool that was supposed to protect them became the entry point.",
+          "2. Models attacking models\n\nAttackers no longer write exploits by hand. They point a model at your model and let it search for weaknesses at machine speed, around the clock.",
+          "3. Defenders can't hire fast enough\n\nSecurity budgets grew, but the people who understand model behavior did not. Teams are running audits with half the headcount they need.",
+          "4. Audit now, not next quarter\n\nThe exposure is already live. Waiting for the next budget cycle means the attackers get another quarter of uninterrupted access.",
+          "5. Assume your models are targets\n\nOpen one of your production prompts today and try to make the model leak its instructions. If it works, you've found your first gap."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Last year, attackers used one AI model to hack another.",
+          "They don't write exploits anymore. They point models at models.",
+          "Security teams can't hire fast enough to keep up.",
+          "Audit your AI exposure this quarter, not next.",
+          "Assume your models are targets, not tools."
+        ]
+      },
+      "instagram": {
+        "caption": "Last year's biggest AI breaches didn't start with code. They started with one model probing another.\n\nAttackers now point a model at your model and let it hunt for weaknesses at machine speed, around the clock. 🔍\n\nSecurity budgets grew, but the people who understand model behavior didn't. Teams are auditing with half the headcount they need.\n\nIf you build or publish with AI, your prompts and models are already exposed — and waiting for next quarter's budget gives attackers another quarter of access. ⚠️\n\nOpen one of your production prompts today and try to make the model leak its instructions. 🧪\n\nIf it works, what's your first fix? 🛠️"
+      }
+    },
+    "instagram_caption": "Last year's biggest AI breaches didn't start with code. They started with one model probing another.\n\nAttackers now point a model at your model and let it hunt for weaknesses at machine speed, around the clock. 🔍\n\nSecurity budgets grew, but the people who understand model behavior didn't. Teams are auditing with half the headcount they need.\n\nIf you build or publish with AI, your prompts and models are already exposed — and waiting for next quarter's budget gives attackers another quarter of access. ⚠️\n\nOpen one of your production prompts today and try to make the model leak its instructions. 🧪\n\nIf it works, what's your first fix? 🛠️",
+    "carousel_slides": [
+      {
+        "hook": "Is your AI a target already?",
+        "description": "Security budgets grew while model-literate headcount stayed flat; teams now audit half the systems they need to protect.",
+        "visual_hint": "Dark server room with glowing racks",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "server room"
+      },
+      {
+        "hook": "One model probing another?",
+        "description": "Attackers point a model at your model and search for weaknesses at machine speed, around the clock, no hand-written exploits.",
+        "visual_hint": "Two AI interfaces facing each other",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "computer monitor",
+        "image": "https://images.pexels.com/photos/16416872/pexels-photo-16416872.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Defenders can't hire fast enough",
+        "description": "Model-behavior experts remain scarce; understaffed teams are auditing live AI systems with no room to wait for reinforcements.",
+        "visual_hint": "Understaffed office with curved monitors",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "office workers",
+        "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit your AI exposure this quarter",
+        "description": "The exposure is live now; waiting for the next budget cycle gives attackers another quarter of uninterrupted access.",
+        "visual_hint": "Hand scrolling through audit checklist",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "checklist clipboard",
+        "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this before your next audit",
+        "description": "Open one production prompt today and try to make the model leak its instructions; if it works, you found gap one.",
+        "visual_hint": "Prompt input box with warning glow",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "laptop keyboard",
+        "image": "https://images.pexels.com/photos/15774453/pexels-photo-15774453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-30T18:53:39.306Z",
+    "sourceId": "dc6d9d015b86cbbce53a9c01ce83be98"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "nvidia-funded-an-explosion-of-ai-companies-now-it-",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "pubDate": "2026-12-30T13:00:00.000Z",
+    "slides": [
+      "Nvidia built an empire of AI startups — now what?",
+      "It funded dozens of startups through its own venture arm.",
+      "Many depend entirely on Nvidia chips to build their products.",
+      "Startups that can't buy GPUs may face harder choices.",
+      "Ask yourself: is your AI stack built on dependency?"
+    ],
+    "thread_text": [
+      "1. Whose chips power your AI?\n\nNvidia's venture arm has funded dozens of AI startups. Many of them build their products almost entirely on Nvidia hardware.",
+      "2. The investor is also the supplier\n\nThat means Nvidia profits when it writes the check and again when the startup buys the chips. The dependency is structural, not accidental.",
+      "3. What happens when GPUs run dry?\n\nStartups that can't secure supply face a harder choice: pay more, wait longer, or redesign their product around different hardware.",
+      "4. Locked into one stack\n\nSwitching away from Nvidia means rewriting code and retraining models. For a small team, that cost can be existential.",
+      "5. Audit your own stack\n\nOpen your infrastructure roadmap and list every layer that depends on a single vendor. If a supplier vanished tomorrow, which layer breaks first?"
+    ],
+    "video_script": [
+      "Nvidia funds AI startups, and those startups buy Nvidia chips.",
+      "That's a loop where the investor is also the supplier.",
+      "Many startups depend entirely on those chips to build.",
+      "If supply tightens, they pay more or redesign everything.",
+      "Check your own stack: what breaks if one vendor disappears?"
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "1. Whose chips power your AI?\n\nNvidia's venture arm has funded dozens of AI startups. Many of them build their products almost entirely on Nvidia hardware.",
+          "2. The investor is also the supplier\n\nThat means Nvidia profits when it writes the check and again when the startup buys the chips. The dependency is structural, not accidental.",
+          "3. What happens when GPUs run dry?\n\nStartups that can't secure supply face a harder choice: pay more, wait longer, or redesign their product around different hardware.",
+          "4. Locked into one stack\n\nSwitching away from Nvidia means rewriting code and retraining models. For a small team, that cost can be existential.",
+          "5. Audit your own stack\n\nOpen your infrastructure roadmap and list every layer that depends on a single vendor. If a supplier vanished tomorrow, which layer breaks first?"
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "Nvidia funds AI startups, and those startups buy Nvidia chips.",
+          "That's a loop where the investor is also the supplier.",
+          "Many startups depend entirely on those chips to build.",
+          "If supply tightens, they pay more or redesign everything.",
+          "Check your own stack: what breaks if one vendor disappears?"
+        ]
+      },
+      "instagram": {
+        "caption": "Dozens of AI startups were bankrolled by the same company whose chips they can't build without.\n\nNvidia's venture arm wrote checks to these startups, then sold them the hardware they run on. 💰 The investor is also the supplier.\n\nIf GPU supply tightens, these teams face a real choice: pay more, wait longer, or rewrite their product for different hardware.\n\nThat cost isn't abstract — it hits the tools and apps you use daily, often built by teams too small to absorb a rewrite. 🔧\n\nOpen your own stack and list every layer tied to one vendor. Which piece breaks first if that supplier walks away tomorrow? 🤔"
+      }
+    },
+    "instagram_caption": "Dozens of AI startups were bankrolled by the same company whose chips they can't build without.\n\nNvidia's venture arm wrote checks to these startups, then sold them the hardware they run on. 💰 The investor is also the supplier.\n\nIf GPU supply tightens, these teams face a real choice: pay more, wait longer, or rewrite their product for different hardware.\n\nThat cost isn't abstract — it hits the tools and apps you use daily, often built by teams too small to absorb a rewrite. 🔧\n\nOpen your own stack and list every layer tied to one vendor. Which piece breaks first if that supplier walks away tomorrow? 🤔",
+    "carousel_slides": [
+      {
+        "hook": "What if your GPU supplier owns your investor?",
+        "description": "Nvidia's venture arm funds AI startups that build almost entirely on Nvidia chips, creating structural dependency.",
+        "visual_hint": "Dark data center corridor with glowing GPUs",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "data center server"
+      },
+      {
+        "hook": "The investor is also the supplier",
+        "description": "Nvidia profits when writing checks and again when startups buy its chips. The dependency is structural, not accidental.",
+        "visual_hint": "Two hands exchanging check and hardware",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "business handshake office",
+        "image": "https://images.pexels.com/photos/12903031/pexels-photo-12903031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "What happens when GPUs run dry?",
+        "description": "Startups unable to secure supply must pay more, wait longer, or redesign products around different hardware entirely.",
+        "visual_hint": "Empty GPU shelves in warehouse",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "empty warehouse shelves",
+        "image": "https://images.pexels.com/photos/14474007/pexels-photo-14474007.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Locked into one stack?",
+        "description": "Switching away from Nvidia means rewriting code and retraining models. For small teams, that cost can be existential.",
+        "visual_hint": "Developer hands typing on keyboard",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "programmer typing keyboard",
+        "image": "https://images.pexels.com/photos/6805148/pexels-photo-6805148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Audit your stack — save this today",
+        "description": "List every infrastructure layer depending on a single vendor. If that supplier vanished tomorrow, which layer breaks first?",
+        "visual_hint": "Infrastructure diagram on whiteboard",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "whiteboard diagram office",
+        "image": "https://images.pexels.com/photos/9034758/pexels-photo-9034758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-30T18:53:33.060Z",
+    "sourceId": "2801703e3292f843a1392dca93c467a4"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
+    "slug": "google-s-gemini-ai-code-breach-is-being-investigat",
+    "prompt_version": "1.0.0",
+    "status": "published",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "pubDate": "2026-12-30T14:28:47.000Z",
+    "slides": [
+      "FBI now investigating Google's Gemini code breach—why?",
+      "An attacker accessed Gemini's internal source code",
+      "The breach likely came through an employee's credentials",
+      "Expect tighter code access controls and audits soon",
+      "Audit your own AI code access before the FBI calls"
+    ],
+    "thread_text": [
+      "FBI Knocks On Google's Door\n\nSomeone got inside Gemini's internal source code, and now the Bureau is investigating how. The breach likely traced back to an employee's credentials.",
+      "One Login Was All It Took\n\nNo zero-day exploit, no nation-state hacking tool. Just a set of credentials that should never have had that level of access in the first place.",
+      "Access Controls Are About to Tighten\n\nExpect mandatory code audits and stricter permission layers across AI development teams. What was optional last quarter is becoming policy.",
+      "Your AI Code Is Next\n\nIf a company Google's size got caught with credential gaps, smaller teams are even more exposed. The FBI investigation is already setting the precedent.",
+      "Run This Check Today\n\nList every person who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it before someone else finds the gap first."
+    ],
+    "video_script": [
+      "The FBI is now investigating Google's Gemini code breach.",
+      "An attacker accessed Gemini's internal source code directly.",
+      "The entry point was likely an employee's credentials.",
+      "Expect tighter code access controls and audits coming soon.",
+      "Audit your own AI code access before the FBI calls."
+    ],
+    "formats": {
+      "x": {
+        "thread": [
+          "FBI Knocks On Google's Door\n\nSomeone got inside Gemini's internal source code, and now the Bureau is investigating how. The breach likely traced back to an employee's credentials.",
+          "One Login Was All It Took\n\nNo zero-day exploit, no nation-state hacking tool. Just a set of credentials that should never have had that level of access in the first place.",
+          "Access Controls Are About to Tighten\n\nExpect mandatory code audits and stricter permission layers across AI development teams. What was optional last quarter is becoming policy.",
+          "Your AI Code Is Next\n\nIf a company Google's size got caught with credential gaps, smaller teams are even more exposed. The FBI investigation is already setting the precedent.",
+          "Run This Check Today\n\nList every person who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it before someone else finds the gap first."
+        ]
+      },
+      "tiktok": {
+        "script": [
+          "The FBI is now investigating Google's Gemini code breach.",
+          "An attacker accessed Gemini's internal source code directly.",
+          "The entry point was likely an employee's credentials.",
+          "Expect tighter code access controls and audits coming soon.",
+          "Audit your own AI code access before the FBI calls."
+        ]
+      },
+      "instagram": {
+        "caption": "Someone got into Gemini's internal source code, and the FBI is now investigating how.\n\nThe likely entry point wasn't a sophisticated hack — it was an employee's credentials with access they probably shouldn't have had. 🔍\n\nNo zero-day, no nation-state tooling. Just one login with too much permission.\n\nIf a company Google's size can be caught with credential gaps, smaller teams building or shipping AI tools are more exposed than they think.\n\nExpect stricter code access controls and mandatory audits across AI teams soon — what was optional last quarter becomes policy. 🔐\n\nList everyone who can push to your AI codebase today, then revoke access for anyone who doesn't need it. 🛠️\n\nDo you actually know who has write access to your AI code right now? 👀"
+      }
+    },
+    "instagram_caption": "Someone got into Gemini's internal source code, and the FBI is now investigating how.\n\nThe likely entry point wasn't a sophisticated hack — it was an employee's credentials with access they probably shouldn't have had. 🔍\n\nNo zero-day, no nation-state tooling. Just one login with too much permission.\n\nIf a company Google's size can be caught with credential gaps, smaller teams building or shipping AI tools are more exposed than they think.\n\nExpect stricter code access controls and mandatory audits across AI teams soon — what was optional last quarter becomes policy. 🔐\n\nList everyone who can push to your AI codebase today, then revoke access for anyone who doesn't need it. 🛠️\n\nDo you actually know who has write access to your AI code right now? 👀",
+    "carousel_slides": [
+      {
+        "hook": "One login broke Google's Gemini code",
+        "description": "A single set of employee credentials exposed Gemini's internal source code. The FBI is now investigating how access was granted.",
+        "visual_hint": "FBI seal over dark server racks",
+        "layout_type": "hero",
+        "icon": "tag",
+        "image_query": "server room"
+      },
+      {
+        "hook": "No zero-day. Just stolen credentials.",
+        "description": "The attacker didn't need a sophisticated exploit. They used credentials that should never have had that level of access.",
+        "visual_hint": "Hand typing on glowing keyboard",
+        "layout_type": "right-focus",
+        "icon": "waves",
+        "image_query": "keyboard typing",
+        "image": "https://images.pexels.com/photos/6143822/pexels-photo-6143822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "AI code audits are becoming mandatory",
+        "description": "Google's breach is forcing stricter permission layers and mandatory code audits across AI development teams. Yesterday's optional is today's policy.",
+        "visual_hint": "Code audit checklist on screen",
+        "layout_type": "sensor-zoom",
+        "icon": "heart",
+        "image_query": "code monitor",
+        "image": "https://images.pexels.com/photos/9553905/pexels-photo-9553905.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Your AI code access is next",
+        "description": "If Google had credential gaps, smaller teams are more exposed. This FBI investigation sets the precedent for enforcement.",
+        "visual_hint": "Developer reviewing access permissions",
+        "layout_type": "human-hand",
+        "icon": "vibration",
+        "image_query": "office workers",
+        "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "hook": "Save this. Audit your AI access today.",
+        "description": "List everyone who can push to your AI codebase, then revoke access for anyone who doesn't need it. Do it now.",
+        "visual_hint": "Access list with red revoke marks",
+        "layout_type": "cta-final",
+        "icon": "tag",
+        "image_query": "network security",
+        "image": "https://images.pexels.com/photos/5408005/pexels-photo-5408005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+    "savedAt": "2026-12-30T18:53:26.535Z",
+    "sourceId": "faf6d908292ab3e389def097edcf9ca6"
+  },
+  {
+    "schema_version": 2,
+    "agent": "ai-news",
     "slug": "google-pulls-yet-another-pixel-ai-feature-that-it-",
     "prompt_version": "1.0.0",
     "status": "published",

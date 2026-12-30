@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "agent": "ai-news",
+  "slug": "the-year-ai-hacked-it-all",
+  "prompt_version": "1.0.0",
+  "status": "published",
+  "title": "The year AI hacked it all",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "pubDate": "2026-12-30T12:00:00.000Z",
+  "slides": [
+    "Who hacked 2024's biggest AI systems?",
+    "Attackers now use models against other models",
+    "Defenders can't hire fast enough",
+    "Audit your AI exposure this quarter, not next",
+    "Assume your models are targets, not tools"
+  ],
+  "thread_text": [
+    "1. Who hacked the big AI systems?\n\nSecurity teams traced last year's largest breaches to attackers who used one model to probe another. The tool that was supposed to protect them became the entry point.",
+    "2. Models attacking models\n\nAttackers no longer write exploits by hand. They point a model at your model and let it search for weaknesses at machine speed, around the clock.",
+    "3. Defenders can't hire fast enough\n\nSecurity budgets grew, but the people who understand model behavior did not. Teams are running audits with half the headcount they need.",
+    "4. Audit now, not next quarter\n\nThe exposure is already live. Waiting for the next budget cycle means the attackers get another quarter of uninterrupted access.",
+    "5. Assume your models are targets\n\nOpen one of your production prompts today and try to make the model leak its instructions. If it works, you've found your first gap."
+  ],
+  "video_script": [
+    "Last year, attackers used one AI model to hack another.",
+    "They don't write exploits anymore. They point models at models.",
+    "Security teams can't hire fast enough to keep up.",
+    "Audit your AI exposure this quarter, not next.",
+    "Assume your models are targets, not tools."
+  ],
+  "formats": {
+    "x": {
+      "thread": [
+        "1. Who hacked the big AI systems?\n\nSecurity teams traced last year's largest breaches to attackers who used one model to probe another. The tool that was supposed to protect them became the entry point.",
+        "2. Models attacking models\n\nAttackers no longer write exploits by hand. They point a model at your model and let it search for weaknesses at machine speed, around the clock.",
+        "3. Defenders can't hire fast enough\n\nSecurity budgets grew, but the people who understand model behavior did not. Teams are running audits with half the headcount they need.",
+        "4. Audit now, not next quarter\n\nThe exposure is already live. Waiting for the next budget cycle means the attackers get another quarter of uninterrupted access.",
+        "5. Assume your models are targets\n\nOpen one of your production prompts today and try to make the model leak its instructions. If it works, you've found your first gap."
+      ]
+    },
+    "tiktok": {
+      "script": [
+        "Last year, attackers used one AI model to hack another.",
+        "They don't write exploits anymore. They point models at models.",
+        "Security teams can't hire fast enough to keep up.",
+        "Audit your AI exposure this quarter, not next.",
+        "Assume your models are targets, not tools."
+      ]
+    },
+    "instagram": {
+      "caption": "Last year's biggest AI breaches didn't start with code. They started with one model probing another.\n\nAttackers now point a model at your model and let it hunt for weaknesses at machine speed, around the clock. 🔍\n\nSecurity budgets grew, but the people who understand model behavior didn't. Teams are auditing with half the headcount they need.\n\nIf you build or publish with AI, your prompts and models are already exposed — and waiting for next quarter's budget gives attackers another quarter of access. ⚠️\n\nOpen one of your production prompts today and try to make the model leak its instructions. 🧪\n\nIf it works, what's your first fix? 🛠️"
+    }
+  },
+  "instagram_caption": "Last year's biggest AI breaches didn't start with code. They started with one model probing another.\n\nAttackers now point a model at your model and let it hunt for weaknesses at machine speed, around the clock. 🔍\n\nSecurity budgets grew, but the people who understand model behavior didn't. Teams are auditing with half the headcount they need.\n\nIf you build or publish with AI, your prompts and models are already exposed — and waiting for next quarter's budget gives attackers another quarter of access. ⚠️\n\nOpen one of your production prompts today and try to make the model leak its instructions. 🧪\n\nIf it works, what's your first fix? 🛠️",
+  "carousel_slides": [
+    {
+      "hook": "Is your AI a target already?",
+      "description": "Security budgets grew while model-literate headcount stayed flat; teams now audit half the systems they need to protect.",
+      "visual_hint": "Dark server room with glowing racks",
+      "layout_type": "hero",
+      "icon": "tag",
+      "image_query": "server room"
+    },
+    {
+      "hook": "One model probing another?",
+      "description": "Attackers point a model at your model and search for weaknesses at machine speed, around the clock, no hand-written exploits.",
+      "visual_hint": "Two AI interfaces facing each other",
+      "layout_type": "right-focus",
+      "icon": "waves",
+      "image_query": "computer monitor",
+      "image": "https://images.pexels.com/photos/16416872/pexels-photo-16416872.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Defenders can't hire fast enough",
+      "description": "Model-behavior experts remain scarce; understaffed teams are auditing live AI systems with no room to wait for reinforcements.",
+      "visual_hint": "Understaffed office with curved monitors",
+      "layout_type": "sensor-zoom",
+      "icon": "heart",
+      "image_query": "office workers",
+      "image": "https://images.pexels.com/photos/9077349/pexels-photo-9077349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Audit your AI exposure this quarter",
+      "description": "The exposure is live now; waiting for the next budget cycle gives attackers another quarter of uninterrupted access.",
+      "visual_hint": "Hand scrolling through audit checklist",
+      "layout_type": "human-hand",
+      "icon": "vibration",
+      "image_query": "checklist clipboard",
+      "image": "https://images.pexels.com/photos/5699516/pexels-photo-5699516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "hook": "Save this before your next audit",
+      "description": "Open one production prompt today and try to make the model leak its instructions; if it works, you found gap one.",
+      "visual_hint": "Prompt input box with warning glow",
+      "layout_type": "cta-final",
+      "icon": "tag",
+      "image_query": "laptop keyboard",
+      "image": "https://images.pexels.com/photos/15774453/pexels-photo-15774453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+  "savedAt": "2026-12-30T18:53:39.306Z",
+  "sourceId": "dc6d9d015b86cbbce53a9c01ce83be98"
+}
