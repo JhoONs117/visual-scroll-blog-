@@ -3,6 +3,110 @@ window.AGENTS = {
     {
       "schema_version": 2,
       "agent": "ai-news",
+      "slug": "meta-s-ai-chief-called-humans-stupid-and-predicted",
+      "prompt_version": "1.0.0",
+      "status": "published",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "pubDate": "2026-12-29T22:44:41.000Z",
+      "slides": [
+        "Why did Meta’s AI chief call humans ‘stupid’?",
+        "He predicts a post-AI society where humans don’t work.",
+        "But the real shock is who benefits from that future.",
+        "Your job may vanish without a plan for meaning.",
+        "Ask your team: what would you do without work?"
+      ],
+      "thread_text": [
+        "1. Meta’s AI chief has a plan\n\nHe predicts a post-AI society where humans don’t work. And the real shock is who benefits from that future.",
+        "2. The ‘stupid’ comment\n\nMeta’s AI chief called humans ‘stupid’ while defending his vision. He wasn’t insulting people—he was describing the bottleneck AI will remove.",
+        "3. Work becomes optional?\n\nHis forecast: a society where human labor is no longer required. Not scarcity—abundance so extreme that jobs lose their economic function.",
+        "4. Who wins that future?\n\nThe people who own the AI systems and compute power. Everyone else inherits free time and a question they’ve never had to answer.",
+        "5. Ask your team this\n\nWhat would you do without work? Run that 10-minute exercise this week. If nobody has an answer, you’ve found your real risk."
+      ],
+      "video_script": [
+        "Meta’s AI chief just called humans stupid. Here’s why.",
+        "He predicts a future where nobody has to work.",
+        "But the real shock is who owns the machines.",
+        "Your job may vanish before you have a plan.",
+        "Ask your team: what would you do without work?"
+      ],
+      "formats": {
+        "x": {
+          "thread": [
+            "1. Meta’s AI chief has a plan\n\nHe predicts a post-AI society where humans don’t work. And the real shock is who benefits from that future.",
+            "2. The ‘stupid’ comment\n\nMeta’s AI chief called humans ‘stupid’ while defending his vision. He wasn’t insulting people—he was describing the bottleneck AI will remove.",
+            "3. Work becomes optional?\n\nHis forecast: a society where human labor is no longer required. Not scarcity—abundance so extreme that jobs lose their economic function.",
+            "4. Who wins that future?\n\nThe people who own the AI systems and compute power. Everyone else inherits free time and a question they’ve never had to answer.",
+            "5. Ask your team this\n\nWhat would you do without work? Run that 10-minute exercise this week. If nobody has an answer, you’ve found your real risk."
+          ]
+        },
+        "tiktok": {
+          "script": [
+            "Meta’s AI chief just called humans stupid. Here’s why.",
+            "He predicts a future where nobody has to work.",
+            "But the real shock is who owns the machines.",
+            "Your job may vanish before you have a plan.",
+            "Ask your team: what would you do without work?"
+          ]
+        },
+        "instagram": {
+          "caption": "Meta’s AI chief just predicted a society where humans don’t work at all — and called humans “stupid” while defending that vision 🤖\n\nHe wasn’t insulting people. He was describing the bottleneck AI is about to remove.\n\nHis forecast: labor becomes optional. Not because of scarcity, but abundance so extreme that jobs lose their economic function.\n\nThe catch? The people who own the AI systems and compute power win that future. Everyone else inherits free time and a question they’ve never had to answer.\n\nSo ask your team this week: what would you do without work? 🧠\n\nIf nobody has an answer, you’ve found your real risk."
+        }
+      },
+      "instagram_caption": "Meta’s AI chief just predicted a society where humans don’t work at all — and called humans “stupid” while defending that vision 🤖\n\nHe wasn’t insulting people. He was describing the bottleneck AI is about to remove.\n\nHis forecast: labor becomes optional. Not because of scarcity, but abundance so extreme that jobs lose their economic function.\n\nThe catch? The people who own the AI systems and compute power win that future. Everyone else inherits free time and a question they’ve never had to answer.\n\nSo ask your team this week: what would you do without work? 🧠\n\nIf nobody has an answer, you’ve found your real risk.",
+      "carousel_slides": [
+        {
+          "hook": "Who really wins when humans stop working?",
+          "description": "Meta’s AI chief predicts a post-AI society without human labor, and the people who own AI systems benefit most.",
+          "visual_hint": "Server racks glowing in dark data center",
+          "layout_type": "hero",
+          "icon": "tag",
+          "image_query": "server room"
+        },
+        {
+          "hook": "Meta’s AI chief called humans ‘stupid’",
+          "description": "He wasn’t insulting people—he described the bottleneck AI will remove. That framing changes everything about work.",
+          "visual_hint": "Close-up of AI chief speaking on stage",
+          "layout_type": "right-focus",
+          "icon": "waves",
+          "image_query": "conference stage",
+          "image": "https://images.pexels.com/photos/34774347/pexels-photo-34774347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Work becomes optional, not scarce",
+          "description": "His forecast: extreme abundance makes jobs lose economic function. Free time arrives without a plan for meaning.",
+          "visual_hint": "Abstract visualization of abundant resources and empty offices",
+          "layout_type": "sensor-zoom",
+          "icon": "heart",
+          "image_query": "empty office",
+          "image": "https://images.pexels.com/photos/8297845/pexels-photo-8297845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Your job may vanish without a meaning plan",
+          "description": "If labor is no longer required, the real risk isn’t income—it’s having no answer for what fills your days.",
+          "visual_hint": "Worker’s hand resting on idle factory robot",
+          "layout_type": "human-hand",
+          "icon": "vibration",
+          "image_query": "factory robot",
+          "image": "https://images.pexels.com/photos/36522030/pexels-photo-36522030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        },
+        {
+          "hook": "Save this and ask your team today",
+          "description": "Run a 10-minute exercise: what would you do without work? If nobody answers, you’ve found your real risk.",
+          "visual_hint": "Team gathered around a whiteboard brainstorming",
+          "layout_type": "cta-final",
+          "icon": "tag",
+          "image_query": "office meeting",
+          "image": "https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
+      "savedAt": "2026-12-30T02:26:57.945Z",
+      "sourceId": "1b859f3aee46c4770484779d773aebde"
+    },
+    {
+      "schema_version": 2,
+      "agent": "ai-news",
       "slug": "playstation-has-been-training-ai-on-your-personal-",
       "prompt_version": "1.0.0",
       "status": "published",
